@@ -9,7 +9,20 @@
     "geom:bbox":"101.42081,3.01083,101.42081,3.01083",
     "geom:latitude":3.01083,
     "geom:longitude":101.42081,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"1704",
+    "gn:asciiname":"Pandamaran",
+    "gn:country_code":"MY",
+    "gn:dem":4,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118146,
+    "gn:latitude":3.01083,
+    "gn:longitude":101.42081,
+    "gn:modification_date":"2024-10-22",
+    "gn:name":"Pandamaran",
     "gn:population":53916,
+    "gn:timezone":"Asia/Kuala_Lumpur",
     "iso:country":"MY",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108696415 (Klang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118146: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118146"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093054,
-    "wof:lastmodified":1795747120,
+    "wof:lastmodified":1795932935,
     "wof:name":"Pandamaran",
     "wof:parent_id":1108696415,
     "wof:placetype":"locality",

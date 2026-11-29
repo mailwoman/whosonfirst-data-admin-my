@@ -9,7 +9,20 @@
     "geom:bbox":"101.55709,3.41558,101.55709,3.41558",
     "geom:latitude":3.41558,
     "geom:longitude":101.55709,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"1703",
+    "gn:asciiname":"Bukit Beruntung",
+    "gn:country_code":"MY",
+    "gn:dem":76,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118055,
+    "gn:latitude":3.41558,
+    "gn:longitude":101.55709,
+    "gn:modification_date":"2024-10-19",
+    "gn:name":"Bukit Beruntung",
     "gn:population":20023,
+    "gn:timezone":"Asia/Kuala_Lumpur",
     "iso:country":"MY",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890489129 (Ulu Selangor), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118055: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118055"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093050,
-    "wof:lastmodified":1795747120,
+    "wof:lastmodified":1795932935,
     "wof:name":"Bukit Beruntung",
     "wof:parent_id":890489129,
     "wof:placetype":"locality",

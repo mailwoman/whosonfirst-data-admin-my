@@ -9,7 +9,20 @@
     "geom:bbox":"101.62875,3.18611,101.62875,3.18611",
     "geom:latitude":3.18611,
     "geom:longitude":101.62875,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"0401",
+    "gn:asciiname":"Desa Parkcity",
+    "gn:country_code":"MY",
+    "gn:dem":78,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12746672,
+    "gn:latitude":3.18611,
+    "gn:longitude":101.62875,
+    "gn:modification_date":"2024-10-28",
+    "gn:name":"Desa Parkcity",
     "gn:population":16500,
+    "gn:timezone":"Asia/Kuala_Lumpur",
     "iso:country":"MY",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85675181 (Kuala Lumpur), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12746672: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12746672"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +72,7 @@
         }
     ],
     "wof:id":9895093045,
-    "wof:lastmodified":1795747120,
+    "wof:lastmodified":1795932935,
     "wof:name":"Desa Parkcity",
     "wof:parent_id":85675181,
     "wof:placetype":"locality",

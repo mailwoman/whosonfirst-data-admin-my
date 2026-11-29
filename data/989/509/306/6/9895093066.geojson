@@ -9,7 +9,20 @@
     "geom:bbox":"101.61407,3.14818,101.61407,3.14818",
     "geom:latitude":3.14818,
     "geom:longitude":101.61407,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"0401",
+    "gn:asciiname":"Bandar Utama",
+    "gn:country_code":"MY",
+    "gn:dem":63,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118277,
+    "gn:latitude":3.14818,
+    "gn:longitude":101.61407,
+    "gn:modification_date":"2024-10-27",
+    "gn:name":"Bandar Utama",
     "gn:population":200000,
+    "gn:timezone":"Asia/Kuala_Lumpur",
     "iso:country":"MY",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890490605 (Petaling), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118277: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118277"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093066,
-    "wof:lastmodified":1795747120,
+    "wof:lastmodified":1795932935,
     "wof:name":"Bandar Utama",
     "wof:parent_id":890490605,
     "wof:placetype":"locality",
