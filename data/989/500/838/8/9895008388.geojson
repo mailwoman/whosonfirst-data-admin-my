@@ -9,7 +9,20 @@
     "geom:bbox":"101.58022,3.15454,101.58022,3.15454",
     "geom:latitude":3.15454,
     "geom:longitude":101.58022,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"1707",
+    "gn:asciiname":"Kota Damansara",
+    "gn:country_code":"MY",
+    "gn:dem":70,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514556,
+    "gn:latitude":3.15454,
+    "gn:longitude":101.58022,
+    "gn:modification_date":"2024-04-21",
+    "gn:name":"Kota Damansara",
     "gn:population":500000,
+    "gn:timezone":"Asia/Kuala_Lumpur",
     "iso:country":"MY",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890490605 (Petaling), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514556: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514556"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895008388,
-    "wof:lastmodified":1795733055,
+    "wof:lastmodified":1795932935,
     "wof:name":"Kota Damansara",
     "wof:parent_id":890490605,
     "wof:placetype":"locality",
