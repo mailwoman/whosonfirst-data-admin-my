@@ -9,7 +9,20 @@
     "geom:bbox":"101.47729,3.20663,101.47729,3.20663",
     "geom:latitude":3.20663,
     "geom:longitude":101.47729,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"1706",
+    "gn:asciiname":"Bandar Saujana Utama",
+    "gn:country_code":"MY",
+    "gn:dem":66,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13118224,
+    "gn:latitude":3.20663,
+    "gn:longitude":101.47729,
+    "gn:modification_date":"2024-10-24",
+    "gn:name":"Bandar Saujana Utama",
     "gn:population":72000,
+    "gn:timezone":"Asia/Kuala_Lumpur",
     "iso:country":"MY",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890488801 (Kuala Selangor), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118224: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118224"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093059,
-    "wof:lastmodified":1795747120,
+    "wof:lastmodified":1795932935,
     "wof:name":"Bandar Saujana Utama",
     "wof:parent_id":890488801,
     "wof:placetype":"locality",
