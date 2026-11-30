@@ -27,6 +27,12 @@
     "lbl:bbox":"110.28,1.28,110.32,1.32",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8278839535115: \"984f651a-bdfb-4175-9b01-909a8ec95684\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770612
+        "gn:id":1770612,
+        "ovtr:id":"984f651a-bdfb-4175-9b01-909a8ec95684"
     },
     "wof:country":"MY",
     "wof:geomhash":"7589ac1e43e10ddc3c69174563930a35",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310682241,
-    "wof:lastmodified":1566643681,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Benuk",
     "wof:parent_id":890488875,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.36333,6.06333,102.40333,6.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261093541986: \"4e3f686e-8c40-4f70-bd5f-aaec81c9ed8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766219
+        "gn:id":1766219,
+        "ovtr:id":"4e3f686e-8c40-4f70-bd5f-aaec81c9ed8d"
     },
     "wof:country":"MY",
     "wof:geomhash":"01098a73781187fe231725c614a2e4c1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193139077,
-    "wof:lastmodified":1566643378,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Panjang",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

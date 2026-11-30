@@ -26,6 +26,12 @@
     "lbl:bbox":"102.26333,5.99667,102.30333,6.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8514120329441: \"debe8512-66c7-4359-8266-a31ed995595e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1762556
+        "gn:id":1762556,
+        "ovtr:id":"debe8512-66c7-4359-8266-a31ed995595e"
     },
     "wof:country":"MY",
     "wof:geomhash":"a176c4cbff4dd23ba708526f722c6dff",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243183885,
-    "wof:lastmodified":1566644234,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tok Kalib",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

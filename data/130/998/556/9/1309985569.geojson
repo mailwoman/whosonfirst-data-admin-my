@@ -26,6 +26,12 @@
     "lbl:bbox":"102.8711,5.2465,102.9111,5.2865",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8946330632464: \"ffc2e447-0945-4f06-90b0-03197d3afb44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7461059
+        "gn:id":7461059,
+        "ovtr:id":"ffc2e447-0945-4f06-90b0-03197d3afb44"
     },
     "wof:country":"MY",
     "wof:geomhash":"b2fa0cc10b5159aff340e8f30258bd71",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309985569,
-    "wof:lastmodified":1566643781,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ladang Tayur",
     "wof:parent_id":1108696513,
     "wof:placetype":"locality",

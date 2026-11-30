@@ -26,6 +26,12 @@
     "lbl:bbox":"103.3863,4.4475,103.4263,4.4875",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186997710153: \"a0d85f72-19ad-44e1-bc76-47add095e8d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1732956
+        "gn:id":1732956,
+        "ovtr:id":"a0d85f72-19ad-44e1-bc76-47add095e8d5"
     },
     "wof:country":"MY",
     "wof:geomhash":"eef91933bd105351928fa86da9b88805",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326709717,
-    "wof:lastmodified":1566642153,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Cabang",
     "wof:parent_id":890490801,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"110.34667,1.33,110.38667,1.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119137076672: \"c2408822-3df9-4976-9b44-e681fca78a2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764377
+        "gn:id":1764377,
+        "ovtr:id":"c2408822-3df9-4976-9b44-e681fca78a2e"
     },
     "wof:country":"MY",
     "wof:geomhash":"27fecd13403c60cfeb25c20411de7342",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310689487,
-    "wof:lastmodified":1566643679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Siburan",
     "wof:parent_id":890488875,
     "wof:placetype":"locality",

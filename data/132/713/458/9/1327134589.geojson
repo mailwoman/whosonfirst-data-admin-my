@@ -26,6 +26,12 @@
     "lbl:bbox":"102.2337,2.2758,102.2737,2.3158",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8101147946199: \"b0168cca-b6c5-4959-bdfc-f899965cf877\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768286
+        "gn:id":1768286,
+        "ovtr:id":"b0168cca-b6c5-4959-bdfc-f899965cf877"
     },
     "wof:country":"MY",
     "wof:geomhash":"8316eda18955d98572e406e0ebc20b39",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327134589,
-    "wof:lastmodified":1566642079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Kerubong",
     "wof:parent_id":890489715,
     "wof:placetype":"locality",

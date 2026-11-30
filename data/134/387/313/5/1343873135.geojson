@@ -27,6 +27,12 @@
     "lbl:bbox":"101.43,2.81333,101.47,2.85333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562350087710: \"6cdfc3e7-0663-404b-8148-b79389e01bf1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768563
+        "gn:id":1768563,
+        "ovtr:id":"6cdfc3e7-0663-404b-8148-b79389e01bf1"
     },
     "wof:country":"MY",
     "wof:geomhash":"26bf56fa73e413ad9b9119483bf9bca8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343873135,
-    "wof:lastmodified":1566642543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Katong",
     "wof:parent_id":1108696427,
     "wof:placetype":"locality",

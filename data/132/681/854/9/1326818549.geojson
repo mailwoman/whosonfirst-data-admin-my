@@ -27,6 +27,12 @@
     "lbl:bbox":"110.31333,1.31333,110.35333,1.35333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804108298448: \"4132b126-fa5b-47f9-8aec-51c8f6ebd53b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765480
+        "gn:id":1765480,
+        "ovtr:id":"4132b126-fa5b-47f9-8aec-51c8f6ebd53b"
     },
     "wof:country":"MY",
     "wof:geomhash":"05c1d32ad7b7c890efe6d3572dd8f62f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326818549,
-    "wof:lastmodified":1566642023,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Petag",
     "wof:parent_id":890488875,
     "wof:placetype":"locality",

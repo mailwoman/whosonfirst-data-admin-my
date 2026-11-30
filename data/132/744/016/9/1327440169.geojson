@@ -26,6 +26,12 @@
     "lbl:bbox":"100.32557,6.0886,100.36557,6.1286",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620918864861: \"c6cf0182-ff44-44a5-89ff-9d461ac0c9e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6807217
+        "gn:id":6807217,
+        "ovtr:id":"c6cf0182-ff44-44a5-89ff-9d461ac0c9e9"
     },
     "wof:country":"MY",
     "wof:geomhash":"81ab864088a727bc01f23db4abb34eb8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327440169,
-    "wof:lastmodified":1566642204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Kelang Tebu",
     "wof:parent_id":890490361,
     "wof:placetype":"locality",

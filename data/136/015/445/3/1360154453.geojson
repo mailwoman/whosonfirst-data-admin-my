@@ -26,6 +26,12 @@
     "lbl:bbox":"116.39667,6.06333,116.43667,6.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8717847067872: \"44c1c379-0f33-4577-971f-1ca23bfb36ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770431
+        "gn:id":1770431,
+        "ovtr:id":"44c1c379-0f33-4577-971f-1ca23bfb36ba"
     },
     "wof:country":"MY",
     "wof:geomhash":"9cc8cc49d61dc3a01bb5502fcddaafbb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360154453,
-    "wof:lastmodified":1566643708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bongol",
     "wof:parent_id":1108696541,
     "wof:placetype":"locality",

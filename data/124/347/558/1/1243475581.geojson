@@ -26,6 +26,12 @@
     "lbl:bbox":"100.74667,5.24667,100.78667,5.28667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8879291334904: \"8288f7fb-70f5-44e7-b2fd-39cdf53476a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763838
+        "gn:id":1763838,
+        "ovtr:id":"8288f7fb-70f5-44e7-b2fd-39cdf53476a4"
     },
     "wof:country":"MY",
     "wof:geomhash":"ec24b3c81f0aa602b6a6b63be8545cdd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243475581,
-    "wof:lastmodified":1566644143,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sungai Rambutan",
     "wof:parent_id":890489813,
     "wof:placetype":"locality",

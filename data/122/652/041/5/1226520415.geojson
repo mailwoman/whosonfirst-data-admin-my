@@ -26,6 +26,12 @@
     "lbl:bbox":"115.3905,4.7501,115.4305,4.7901",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8206552566321: \"33ddd24d-ccd3-495f-ac7a-733de5de3453\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,6 +48,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1756983,
+        "ovtr:id":"33ddd24d-ccd3-495f-ac7a-733de5de3453",
         "wk:page":"Long_Sabuloh"
     },
     "wof:country":"MY",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226520415,
-    "wof:lastmodified":1566644610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Long Sabuloh",
     "wof:parent_id":1108696445,
     "wof:placetype":"locality",

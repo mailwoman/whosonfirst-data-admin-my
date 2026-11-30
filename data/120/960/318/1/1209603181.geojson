@@ -26,6 +26,12 @@
     "lbl:bbox":"110.56333,1.13,110.60333,1.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8491286144024: \"7bedf5d2-951e-4459-b4ea-f71591515eed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764848
+        "gn:id":1764848,
+        "ovtr:id":"7bedf5d2-951e-4459-b4ea-f71591515eed"
     },
     "wof:country":"MY",
     "wof:geomhash":"bd1c55b09f28b21005bb0cf1a8ad9960",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209603181,
-    "wof:lastmodified":1566643263,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Saroban",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

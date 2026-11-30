@@ -26,6 +26,12 @@
     "lbl:bbox":"102.14667,5.93,102.18667,5.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485138907246: \"d1b2ed4a-6657-48c9-8d91-e5f0a59beab7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1762538
+        "gn:id":1762538,
+        "ovtr:id":"d1b2ed4a-6657-48c9-8d91-e5f0a59beab7"
     },
     "wof:country":"MY",
     "wof:geomhash":"b0a82241dfc6680caa9dce865f4c2096",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343773695,
-    "wof:lastmodified":1566642426,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tok Lebai",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

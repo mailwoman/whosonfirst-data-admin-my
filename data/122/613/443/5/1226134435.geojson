@@ -26,6 +26,12 @@
     "lbl:bbox":"100.86333,4.34667,100.90333,4.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8244549057217: \"afbb0773-125e-4559-ba6b-2d9ca54f3315\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765235
+        "gn:id":1765235,
+        "ovtr:id":"afbb0773-125e-4559-ba6b-2d9ca54f3315"
     },
     "wof:country":"MY",
     "wof:geomhash":"3de78f6c7054869c0827acbc2c37ee6a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226134435,
-    "wof:lastmodified":1566644560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pulau Pisang",
     "wof:parent_id":890489811,
     "wof:placetype":"locality",

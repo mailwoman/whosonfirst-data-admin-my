@@ -26,6 +26,12 @@
     "lbl:bbox":"116.1611,5.3589,116.2011,5.3989",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8280956222725: \"bc97d1bc-f0fa-4482-b2e1-b959a952b5f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7588802
+        "gn:id":7588802,
+        "ovtr:id":"bc97d1bc-f0fa-4482-b2e1-b959a952b5f5"
     },
     "wof:country":"MY",
     "wof:geomhash":"0a401202b8c902059055accd2a8e4fa0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243436485,
-    "wof:lastmodified":1566644275,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Tudan Baharu",
     "wof:parent_id":1108696411,
     "wof:placetype":"locality",

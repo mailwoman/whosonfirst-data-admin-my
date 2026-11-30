@@ -26,6 +26,12 @@
     "lbl:bbox":"103.0242,5.3665,103.0642,5.4065",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8488335782681: \"66f94e79-da64-413f-aed9-db6a396a56c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766010
+        "gn:id":1766010,
+        "ovtr:id":"66f94e79-da64-413f-aed9-db6a396a56c5"
     },
     "wof:country":"MY",
     "wof:geomhash":"91cbca94fb51bd38a125ab0ee95a2def",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293466213,
-    "wof:lastmodified":1566642695,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Pasir Putih",
     "wof:parent_id":890490947,
     "wof:placetype":"locality",

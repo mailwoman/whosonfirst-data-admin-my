@@ -26,6 +26,12 @@
     "lbl:bbox":"110.18,1.51333,110.22,1.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8647147878878: \"a15d861c-3a02-4aaa-a2a4-c857412ce1cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764931
+        "gn:id":1764931,
+        "ovtr:id":"a15d861c-3a02-4aaa-a2a4-c857412ce1cb"
     },
     "wof:country":"MY",
     "wof:geomhash":"95f5f37a41dddd6daf6c8dbfec54e81b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243442303,
-    "wof:lastmodified":1566644270,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sagah",
     "wof:parent_id":1108696381,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.16333,5.91333,102.20333,5.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8287555112097: \"923d7c97-36cd-4c7c-b9ea-eeaca86c7acd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768983
+        "gn:id":1768983,
+        "ovtr:id":"923d7c97-36cd-4c7c-b9ea-eeaca86c7acd"
     },
     "wof:country":"MY",
     "wof:geomhash":"9dfb92f4578a11afafce3d9dbc4d24ac",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276240035,
-    "wof:lastmodified":1566643045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Jabo",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

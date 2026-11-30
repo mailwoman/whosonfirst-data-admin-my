@@ -26,6 +26,12 @@
     "lbl:bbox":"102.46333,5.69667,102.50333,5.73667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8436441574697: \"bcea2867-0d14-4187-82c8-ad6d26cc287c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769433
+        "gn:id":1769433,
+        "ovtr:id":"bcea2867-0d14-4187-82c8-ad6d26cc287c"
     },
     "wof:country":"MY",
     "wof:geomhash":"026e5b1b7187c07024164d4e0d708079",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209702027,
-    "wof:lastmodified":1566643191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Gaung",
     "wof:parent_id":890488399,
     "wof:placetype":"locality",

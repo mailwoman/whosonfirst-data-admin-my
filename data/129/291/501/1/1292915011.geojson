@@ -26,6 +26,12 @@
     "lbl:bbox":"102.26333,6.03,102.30333,6.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8134992853218: \"99b4273f-026e-42e8-acde-e170e8949a0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768326
+        "gn:id":1768326,
+        "ovtr:id":"99b4273f-026e-42e8-acde-e170e8949a0e"
     },
     "wof:country":"MY",
     "wof:geomhash":"63be50129651447e82539e220cd7b2bf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292915011,
-    "wof:lastmodified":1566642800,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Keranji",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

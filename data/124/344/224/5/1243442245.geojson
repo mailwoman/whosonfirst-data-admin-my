@@ -27,6 +27,12 @@
     "lbl:bbox":"110.09667,1.43,110.13667,1.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8425691253355: \"b7a8e769-ce5d-481a-a6ce-b9180aaea4f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769327
+        "gn:id":1769327,
+        "ovtr:id":"b7a8e769-ce5d-481a-a6ce-b9180aaea4f9"
     },
     "wof:country":"MY",
     "wof:geomhash":"8120924831aed95f67fc2e4303f8ae00",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243442245,
-    "wof:lastmodified":1566644269,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Gerogo",
     "wof:parent_id":1108696381,
     "wof:placetype":"locality",

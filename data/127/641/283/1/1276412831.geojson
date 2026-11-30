@@ -26,6 +26,12 @@
     "lbl:bbox":"116.1194,5.3161,116.1594,5.3561",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651809075273: \"794eef6f-6f06-487b-9c2f-c1f5ae26c279\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1751827
+        "gn:id":1751827,
+        "ovtr:id":"794eef6f-6f06-487b-9c2f-c1f5ae26c279"
     },
     "wof:country":"MY",
     "wof:geomhash":"ce6d7dbbab9c34f7bfc7b35fca8cdff1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276412831,
-    "wof:lastmodified":1566643052,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Ptikang Laut",
     "wof:parent_id":1108696411,
     "wof:placetype":"locality",

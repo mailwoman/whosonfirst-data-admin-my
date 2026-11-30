@@ -26,6 +26,12 @@
     "lbl:bbox":"102.24667,6.06333,102.28667,6.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8295027569183: \"845fd951-ac07-4f3e-ba6d-cbdb60d961d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768843
+        "gn:id":1768843,
+        "ovtr:id":"845fd951-ac07-4f3e-ba6d-cbdb60d961d7"
     },
     "wof:country":"MY",
     "wof:geomhash":"014b0cf51830eaf1cae0d8c86c4c780c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360186413,
-    "wof:lastmodified":1566643745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Jelatang",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

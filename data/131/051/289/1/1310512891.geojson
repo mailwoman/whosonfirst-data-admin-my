@@ -26,6 +26,12 @@
     "lbl:bbox":"102.28,5.89667,102.32,5.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851333583902: \"5626edee-7ac9-4950-b9ad-8e495c044073\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770367
+        "gn:id":1770367,
+        "ovtr:id":"5626edee-7ac9-4950-b9ad-8e495c044073"
     },
     "wof:country":"MY",
     "wof:geomhash":"8c3d14b29918b22cfbcb72ef13322d5e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310512891,
-    "wof:lastmodified":1566643691,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bukit Akar",
     "wof:parent_id":890488991,
     "wof:placetype":"locality",

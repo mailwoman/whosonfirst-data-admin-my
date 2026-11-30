@@ -26,6 +26,12 @@
     "lbl:bbox":"100.73,4.31333,100.77,4.35333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8479000372974: \"909e2f79-8812-46cd-be51-38944b07ccf9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765141
+        "gn:id":1765141,
+        "ovtr:id":"909e2f79-8812-46cd-be51-38944b07ccf9"
     },
     "wof:country":"MY",
     "wof:geomhash":"f0965eda16857ad66d5c7d550ef1e885",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260204653,
-    "wof:lastmodified":1566643465,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Rajah Hitam",
     "wof:parent_id":1108696459,
     "wof:placetype":"locality",

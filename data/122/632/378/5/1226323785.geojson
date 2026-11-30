@@ -27,6 +27,12 @@
     "lbl:bbox":"114.94667,4.63,114.98667,4.67",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611243014105: \"24796ad4-9e7b-40c4-921a-f18d1454eab5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771243
+        "gn:id":1771243,
+        "ovtr:id":"24796ad4-9e7b-40c4-921a-f18d1454eab5"
     },
     "wof:country":"MY",
     "wof:geomhash":"752d64f5a03e4b8d6003b37536e0cae3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226323785,
-    "wof:lastmodified":1566644532,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bakol",
     "wof:parent_id":1108696449,
     "wof:placetype":"locality",

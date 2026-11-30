@@ -26,6 +26,12 @@
     "lbl:bbox":"101.29667,2.91333,101.33667,2.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161385418243: \"eae1c159-aa6f-47f8-8d31-0348ef40ce0c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765616
+        "gn:id":1765616,
+        "ovtr:id":"eae1c159-aa6f-47f8-8d31-0348ef40ce0c"
     },
     "wof:country":"MY",
     "wof:geomhash":"ac2e6e2159c13571afe0a4b4f1a78a4b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360103293,
-    "wof:lastmodified":1566643770,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Perigi Nanas",
     "wof:parent_id":1108696415,
     "wof:placetype":"locality",

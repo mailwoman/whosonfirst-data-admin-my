@@ -26,6 +26,12 @@
     "lbl:bbox":"102.34667,6.08,102.38667,6.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8513355262316: \"dc8638a8-acd2-451c-b48a-cf76e3edb08d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1762540
+        "gn:id":1762540,
+        "ovtr:id":"dc8638a8-acd2-451c-b48a-cf76e3edb08d"
     },
     "wof:country":"MY",
     "wof:geomhash":"1ae4c590c87de3ce855ae283ca86cc3c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293489525,
-    "wof:lastmodified":1566642708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tok Lada",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

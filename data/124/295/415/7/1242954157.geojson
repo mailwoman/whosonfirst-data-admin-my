@@ -26,6 +26,12 @@
     "lbl:bbox":"109.66259,1.59885,109.70259,1.63885",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204052444964: \"c92ca5c6-06a9-4dc3-8f3d-d7623bf33285\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1737007,
+        "ovtr:id":"c92ca5c6-06a9-4dc3-8f3d-d7623bf33285",
         "wk:page":"Biawak"
     },
     "wof:country":"MY",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242954157,
-    "wof:lastmodified":1566644105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Biawak",
     "wof:parent_id":1108696453,
     "wof:placetype":"locality",

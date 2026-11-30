@@ -26,6 +26,12 @@
     "lbl:bbox":"110.43,1.48,110.47,1.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8317343018921: \"00d07e9e-3dc4-4dbf-a6db-553a38820f53\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764131
+        "gn:id":1764131,
+        "ovtr:id":"00d07e9e-3dc4-4dbf-a6db-553a38820f53"
     },
     "wof:country":"MY",
     "wof:geomhash":"76cc27939d9819044c831f9b9d6caee2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277054167,
-    "wof:lastmodified":1566643009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sungai Batu",
     "wof:parent_id":1108696499,
     "wof:placetype":"locality",

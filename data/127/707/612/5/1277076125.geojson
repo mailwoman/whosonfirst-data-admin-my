@@ -26,6 +26,12 @@
     "lbl:bbox":"102.23,5.93,102.27,5.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8789281917690: \"09aab449-7d24-47d8-83ce-3e6413f8f6b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766244
+        "gn:id":1766244,
+        "ovtr:id":"09aab449-7d24-47d8-83ce-3e6413f8f6b7"
     },
     "wof:country":"MY",
     "wof:geomhash":"e4e526856247acdd0609e5f063c1a400",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277076125,
-    "wof:lastmodified":1566642899,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pangkal Kuang",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

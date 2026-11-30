@@ -26,6 +26,12 @@
     "lbl:bbox":"101.04667,5.18,101.08667,5.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8244655412714: \"e1ffcd22-04e5-4d26-ad87-b69b590e6670\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1734365
+        "gn:id":1734365,
+        "ovtr:id":"e1ffcd22-04e5-4d26-ad87-b69b590e6670"
     },
     "wof:country":"MY",
     "wof:geomhash":"bf9f9ec82df443bd0cf00ebbf29b5da1",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209609793,
-    "wof:lastmodified":1566643261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Baharu Air Kala",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

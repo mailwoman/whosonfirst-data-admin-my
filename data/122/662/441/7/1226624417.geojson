@@ -27,6 +27,12 @@
     "lbl:bbox":"110.58,1.14667,110.62,1.18667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8283822223531: \"8af6ef5b-dcbf-47e5-9143-cb5f24bbc1a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771615
+        "gn:id":1771615,
+        "ovtr:id":"8af6ef5b-dcbf-47e5-9143-cb5f24bbc1a1"
     },
     "wof:country":"MY",
     "wof:geomhash":"cd2d73606e7d92e70f36c449ffac6d7b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226624417,
-    "wof:lastmodified":1566644627,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Ampungan",
     "wof:parent_id":1108696511,
     "wof:placetype":"locality",

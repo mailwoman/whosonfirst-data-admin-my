@@ -26,6 +26,12 @@
     "lbl:bbox":"110.13,1.49667,110.17,1.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8121854204974: \"9cf95254-f7ef-44f5-b953-1c03e016ae48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764729
+        "gn:id":1764729,
+        "ovtr:id":"9cf95254-f7ef-44f5-b953-1c03e016ae48"
     },
     "wof:country":"MY",
     "wof:geomhash":"1b8bf861113db6224f25a1e232d89307",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326918533,
-    "wof:lastmodified":1566642190,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Segong",
     "wof:parent_id":1108696381,
     "wof:placetype":"locality",

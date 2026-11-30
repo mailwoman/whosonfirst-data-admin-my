@@ -26,6 +26,12 @@
     "lbl:bbox":"102.16333,6.03,102.20333,6.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8236063912131: \"3f453172-e89f-46ad-896f-e3da333b7d62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769025
+        "gn:id":1769025,
+        "ovtr:id":"3f453172-e89f-46ad-896f-e3da333b7d62"
     },
     "wof:country":"MY",
     "wof:geomhash":"38909019ddc09e68fcbdae2617bef749",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276555465,
-    "wof:lastmodified":1566643071,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Hutan Pasir",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"103.0535,5.1739,103.0935,5.2139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8578382635073: \"8e001022-7606-4871-a8be-caf775bc4c32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771675
+        "gn:id":1771675,
+        "ovtr:id":"8e001022-7606-4871-a8be-caf775bc4c32"
     },
     "wof:country":"MY",
     "wof:geomhash":"84b3a7b2d7299032b553c4c68f425fe3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259865941,
-    "wof:lastmodified":1566644422,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Alur Limbat",
     "wof:parent_id":890490535,
     "wof:placetype":"locality",

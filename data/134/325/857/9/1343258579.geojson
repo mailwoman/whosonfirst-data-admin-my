@@ -27,6 +27,12 @@
     "lbl:bbox":"100.39667,5.48,100.43667,5.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330349461761: \"db2b097f-e9a8-4d00-b9d0-c3d481cf74a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765585
+        "gn:id":1765585,
+        "ovtr:id":"db2b097f-e9a8-4d00-b9d0-c3d481cf74a1"
     },
     "wof:country":"MY",
     "wof:geomhash":"6191aae70c2ef1c62a1391784bb8c1b7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343258579,
-    "wof:lastmodified":1566642454,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Permatang Bogak",
     "wof:parent_id":890490327,
     "wof:placetype":"locality",

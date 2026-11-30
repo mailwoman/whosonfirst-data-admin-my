@@ -26,6 +26,12 @@
     "lbl:bbox":"102.16333,5.99667,102.20333,6.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8825101902550: \"8c38f0ea-a658-4cd8-bd8e-cb52d168ec0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763711
+        "gn:id":1763711,
+        "ovtr:id":"8c38f0ea-a658-4cd8-bd8e-cb52d168ec0d"
     },
     "wof:country":"MY",
     "wof:geomhash":"cfa53dc0ce937d541355f5800b11a370",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260190311,
-    "wof:lastmodified":1566643506,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Surau",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

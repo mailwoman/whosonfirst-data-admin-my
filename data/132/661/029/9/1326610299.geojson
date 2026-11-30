@@ -26,6 +26,12 @@
     "lbl:bbox":"100.8672,3.7637,100.9072,3.8037",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271216173624: \"70c8f3a3-a660-4162-8f4a-9260fa14d86e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764335
+        "gn:id":1764335,
+        "ovtr:id":"70c8f3a3-a660-4162-8f4a-9260fa14d86e"
     },
     "wof:country":"MY",
     "wof:geomhash":"c3b38d4cb3399f1c835ac489bd3008e3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326610299,
-    "wof:lastmodified":1566642062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Simpang Ampat Bagan Nakhoda Omar",
     "wof:parent_id":890490813,
     "wof:placetype":"locality",

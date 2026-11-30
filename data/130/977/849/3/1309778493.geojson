@@ -26,6 +26,12 @@
     "lbl:bbox":"116.1734,5.3392,116.2134,5.3792",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8164299459448: \"7423011a-eda8-4461-9c37-d333c9b7ec1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7588819
+        "gn:id":7588819,
+        "ovtr:id":"7423011a-eda8-4461-9c37-d333c9b7ec1e"
     },
     "wof:country":"MY",
     "wof:geomhash":"91abf7a985b8a6cdd53312a1d9e638b2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309778493,
-    "wof:lastmodified":1566643806,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Tigat",
     "wof:parent_id":1108696411,
     "wof:placetype":"locality",

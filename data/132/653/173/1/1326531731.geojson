@@ -26,6 +26,12 @@
     "lbl:bbox":"102.13,6.09667,102.17,6.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8090350517617: \"7d1eaede-7354-4902-ba3a-23973c745982\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770648
+        "gn:id":1770648,
+        "ovtr:id":"7d1eaede-7354-4902-ba3a-23973c745982"
     },
     "wof:country":"MY",
     "wof:geomhash":"05c62c74b2a1926a478c3d01fd52c111",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326531731,
-    "wof:lastmodified":1566642196,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bendang Gunchil",
     "wof:parent_id":890489803,
     "wof:placetype":"locality",

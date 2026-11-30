@@ -26,6 +26,12 @@
     "lbl:bbox":"102.195,3.8536,102.235,3.8936",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397192992636: \"629ba7c7-deb8-4023-8654-278153b24f2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7649401
+        "gn:id":7649401,
+        "ovtr:id":"629ba7c7-deb8-4023-8654-278153b24f2b"
     },
     "wof:country":"MY",
     "wof:geomhash":"d31aeb6003e75fc07e441f605aa53e44",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276864395,
-    "wof:lastmodified":1566642902,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Perluk",
     "wof:parent_id":890489541,
     "wof:placetype":"locality",

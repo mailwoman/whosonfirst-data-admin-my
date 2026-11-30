@@ -26,6 +26,12 @@
     "lbl:bbox":"102.36333,5.93,102.40333,5.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8805924737606: \"38212958-cf03-4feb-bbbc-6ec6dcda9982\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769084
+        "gn:id":1769084,
+        "ovtr:id":"38212958-cf03-4feb-bbbc-6ec6dcda9982"
     },
     "wof:country":"MY",
     "wof:geomhash":"e5a5a63aa2f229940615269d0ce8f214",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343763815,
-    "wof:lastmodified":1566642447,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Haji Bowek",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

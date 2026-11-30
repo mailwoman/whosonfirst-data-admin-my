@@ -27,6 +27,12 @@
     "lbl:bbox":"114.81333,4.71333,114.85333,4.75333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8801108198982: \"4b5cd37e-cede-405e-9807-6ed6627e6671\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768997
+        "gn:id":1768997,
+        "ovtr:id":"4b5cd37e-cede-405e-9807-6ed6627e6671"
     },
     "wof:country":"MY",
     "wof:geomhash":"ca3a2bc0554ced18c8df387da42d90ee",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209997625,
-    "wof:lastmodified":1566643181,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Ipai",
     "wof:parent_id":1108696449,
     "wof:placetype":"locality",

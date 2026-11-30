@@ -26,6 +26,12 @@
     "lbl:bbox":"116.39667,4.51333,116.43667,4.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423756503843: \"a664160d-24f9-4e8f-883c-837e528f8335\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1759528
+        "gn:id":1759528,
+        "ovtr:id":"a664160d-24f9-4e8f-883c-837e528f8335"
     },
     "wof:country":"MY",
     "wof:geomhash":"5c350a885c94a387e515dd24bcf15682",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310087693,
-    "wof:lastmodified":1566643602,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuala Sabenait",
     "wof:parent_id":1108696483,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"116.508,6.2904,116.548,6.3304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8138075612737: \"8a9b3abf-8e86-4b61-8315-98b2022a74a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763513
+        "gn:id":1763513,
+        "ovtr:id":"8a9b3abf-8e86-4b61-8315-98b2022a74a5"
     },
     "wof:country":"MY",
     "wof:geomhash":"d5cb3b10629d6de1ab8ee5db8e174e75",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260163205,
-    "wof:lastmodified":1566643479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Tangkurus",
     "wof:parent_id":1108696421,
     "wof:placetype":"locality",

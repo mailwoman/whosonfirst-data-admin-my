@@ -26,6 +26,12 @@
     "lbl:bbox":"102.33,6.04667,102.37,6.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8116660166424: \"b6c8bc7d-bd46-42d7-8e13-a24ba035ebb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765753
+        "gn:id":1765753,
+        "ovtr:id":"b6c8bc7d-bd46-42d7-8e13-a24ba035ebb9"
     },
     "wof:country":"MY",
     "wof:geomhash":"3352a44699e953d501794a98f1c8417e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276665125,
-    "wof:lastmodified":1566642987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Penghulu Kob",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

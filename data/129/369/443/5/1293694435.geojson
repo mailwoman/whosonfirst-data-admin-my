@@ -26,6 +26,12 @@
     "lbl:bbox":"102.13,6.18,102.17,6.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281943175863: \"8355e6ec-9efb-4cdc-8887-bb201b742cd7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765705
+        "gn:id":1765705,
+        "ovtr:id":"8355e6ec-9efb-4cdc-8887-bb201b742cd7"
     },
     "wof:country":"MY",
     "wof:geomhash":"6feaaa362449eb446f78489f8e0c880a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293694435,
-    "wof:lastmodified":1566642772,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pengkalan Nangka",
     "wof:parent_id":890489803,
     "wof:placetype":"locality",

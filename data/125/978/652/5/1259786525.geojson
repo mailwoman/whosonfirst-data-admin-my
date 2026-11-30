@@ -26,6 +26,12 @@
     "lbl:bbox":"100.26651,6.0766,100.30651,6.1166",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8846203059207: \"35017ae0-613c-46f5-b1b2-3699356b3cba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6807287
+        "gn:id":6807287,
+        "ovtr:id":"35017ae0-613c-46f5-b1b2-3699356b3cba"
     },
     "wof:country":"MY",
     "wof:geomhash":"81797a27987b0004d0997f43508eb552",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259786525,
-    "wof:lastmodified":1566644339,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung China",
     "wof:parent_id":890490361,
     "wof:placetype":"locality",

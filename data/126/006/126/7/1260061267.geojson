@@ -26,6 +26,12 @@
     "lbl:bbox":"111.13725,1.21649,111.17725,1.25649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8821871939813: \"3c7efecb-d635-4e74-b4dc-2fbe487b839e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8430541
+        "gn:id":8430541,
+        "ovtr:id":"3c7efecb-d635-4e74-b4dc-2fbe487b839e"
     },
     "wof:country":"MY",
     "wof:geomhash":"eb43b0c8325ac988cd03c117bec7ee59",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260061267,
-    "wof:lastmodified":1566643463,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kranggas",
     "wof:parent_id":1108696523,
     "wof:placetype":"locality",

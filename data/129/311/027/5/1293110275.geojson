@@ -26,6 +26,12 @@
     "lbl:bbox":"102.14667,5.86333,102.18667,5.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8215812382642: \"c01b7e4c-afa1-4791-b1ca-f32fa16763c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766316
+        "gn:id":1766316,
+        "ovtr:id":"c01b7e4c-afa1-4791-b1ca-f32fa16763c7"
     },
     "wof:country":"MY",
     "wof:geomhash":"50f6895421115f8564cd0650b221d733",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293110275,
-    "wof:lastmodified":1566642828,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Paloh",
     "wof:parent_id":890490497,
     "wof:placetype":"locality",

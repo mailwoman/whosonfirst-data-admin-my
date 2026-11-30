@@ -26,6 +26,12 @@
     "lbl:bbox":"102.11333,6.06333,102.15333,6.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8000408196590: \"eda4c0df-7719-4088-a877-fa2e90d8dd86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771173
+        "gn:id":1771173,
+        "ovtr:id":"eda4c0df-7719-4088-a877-fa2e90d8dd86"
     },
     "wof:country":"MY",
     "wof:geomhash":"e4b42b2ed0abe8e34f2c54effb3a3adb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343663593,
-    "wof:lastmodified":1566642463,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Banggol",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

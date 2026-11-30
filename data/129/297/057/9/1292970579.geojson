@@ -26,6 +26,12 @@
     "lbl:bbox":"116.4354,6.2454,116.4754,6.2854",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8404147141486: \"07fb1c39-abac-4128-b2b7-1549060fd6a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763572
+        "gn:id":1763572,
+        "ovtr:id":"07fb1c39-abac-4128-b2b7-1549060fd6a9"
     },
     "wof:country":"MY",
     "wof:geomhash":"2d26e32ad5b7b6f2df910cbe4c9f34a2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1292970579,
-    "wof:lastmodified":1566642808,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tamu Darat",
     "wof:parent_id":1108696421,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.04667,6.03,102.08667,6.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8489735819621: \"23175d9b-3882-4622-aaaf-b59078c6fa22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1762505
+        "gn:id":1762505,
+        "ovtr:id":"23175d9b-3882-4622-aaaf-b59078c6fa22"
     },
     "wof:country":"MY",
     "wof:geomhash":"02df0f4a39d9604c3b6e7ebb8ac06cd8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226244597,
-    "wof:lastmodified":1566644587,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tok Sangkot",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

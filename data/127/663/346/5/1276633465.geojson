@@ -26,6 +26,12 @@
     "lbl:bbox":"110.51333,1.34667,110.55333,1.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8266767202463: \"c7159572-95cf-4240-8203-aeadc4a24dab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767121
+        "gn:id":1767121,
+        "ovtr:id":"c7159572-95cf-4240-8203-aeadc4a24dab"
     },
     "wof:country":"MY",
     "wof:geomhash":"a76bf7b3278dccbb56f6a6f38b000e6e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276633465,
-    "wof:lastmodified":1566643088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Mang",
     "wof:parent_id":1108696517,
     "wof:placetype":"locality",

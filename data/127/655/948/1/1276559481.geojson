@@ -26,6 +26,12 @@
     "lbl:bbox":"102.31333,5.98,102.35333,6.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8239827370734: \"69aac625-33d2-4b47-b4fd-abb2f0d53e74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764995
+        "gn:id":1764995,
+        "ovtr:id":"69aac625-33d2-4b47-b4fd-abb2f0d53e74"
     },
     "wof:country":"MY",
     "wof:geomhash":"f45014d2249aea28ad6ee2ce4b80bbf7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276559481,
-    "wof:lastmodified":1566643068,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Resam",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

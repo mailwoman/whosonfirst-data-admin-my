@@ -26,6 +26,12 @@
     "lbl:bbox":"110.58,1.19667,110.62,1.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8292423260616: \"dd99efe8-12d2-4dbe-a036-724656ecaf55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766763
+        "gn:id":1766763,
+        "ovtr:id":"dd99efe8-12d2-4dbe-a036-724656ecaf55"
     },
     "wof:country":"MY",
     "wof:geomhash":"bac57c1c38d9a1449b566e0633e035fc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226230615,
-    "wof:lastmodified":1566644582,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Munggu Kupi",
     "wof:parent_id":1108696511,
     "wof:placetype":"locality",

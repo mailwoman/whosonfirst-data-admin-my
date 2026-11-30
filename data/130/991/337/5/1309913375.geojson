@@ -27,6 +27,12 @@
     "lbl:bbox":"102.14667,6.03,102.18667,6.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8236853256876: \"f2f0b447-19f0-4e60-8ce6-983c52b85096\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768572
+        "gn:id":1768572,
+        "ovtr:id":"f2f0b447-19f0-4e60-8ce6-983c52b85096"
     },
     "wof:country":"MY",
     "wof:geomhash":"f478b6d5f097ab0561890c7fb887a0e5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309913375,
-    "wof:lastmodified":1566643788,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kasar",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

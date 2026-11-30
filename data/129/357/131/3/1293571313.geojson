@@ -26,6 +26,12 @@
     "lbl:bbox":"117.179,6.1469,117.219,6.1869",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796593625789: \"05d17b0d-2e4b-4ef3-b7b0-eff2b088813e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1736607
+        "gn:id":1736607,
+        "ovtr:id":"05d17b0d-2e4b-4ef3-b7b0-eff2b088813e"
     },
     "wof:country":"MY",
     "wof:geomhash":"fe07c09438c70090f70978d67bf0189f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293571313,
-    "wof:lastmodified":1566642768,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Linkabau",
     "wof:parent_id":1108696439,
     "wof:placetype":"locality",

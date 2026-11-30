@@ -26,6 +26,12 @@
     "lbl:bbox":"103.3735,4.7394,103.4135,4.7794",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898141985635: \"643151ca-487c-4bc7-a0c8-3f8a6e5632c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769859
+        "gn:id":1769859,
+        "ovtr:id":"643151ca-487c-4bc7-a0c8-3f8a6e5632c4"
     },
     "wof:country":"MY",
     "wof:geomhash":"421a63ccaa12e2a4c211eb35e67c5165",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243433573,
-    "wof:lastmodified":1566644273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Cik Lijah",
     "wof:parent_id":890490253,
     "wof:placetype":"locality",

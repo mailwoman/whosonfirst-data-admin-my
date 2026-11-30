@@ -26,6 +26,12 @@
     "lbl:bbox":"100.916,3.6733,100.956,3.7133",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781438398626: \"5345efc5-bcb4-4313-b1bf-3a2d1bd87581\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1781965
+        "gn:id":1781965,
+        "ovtr:id":"5345efc5-bcb4-4313-b1bf-3a2d1bd87581"
     },
     "wof:country":"MY",
     "wof:geomhash":"837a0010c2927f57bf294ea28e25562f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276632615,
-    "wof:lastmodified":1566643088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagan Sungai Burong",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

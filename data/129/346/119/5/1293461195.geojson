@@ -26,6 +26,12 @@
     "lbl:bbox":"102.7924,5.3309,102.8324,5.3709",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809750024830: \"c71d5a81-0fff-43c0-9ef1-3544d8eed8e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766846
+        "gn:id":1766846,
+        "ovtr:id":"c71d5a81-0fff-43c0-9ef1-3544d8eed8e1"
     },
     "wof:country":"MY",
     "wof:geomhash":"55054db04d8c5865b565ff2a65ee8acc",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293461195,
-    "wof:lastmodified":1566642696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Merbau Menyusup",
     "wof:parent_id":1108696513,
     "wof:placetype":"locality",

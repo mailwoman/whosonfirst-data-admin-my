@@ -27,6 +27,12 @@
     "lbl:bbox":"110.03,1.34667,110.07,1.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8646445432990: \"077bd469-1604-4e02-ae12-647d6ea71e61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764514
+        "gn:id":1764514,
+        "ovtr:id":"077bd469-1604-4e02-ae12-647d6ea71e61"
     },
     "wof:country":"MY",
     "wof:geomhash":"26dba05796662ca38541ceb5c658665c",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209503141,
-    "wof:lastmodified":1566643235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Serasot",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

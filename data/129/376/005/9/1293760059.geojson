@@ -27,6 +27,12 @@
     "lbl:bbox":"102.53278,5.75839,102.57278,5.79839",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8815646840865: \"be9535cc-234c-44c5-ab92-229204d14a16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769243
+        "gn:id":1769243,
+        "ovtr:id":"be9535cc-234c-44c5-ab92-229204d14a16"
     },
     "wof:country":"MY",
     "wof:geomhash":"0c0f51488159fd39aa515d52c1df6c5c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293760059,
-    "wof:lastmodified":1566642723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Gong Kempas",
     "wof:parent_id":890488399,
     "wof:placetype":"locality",

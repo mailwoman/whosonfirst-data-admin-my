@@ -26,6 +26,12 @@
     "lbl:bbox":"116.4438,6.23,116.4838,6.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8023896339249: \"25380698-9503-4080-a16b-bb91d17defc3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7417201
+        "gn:id":7417201,
+        "ovtr:id":"25380698-9503-4080-a16b-bb91d17defc3"
     },
     "wof:country":"MY",
     "wof:geomhash":"cff579dd126ca113ba05111986f8ebf2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242759927,
-    "wof:lastmodified":1566644089,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Ratau",
     "wof:parent_id":1108696421,
     "wof:placetype":"locality",

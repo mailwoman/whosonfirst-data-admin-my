@@ -26,6 +26,12 @@
     "lbl:bbox":"100.86255,5.68479,100.90255,5.72479",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8972859930481: \"6af89086-1489-4198-8ef7-25fd18e35aea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6805045
+        "gn:id":6805045,
+        "ovtr:id":"6af89086-1489-4198-8ef7-25fd18e35aea"
     },
     "wof:country":"MY",
     "wof:geomhash":"8f7109b2ca99d0957edb43be18e5d7b6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242580645,
-    "wof:lastmodified":1566644116,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Charok Bangkong",
     "wof:parent_id":1108696379,
     "wof:placetype":"locality",

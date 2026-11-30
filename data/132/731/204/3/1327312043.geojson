@@ -27,6 +27,12 @@
     "lbl:bbox":"110.53,1.34667,110.57,1.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8365339599288: \"de335936-744c-41de-b73b-6c38bfba2038\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766734
+        "gn:id":1766734,
+        "ovtr:id":"de335936-744c-41de-b73b-6c38bfba2038"
     },
     "wof:country":"MY",
     "wof:geomhash":"241b76997f7ba4a79607d4a8027d4428",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327312043,
-    "wof:lastmodified":1566642006,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Nakong",
     "wof:parent_id":1108696517,
     "wof:placetype":"locality",

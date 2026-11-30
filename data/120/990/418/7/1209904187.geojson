@@ -26,6 +26,12 @@
     "lbl:bbox":"110.83,1.46333,110.87,1.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397741363010: \"6b8597ee-b60e-4f5b-b72a-6acba9fbf5f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767214
+        "gn:id":1767214,
+        "ovtr:id":"6b8597ee-b60e-4f5b-b72a-6acba9fbf5f3"
     },
     "wof:country":"MY",
     "wof:geomhash":"e4198edb210d546ccdce0d3b5cea3f7d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209904187,
-    "wof:lastmodified":1566643174,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Lunying",
     "wof:parent_id":1108696517,
     "wof:placetype":"locality",

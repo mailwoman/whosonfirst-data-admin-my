@@ -26,6 +26,12 @@
     "lbl:bbox":"111.80077,1.02094,111.84077,1.06094",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8363688519812: \"c253345b-eaac-4eac-9dcd-47103b20a12e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1739400
+        "gn:id":1739400,
+        "ovtr:id":"c253345b-eaac-4eac-9dcd-47103b20a12e"
     },
     "wof:country":"MY",
     "wof:geomhash":"3802673f00265c08bbc0ae926bea1ec1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293270293,
-    "wof:lastmodified":1566642824,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Tinting Lalang",
     "wof:parent_id":1108696451,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"103.3808,4.3568,103.4208,4.3968",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637501148521: \"de389aec-abd3-42f7-b02d-ddad001b040f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1732953
+        "gn:id":1732953,
+        "ovtr:id":"de389aec-abd3-42f7-b02d-ddad001b040f"
     },
     "wof:country":"MY",
     "wof:geomhash":"c0cf4c1ba93470af41a37e2d34e801f7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1292987243,
-    "wof:lastmodified":1566642795,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Payuh",
     "wof:parent_id":890490801,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"101.38,3.23,101.42,3.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8066816590929: \"89e1a283-ee27-46e9-be47-8323579b0cdd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770266
+        "gn:id":1770266,
+        "ovtr:id":"89e1a283-ee27-46e9-be47-8323579b0cdd"
     },
     "wof:country":"MY",
     "wof:geomhash":"5cffaceb4274a57d1222971c69cb86b0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343280031,
-    "wof:lastmodified":1566642552,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bukit Hijau",
     "wof:parent_id":890488801,
     "wof:placetype":"locality",

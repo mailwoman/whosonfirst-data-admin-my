@@ -27,6 +27,12 @@
     "lbl:bbox":"116.41333,4.43,116.45333,4.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8630999037149: \"7f9b7731-bc2c-4481-84d4-5ecae0191d2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1759511
+        "gn:id":1759511,
+        "ovtr:id":"7f9b7731-bc2c-4481-84d4-5ecae0191d2b"
     },
     "wof:country":"MY",
     "wof:geomhash":"90b1fe6b8c97e9f89f6f8f07dffe1263",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276315373,
-    "wof:lastmodified":1566643119,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuala Temalasok",
     "wof:parent_id":1108696483,
     "wof:placetype":"locality",

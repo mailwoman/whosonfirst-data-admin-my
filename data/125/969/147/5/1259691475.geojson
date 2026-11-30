@@ -27,6 +27,12 @@
     "lbl:bbox":"102.38,6.01333,102.42,6.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8713383688276: \"d750179d-e82c-43e3-a539-6be2ebd65aec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771431
+        "gn:id":1771431,
+        "ovtr:id":"d750179d-e82c-43e3-a539-6be2ebd65aec"
     },
     "wof:country":"MY",
     "wof:geomhash":"6640baa06221b3214a64fd4ac638df76",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259691475,
-    "wof:lastmodified":1566644400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Badak",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

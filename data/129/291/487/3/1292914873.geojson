@@ -26,6 +26,12 @@
     "lbl:bbox":"102.08,5.89667,102.12,5.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8820267177117: \"c49c5858-a71c-4ee1-8e0a-74730abd1701\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770143
+        "gn:id":1770143,
+        "ovtr:id":"c49c5858-a71c-4ee1-8e0a-74730abd1701"
     },
     "wof:country":"MY",
     "wof:geomhash":"cfa31bf0a775ce38d3f0aa4bc932fbfc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292914873,
-    "wof:lastmodified":1566642801,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bukit Perah",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

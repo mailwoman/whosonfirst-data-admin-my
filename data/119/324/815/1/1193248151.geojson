@@ -26,6 +26,12 @@
     "lbl:bbox":"116.3079,6.2858,116.3479,6.3258",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8056205035997: \"fe2962a5-d613-4d77-b316-0fa1c5caf0f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771624
+        "gn:id":1771624,
+        "ovtr:id":"fe2962a5-d613-4d77-b316-0fa1c5caf0f8"
     },
     "wof:country":"MY",
     "wof:geomhash":"b73f7da533675df529223c66ea238849",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193248151,
-    "wof:lastmodified":1566643369,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Ambong",
     "wof:parent_id":1108696421,
     "wof:placetype":"locality",

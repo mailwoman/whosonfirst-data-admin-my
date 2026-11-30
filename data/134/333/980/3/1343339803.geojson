@@ -26,6 +26,12 @@
     "lbl:bbox":"110.21333,1.38,110.25333,1.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860815189231: \"82c01f7d-6f8a-412d-b157-6868f51fed9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764730
+        "gn:id":1764730,
+        "ovtr:id":"82c01f7d-6f8a-412d-b157-6868f51fed9c"
     },
     "wof:country":"MY",
     "wof:geomhash":"23a530419b31e4e29c61864d55adb453",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343339803,
-    "wof:lastmodified":1566642503,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Segobang",
     "wof:parent_id":1108696381,
     "wof:placetype":"locality",

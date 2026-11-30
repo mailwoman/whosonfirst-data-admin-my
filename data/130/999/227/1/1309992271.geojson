@@ -26,6 +26,12 @@
     "lbl:bbox":"102.49667,5.68,102.53667,5.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8458609771499: \"f10a5291-fb26-4145-a7b5-551298f21975\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769195
+        "gn:id":1769195,
+        "ovtr:id":"f10a5291-fb26-4145-a7b5-551298f21975"
     },
     "wof:country":"MY",
     "wof:geomhash":"ee5d63346c040c09ed6dddf5e5e6c02d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309992271,
-    "wof:lastmodified":1566643800,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Gong Tanah Merah",
     "wof:parent_id":890488399,
     "wof:placetype":"locality",

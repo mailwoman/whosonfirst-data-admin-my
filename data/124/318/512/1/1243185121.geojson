@@ -26,6 +26,12 @@
     "lbl:bbox":"100.35894,6.26256,100.39894,6.30256",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8468946599527: \"24db53c2-cf2d-4ba0-8208-a53804164ecc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6820172
+        "gn:id":6820172,
+        "ovtr:id":"24db53c2-cf2d-4ba0-8208-a53804164ecc"
     },
     "wof:country":"MY",
     "wof:geomhash":"c0dccc9e6d84acac6e5764f68eca96a0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243185121,
-    "wof:lastmodified":1566644233,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Pulau Kechil",
     "wof:parent_id":890488625,
     "wof:placetype":"locality",

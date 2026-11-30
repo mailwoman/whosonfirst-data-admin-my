@@ -26,6 +26,12 @@
     "lbl:bbox":"100.39667,6.39667,100.43667,6.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245853110038: \"915a1185-f73c-4d4d-a6a9-40bce8d63a34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768809
+        "gn:id":1768809,
+        "ovtr:id":"915a1185-f73c-4d4d-a6a9-40bce8d63a34"
     },
     "wof:country":"MY",
     "wof:geomhash":"a04e8e57819105d192d243255b7f1373",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209119011,
-    "wof:lastmodified":1566643279,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Jenalik",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

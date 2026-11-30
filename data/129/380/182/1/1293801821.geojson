@@ -26,6 +26,12 @@
     "lbl:bbox":"103.4274,1.3611,103.4674,1.4011",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233514744815: \"9b47ff3e-7294-48e0-8c0d-4c101bbdae0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7858095
+        "gn:id":7858095,
+        "ovtr:id":"9b47ff3e-7294-48e0-8c0d-4c101bbdae0d"
     },
     "wof:country":"MY",
     "wof:geomhash":"bd205560fcbb2ffe3d510fe32f4d4b3e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293801821,
-    "wof:lastmodified":1566642845,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Penerok Hulu",
     "wof:parent_id":890491001,
     "wof:placetype":"locality",

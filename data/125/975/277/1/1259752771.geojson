@@ -26,6 +26,12 @@
     "lbl:bbox":"116.48064,6.43624,116.52064,6.47624",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8564005649231: \"a5a1f80f-b209-4a2d-a75d-2024f2cb1bbd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768658
+        "gn:id":1768658,
+        "ovtr:id":"a5a1f80f-b209-4a2d-a75d-2024f2cb1bbd"
     },
     "wof:country":"MY",
     "wof:geomhash":"3e72683d0d5f15b50a573c20e5109596",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259752771,
-    "wof:lastmodified":1566644420,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Keguraan",
     "wof:parent_id":1108696421,
     "wof:placetype":"locality",

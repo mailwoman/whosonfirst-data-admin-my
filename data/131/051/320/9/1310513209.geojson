@@ -26,6 +26,12 @@
     "lbl:bbox":"102.18,5.91333,102.22,5.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632042832862: \"1133d881-367d-4357-8c43-3f0d0a74c946\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769282
+        "gn:id":1769282,
+        "ovtr:id":"1133d881-367d-4357-8c43-3f0d0a74c946"
     },
     "wof:country":"MY",
     "wof:geomhash":"64f526888ab441f22ccf7835eafa735d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310513209,
-    "wof:lastmodified":1566643694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Gondang",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.36333,5.94667,102.40333,5.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8028309049099: \"eda07920-8f79-4a8c-9b59-3566ddb6884a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763167
+        "gn:id":1763167,
+        "ovtr:id":"eda07920-8f79-4a8c-9b59-3566ddb6884a"
     },
     "wof:country":"MY",
     "wof:geomhash":"dd50499629c3d807c33aefed77067dfa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260082123,
-    "wof:lastmodified":1566643451,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Telaga Ara",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

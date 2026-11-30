@@ -26,6 +26,12 @@
     "lbl:bbox":"102.33,6.04667,102.37,6.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300659996252: \"9f616f63-8b46-42fc-abec-5b2974a7c02f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768800
+        "gn:id":1768800,
+        "ovtr:id":"9f616f63-8b46-42fc-abec-5b2974a7c02f"
     },
     "wof:country":"MY",
     "wof:geomhash":"3352a44699e953d501794a98f1c8417e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209916015,
-    "wof:lastmodified":1566643147,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Jenera",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"116.2497,5.4259,116.2897,5.4659",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415157556370: \"64fe025a-3968-4fe1-a876-fab94882256e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7781932
+        "gn:id":7781932,
+        "ovtr:id":"64fe025a-3968-4fe1-a876-fab94882256e"
     },
     "wof:country":"MY",
     "wof:geomhash":"ee46be52516b838346da89f964f0e5b5",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293472047,
-    "wof:lastmodified":1566642732,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Kepayan Baru",
     "wof:parent_id":1108696411,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.14667,5.94667,102.18667,5.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506362726465: \"30876b6a-c445-43bd-8d00-0d46f8b59377\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770009
+        "gn:id":1770009,
+        "ovtr:id":"30876b6a-c445-43bd-8d00-0d46f8b59377"
     },
     "wof:country":"MY",
     "wof:geomhash":"ed1281bc8c6a491520f36deccac95479",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310212479,
-    "wof:lastmodified":1566643657,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bunut Budu",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

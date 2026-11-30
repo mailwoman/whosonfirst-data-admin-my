@@ -26,6 +26,12 @@
     "lbl:bbox":"100.83,5.06333,100.87,5.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8460190179023: \"d88f0d97-b585-435f-9dfa-2f047a480b85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766199
+        "gn:id":1766199,
+        "ovtr:id":"d88f0d97-b585-435f-9dfa-2f047a480b85"
     },
     "wof:country":"MY",
     "wof:geomhash":"1615e4f4753e26d02b56504e41d3b3ec",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209707255,
-    "wof:lastmodified":1566643191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pantai Besar",
     "wof:parent_id":890490803,
     "wof:placetype":"locality",

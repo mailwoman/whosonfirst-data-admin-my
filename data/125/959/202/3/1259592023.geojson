@@ -27,6 +27,12 @@
     "lbl:bbox":"100.52861,5.15397,100.56861,5.19397",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8983014038741: \"f02ef63a-16fa-473e-84e9-58a79c70bb4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1742758
+        "gn:id":1742758,
+        "ovtr:id":"f02ef63a-16fa-473e-84e9-58a79c70bb4c"
     },
     "wof:country":"MY",
     "wof:geomhash":"b8acd65f15e2cd103e1db89d269ff1f0",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259592023,
-    "wof:lastmodified":1566644376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Sungai Kecil Hilir",
     "wof:parent_id":890490371,
     "wof:placetype":"locality",

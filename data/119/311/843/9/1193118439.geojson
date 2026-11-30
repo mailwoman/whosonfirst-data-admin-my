@@ -26,6 +26,12 @@
     "lbl:bbox":"113.59667,3.69667,113.63667,3.73667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8937791026849: \"1a1bd9e0-3c74-475d-b6c4-d51f69643139\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763190
+        "gn:id":1763190,
+        "ovtr:id":"1a1bd9e0-3c74-475d-b6c4-d51f69643139"
     },
     "wof:country":"MY",
     "wof:geomhash":"007b4bd24852d167c6a313477534e641",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193118439,
-    "wof:lastmodified":1566643411,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tegaging",
     "wof:parent_id":890488483,
     "wof:placetype":"locality",

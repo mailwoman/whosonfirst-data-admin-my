@@ -26,6 +26,12 @@
     "lbl:bbox":"102.18,5.89667,102.22,5.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8777495253868: \"6c67c95c-1cdc-4752-9234-e530b67dbc91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766023
+        "gn:id":1766023,
+        "ovtr:id":"6c67c95c-1cdc-4752-9234-e530b67dbc91"
     },
     "wof:country":"MY",
     "wof:geomhash":"056ff2c90c4bf60388ce1029c5f05ac7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293294551,
-    "wof:lastmodified":1566642830,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pasir Parit",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

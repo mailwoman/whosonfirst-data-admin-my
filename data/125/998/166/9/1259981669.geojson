@@ -26,6 +26,12 @@
     "lbl:bbox":"102.16333,6.01333,102.20333,6.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8290593892902: \"44d6ecca-c000-418c-8fe1-2f86f7ef8faf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769177
+        "gn:id":1769177,
+        "ovtr:id":"44d6ecca-c000-418c-8fe1-2f86f7ef8faf"
     },
     "wof:country":"MY",
     "wof:geomhash":"d87ea8fa76078dd17c6a2a08e6165e5d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259981669,
-    "wof:lastmodified":1566644286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Gua",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

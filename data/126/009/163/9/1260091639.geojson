@@ -26,6 +26,12 @@
     "lbl:bbox":"102.11333,6.11333,102.15333,6.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8116167889160: \"2251437c-6cf1-4709-8613-e2ab8b6fcf76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771105
+        "gn:id":1771105,
+        "ovtr:id":"2251437c-6cf1-4709-8613-e2ab8b6fcf76"
     },
     "wof:country":"MY",
     "wof:geomhash":"d2c8c41c46ed4a5c1fd8456382608857",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260091639,
-    "wof:lastmodified":1566643438,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Banggol Sekupang",
     "wof:parent_id":890489803,
     "wof:placetype":"locality",

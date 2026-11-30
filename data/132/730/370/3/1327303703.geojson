@@ -26,6 +26,12 @@
     "lbl:bbox":"116.1817,6.1675,116.2217,6.2075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8209008334019: \"672b4966-fe90-407f-a7e5-ba2639412b8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770051
+        "gn:id":1770051,
+        "ovtr:id":"672b4966-fe90-407f-a7e5-ba2639412b8d"
     },
     "wof:country":"MY",
     "wof:geomhash":"07a4e6527750a6176d5c083979ca3dc1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327303703,
-    "wof:lastmodified":1566642003,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Bulong",
     "wof:parent_id":1108696541,
     "wof:placetype":"locality",

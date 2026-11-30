@@ -26,6 +26,12 @@
     "lbl:bbox":"100.23488,5.26482,100.27488,5.30482",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8797107836513: \"a25acfc0-d5d6-4a92-9962-decd73a19b3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6812559
+        "gn:id":6812559,
+        "ovtr:id":"a25acfc0-d5d6-4a92-9962-decd73a19b3b"
     },
     "wof:country":"MY",
     "wof:geomhash":"27d1b5750eb41a6ec69ee236aff25827",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343751457,
-    "wof:lastmodified":1566642558,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Binjai",
     "wof:parent_id":890489155,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"110.39667,1.44667,110.43667,1.48667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8338540763114: \"5d9eb219-2392-4b2f-ae8c-60e8d195010c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764370
+        "gn:id":1764370,
+        "ovtr:id":"5d9eb219-2392-4b2f-ae8c-60e8d195010c"
     },
     "wof:country":"MY",
     "wof:geomhash":"00cf337396bdf12bad74bb88f9899f7f",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209402979,
-    "wof:lastmodified":1566643210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sigiting",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

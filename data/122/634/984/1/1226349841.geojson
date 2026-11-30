@@ -26,6 +26,12 @@
     "lbl:bbox":"102.34667,6.03,102.38667,6.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8828595505604: \"bde15f6d-e718-4c8b-85ac-ceb8d3ccae27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763422
+        "gn:id":1763422,
+        "ovtr:id":"bde15f6d-e718-4c8b-85ac-ceb8d3ccae27"
     },
     "wof:country":"MY",
     "wof:geomhash":"2f3cec5e62fa3cdf80c9aa034c50a8b4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226349841,
-    "wof:lastmodified":1566644499,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tanjong Hilir",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"101.89636,5.81324,101.93636,5.85324",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8954963862864: \"0202cd7b-e3db-448c-8ce1-7fdc03f41dd5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1734456
+        "gn:id":1734456,
+        "ovtr:id":"0202cd7b-e3db-448c-8ce1-7fdc03f41dd5"
     },
     "wof:country":"MY",
     "wof:geomhash":"1ccc0250ae3e828100487527d8b8ddd4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360297163,
-    "wof:lastmodified":1566643757,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Nibung",
     "wof:parent_id":890490497,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.12052,5.73555,102.16052,5.77555",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8046338942792: \"64fbbc3d-f54d-4f46-a8ab-41760d41f2af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1759039
+        "gn:id":1759039,
+        "ovtr:id":"64fbbc3d-f54d-4f46-a8ab-41760d41f2af"
     },
     "wof:country":"MY",
     "wof:geomhash":"e2da7034cfc179e7ce5b9dc0d977a605",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293786003,
-    "wof:lastmodified":1566642741,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kusial Baharu",
     "wof:parent_id":890490497,
     "wof:placetype":"locality",

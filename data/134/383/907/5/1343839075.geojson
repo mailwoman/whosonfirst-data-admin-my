@@ -26,6 +26,12 @@
     "lbl:bbox":"110.33,1.36333,110.37,1.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8726130829629: \"ebafcdc8-afbd-4855-91ed-dae214c375ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764373
+        "gn:id":1764373,
+        "ovtr:id":"ebafcdc8-afbd-4855-91ed-dae214c375ef"
     },
     "wof:country":"MY",
     "wof:geomhash":"4c1249f5725ca3e1367347f49c76c995",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343839075,
-    "wof:lastmodified":1566642418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sidanu",
     "wof:parent_id":890488875,
     "wof:placetype":"locality",

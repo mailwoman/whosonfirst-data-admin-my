@@ -27,6 +27,12 @@
     "lbl:bbox":"100.60405,5.84854,100.64405,5.88854",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756485920264: \"b2907c67-ce8e-4191-8f94-242416eca45f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767982
+        "gn:id":1767982,
+        "ovtr:id":"b2907c67-ce8e-4191-8f94-242416eca45f"
     },
     "wof:country":"MY",
     "wof:geomhash":"816c8aa149bb5615457e2c0b0b4371b0",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293500433,
-    "wof:lastmodified":1566642760,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Kuala Remain",
     "wof:parent_id":1108696515,
     "wof:placetype":"locality",

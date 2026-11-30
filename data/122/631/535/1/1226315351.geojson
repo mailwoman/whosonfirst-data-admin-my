@@ -26,6 +26,12 @@
     "lbl:bbox":"117.99347,4.2116,118.03347,4.2516",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177190473149: \"e282deb9-45dd-46de-ab25-f3172f294117\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1734196
+        "gn:id":1734196,
+        "ovtr:id":"e282deb9-45dd-46de-ab25-f3172f294117"
     },
     "wof:country":"MY",
     "wof:geomhash":"6efe5986f30189f7d67b5b6ab120df34",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226315351,
-    "wof:lastmodified":1566644649,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Batu Payong",
     "wof:parent_id":1108696533,
     "wof:placetype":"locality",

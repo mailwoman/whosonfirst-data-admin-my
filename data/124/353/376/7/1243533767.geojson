@@ -26,6 +26,12 @@
     "lbl:bbox":"103.0263,5.3781,103.0663,5.4181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8144315570332: \"db76b848-015f-41b4-b2a4-22e06b8eee29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769376
+        "gn:id":1769376,
+        "ovtr:id":"db76b848-015f-41b4-b2a4-22e06b8eee29"
     },
     "wof:country":"MY",
     "wof:geomhash":"6af3d989629f1cdc9ae5ee78b11e07dc",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243533767,
-    "wof:lastmodified":1566644049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Gelung Gajah",
     "wof:parent_id":890490947,
     "wof:placetype":"locality",

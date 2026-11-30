@@ -26,6 +26,12 @@
     "lbl:bbox":"100.34667,5.64667,100.38667,5.68667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8491638380461: \"dad072c5-b723-49d0-a8dd-31fa00f0dcd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763008
+        "gn:id":1763008,
+        "ovtr:id":"dad072c5-b723-49d0-a8dd-31fa00f0dcd3"
     },
     "wof:country":"MY",
     "wof:geomhash":"eb72e7ec912698ca3f3e9730c393c986",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242590347,
-    "wof:lastmodified":1566644104,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Telok Nipah",
     "wof:parent_id":890490355,
     "wof:placetype":"locality",

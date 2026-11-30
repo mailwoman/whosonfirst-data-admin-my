@@ -26,6 +26,12 @@
     "lbl:bbox":"102.41333,5.84667,102.45333,5.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8040035561207: \"302b8742-244c-4598-9531-bfdb4de28f7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769236
+        "gn:id":1769236,
+        "ovtr:id":"302b8742-244c-4598-9531-bfdb4de28f7f"
     },
     "wof:country":"MY",
     "wof:geomhash":"3d98a5dfbb4da47c2af8f8931a6755e3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226653645,
-    "wof:lastmodified":1566644633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Gong Kulim",
     "wof:parent_id":890488991,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.14667,6.11333,102.18667,6.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8854774241516: \"48210a86-c378-47c5-8827-7a64f4aef2d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764696
+        "gn:id":1764696,
+        "ovtr:id":"48210a86-c378-47c5-8827-7a64f4aef2d4"
     },
     "wof:country":"MY",
     "wof:geomhash":"c9096e77ddea1f68ef1b41058901b9e6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327037623,
-    "wof:lastmodified":1566642130,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Selak",
     "wof:parent_id":890489803,
     "wof:placetype":"locality",

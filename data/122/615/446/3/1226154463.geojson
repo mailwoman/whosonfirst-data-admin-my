@@ -26,6 +26,12 @@
     "lbl:bbox":"102.23,5.71333,102.27,5.75333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8459288462841: \"de3ffb76-2347-4cac-b1d4-9e6d4e242508\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771487
+        "gn:id":1771487,
+        "ovtr:id":"de3ffb76-2347-4cac-b1d4-9e6d4e242508"
     },
     "wof:country":"MY",
     "wof:geomhash":"e77e0cc0a5a498392a13ed268f28cf5e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226154463,
-    "wof:lastmodified":1566644593,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Ayer Merah",
     "wof:parent_id":1108696457,
     "wof:placetype":"locality",

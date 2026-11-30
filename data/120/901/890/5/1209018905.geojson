@@ -27,6 +27,12 @@
     "lbl:bbox":"101.39667,3.01333,101.43667,3.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661555381605: \"4d17db1c-e05d-4b2e-848f-b5607b14e2d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769662
+        "gn:id":1769662,
+        "ovtr:id":"4d17db1c-e05d-4b2e-848f-b5607b14e2d5"
     },
     "wof:country":"MY",
     "wof:geomhash":"37ba0009e250e70a73afab8564a37311",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209018905,
-    "wof:lastmodified":1566643156,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Delek",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

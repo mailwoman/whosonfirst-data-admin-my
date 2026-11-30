@@ -26,6 +26,12 @@
     "lbl:bbox":"102.9572,4.9688,102.9972,5.0088",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8059677828495: \"87234765-ebe3-4ab5-9203-994d3d5558a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770207
+        "gn:id":1770207,
+        "ovtr:id":"87234765-ebe3-4ab5-9203-994d3d5558a3"
     },
     "wof:country":"MY",
     "wof:geomhash":"3f8a34190db9c5f8e5ed5be811b9ffcf",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276319847,
-    "wof:lastmodified":1566643118,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Bukit Kundur",
     "wof:parent_id":890488201,
     "wof:placetype":"locality",

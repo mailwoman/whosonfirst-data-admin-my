@@ -26,6 +26,12 @@
     "lbl:bbox":"100.88,4.84667,100.92,4.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8302299139244: \"ff33fadf-020f-49af-8c13-0f6c8380e58c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769951
+        "gn:id":1769951,
+        "ovtr:id":"ff33fadf-020f-49af-8c13-0f6c8380e58c"
     },
     "wof:country":"MY",
     "wof:geomhash":"c211b63f399f716f3c14679821784e31",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226534099,
-    "wof:lastmodified":1566644639,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Changkat Jambu",
     "wof:parent_id":890489077,
     "wof:placetype":"locality",

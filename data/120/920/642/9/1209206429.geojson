@@ -26,6 +26,12 @@
     "lbl:bbox":"101.46333,3.84667,101.50333,3.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8471302047128: \"fbd7f2eb-4402-45e8-8bd6-0eebb71b8ce1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766081
+        "gn:id":1766081,
+        "ovtr:id":"fbd7f2eb-4402-45e8-8bd6-0eebb71b8ce1"
     },
     "wof:country":"MY",
     "wof:geomhash":"de9b1381152948bd0291441caa8c5d7b",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209206429,
-    "wof:lastmodified":1566643287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pasir",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

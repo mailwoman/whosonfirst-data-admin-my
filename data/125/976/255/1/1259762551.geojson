@@ -27,6 +27,12 @@
     "lbl:bbox":"103.46333,4.26333,103.50333,4.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8129122818379: \"ad9f46e1-0fda-407f-9c1f-5bc86943503c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763049
+        "gn:id":1763049,
+        "ovtr:id":"ad9f46e1-0fda-407f-9c1f-5bc86943503c"
     },
     "wof:country":"MY",
     "wof:geomhash":"d440b6c05ad464e7a4c29291721ccda0",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259762551,
-    "wof:lastmodified":1566644354,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Telok Kalong",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"110.61333,1.09667,110.65333,1.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824920572379: \"13bc4fe9-7eb0-483c-a14e-8b63ded800f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1762742
+        "gn:id":1762742,
+        "ovtr:id":"13bc4fe9-7eb0-483c-a14e-8b63ded800f5"
     },
     "wof:country":"MY",
     "wof:geomhash":"628fcc0d79ad0cb3785684eff1dca0b6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260264103,
-    "wof:lastmodified":1566643503,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Teriboh",
     "wof:parent_id":1108696511,
     "wof:placetype":"locality",

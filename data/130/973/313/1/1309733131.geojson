@@ -27,6 +27,12 @@
     "lbl:bbox":"101.28,3.96333,101.32,4.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8349705045928: \"3b2e21a9-d6b6-4302-b73e-208fd3d83a8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769307
+        "gn:id":1769307,
+        "ovtr:id":"3b2e21a9-d6b6-4302-b73e-208fd3d83a8e"
     },
     "wof:country":"MY",
     "wof:geomhash":"e2b40042b22a0f60d0773b49591f05cb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309733131,
-    "wof:lastmodified":1566643842,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Gimbol",
     "wof:parent_id":890489741,
     "wof:placetype":"locality",

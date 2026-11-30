@@ -26,6 +26,12 @@
     "lbl:bbox":"100.46333,6.21333,100.50333,6.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8163933808822: \"1af7120a-270d-491e-9718-53b0053db9d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766892
+        "gn:id":1766892,
+        "ovtr:id":"1af7120a-270d-491e-9718-53b0053db9d9"
     },
     "wof:country":"MY",
     "wof:geomhash":"e091367b60b135aeb5069391febb7e4e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326943169,
-    "wof:lastmodified":1566642046,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Menorong",
     "wof:parent_id":890490361,
     "wof:placetype":"locality",

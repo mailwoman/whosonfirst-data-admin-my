@@ -26,6 +26,12 @@
     "lbl:bbox":"102.06333,6.01333,102.10333,6.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366282598737: \"3cbd04f3-73d2-42a9-9ed1-8f10f4e9efaa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1762734
+        "gn:id":1762734,
+        "ovtr:id":"3cbd04f3-73d2-42a9-9ed1-8f10f4e9efaa"
     },
     "wof:country":"MY",
     "wof:geomhash":"20bc6b133b33d2eaf06f51a1dc95de71",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209925623,
-    "wof:lastmodified":1566643243,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Terisik",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

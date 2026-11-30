@@ -26,6 +26,12 @@
     "lbl:bbox":"102.39667,6.01333,102.43667,6.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935952372773: \"62af5255-6804-42ce-9684-fdc81798874c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769886
+        "gn:id":1769886,
+        "ovtr:id":"62af5255-6804-42ce-9684-fdc81798874c"
     },
     "wof:country":"MY",
     "wof:geomhash":"1d1edf7ef4c6129ff999080b5a2e0c4e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242789533,
-    "wof:lastmodified":1566644195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Chat",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

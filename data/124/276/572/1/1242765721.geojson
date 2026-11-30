@@ -26,6 +26,12 @@
     "lbl:bbox":"110.71333,0.98,110.75333,1.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758124537209: \"70411409-4de9-47cf-a23d-641e13e486d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768330
+        "gn:id":1768330,
+        "ovtr:id":"70411409-4de9-47cf-a23d-641e13e486d4"
     },
     "wof:country":"MY",
     "wof:geomhash":"253e329b77f554ac016400eb5dd21278",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242765721,
-    "wof:lastmodified":1566644199,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kerangan Terusan",
     "wof:parent_id":1108696511,
     "wof:placetype":"locality",

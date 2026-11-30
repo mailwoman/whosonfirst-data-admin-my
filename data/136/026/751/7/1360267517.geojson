@@ -26,6 +26,12 @@
     "lbl:bbox":"116.6184,5.8975,116.6584,5.9375",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8856480648626: \"d7abb9b1-68a4-4848-a8db-8e5fdc0937c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764516
+        "gn:id":1764516,
+        "ovtr:id":"d7abb9b1-68a4-4848-a8db-8e5fdc0937c9"
     },
     "wof:country":"MY",
     "wof:geomhash":"73bedc11993fdaeefbdc321f672bd165",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360267517,
-    "wof:lastmodified":1566643774,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Serapong",
     "wof:parent_id":1108696495,
     "wof:placetype":"locality",

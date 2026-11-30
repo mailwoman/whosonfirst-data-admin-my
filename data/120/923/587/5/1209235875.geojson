@@ -26,6 +26,12 @@
     "lbl:bbox":"100.88,4.43,100.92,4.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8162499547001: \"7c915e5e-b2ad-4c33-aca6-b08b6332270d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766058
+        "gn:id":1766058,
+        "ovtr:id":"7c915e5e-b2ad-4c33-aca6-b08b6332270d"
     },
     "wof:country":"MY",
     "wof:geomhash":"87ffe1244761783b8a15c6187a986f5f",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209235875,
-    "wof:lastmodified":1566643206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pasir Gajah",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

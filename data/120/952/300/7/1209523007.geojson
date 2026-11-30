@@ -26,6 +26,12 @@
     "lbl:bbox":"102.26333,5.96333,102.30333,6.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8244393030731: \"f503ee29-bf48-44a1-91b1-d13e43e89e9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768939
+        "gn:id":1768939,
+        "ovtr:id":"f503ee29-bf48-44a1-91b1-d13e43e89e9c"
     },
     "wof:country":"MY",
     "wof:geomhash":"65d3705d901f6d97b55495e5c2277e58",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209523007,
-    "wof:lastmodified":1566643175,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Jambu Merah",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

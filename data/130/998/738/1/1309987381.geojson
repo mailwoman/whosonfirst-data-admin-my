@@ -26,6 +26,12 @@
     "lbl:bbox":"110.76333,1.51333,110.80333,1.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8216370942346: \"7d3b1ec8-10f2-45e9-9a0a-1e3ef4970b7c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1762486
+        "gn:id":1762486,
+        "ovtr:id":"7d3b1ec8-10f2-45e9-9a0a-1e3ef4970b7c"
     },
     "wof:country":"MY",
     "wof:geomhash":"a8d8bd74d9e3e708b9237d44983e488c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309987381,
-    "wof:lastmodified":1566643782,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tongkah",
     "wof:parent_id":1108696517,
     "wof:placetype":"locality",

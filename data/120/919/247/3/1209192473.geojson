@@ -26,6 +26,12 @@
     "lbl:bbox":"110.34667,1.41333,110.38667,1.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8934713786651: \"35a93b57-8d24-4d22-baff-e39ab23e8d92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766259
+        "gn:id":1766259,
+        "ovtr:id":"35a93b57-8d24-4d22-baff-e39ab23e8d92"
     },
     "wof:country":"MY",
     "wof:geomhash":"748e228d3c578a3b9899c3ebb7510485",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209192473,
-    "wof:lastmodified":1566643314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pangkalan Kuap",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

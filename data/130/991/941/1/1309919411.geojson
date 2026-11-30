@@ -26,6 +26,12 @@
     "lbl:bbox":"103.5361,1.7557,103.5761,1.7957",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8210824322144: \"c28736cc-e2fb-4da6-bc22-0c5cb2322ad2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7614190
+        "gn:id":7614190,
+        "ovtr:id":"c28736cc-e2fb-4da6-bc22-0c5cb2322ad2"
     },
     "wof:country":"MY",
     "wof:geomhash":"3276ed19d7db054f4fbe44251bdfe235",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309919411,
-    "wof:lastmodified":1566643789,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Seri Muar",
     "wof:parent_id":1108696433,
     "wof:placetype":"locality",

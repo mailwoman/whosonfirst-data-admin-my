@@ -26,6 +26,12 @@
     "lbl:bbox":"115.53,3.53,115.57,3.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8580203216264: \"90a7c1e3-0ce0-466a-a729-11e92c2ae4d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,6 +45,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1753028,
+        "ovtr:id":"90a7c1e3-0ce0-466a-a729-11e92c2ae4d3",
         "wk:page":"Pa_Dali"
     },
     "wof:country":"MY",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293677329,
-    "wof:lastmodified":1566642786,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pa Dali",
     "wof:parent_id":1108696465,
     "wof:placetype":"locality",

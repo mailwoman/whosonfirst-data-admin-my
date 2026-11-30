@@ -26,6 +26,12 @@
     "lbl:bbox":"102.08,6.03,102.12,6.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8277150340414: \"636dc8d6-2443-4844-9b32-44e64abe3a1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771170
+        "gn:id":1771170,
+        "ovtr:id":"636dc8d6-2443-4844-9b32-44e64abe3a1e"
     },
     "wof:country":"MY",
     "wof:geomhash":"08d5c2ea998c281ded3cf4a13bc1760f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326537611,
-    "wof:lastmodified":1566642196,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Banggol Ara",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

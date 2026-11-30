@@ -26,6 +26,12 @@
     "lbl:bbox":"100.76333,4.93,100.80333,4.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8226207269569: \"32aef4b7-a9d7-49ec-a1f6-10bef7ec44a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771604
+        "gn:id":1771604,
+        "ovtr:id":"32aef4b7-a9d7-49ec-a1f6-10bef7ec44a0"
     },
     "wof:country":"MY",
     "wof:geomhash":"bc63f5089a8edc7e0204fe6ee20bc9a6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326621819,
-    "wof:lastmodified":1566642183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Anak Kurau",
     "wof:parent_id":890490803,
     "wof:placetype":"locality",

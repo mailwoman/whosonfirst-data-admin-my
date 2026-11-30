@@ -27,6 +27,12 @@
     "lbl:bbox":"110.61333,1.53,110.65333,1.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8129146175770: \"b229d4d7-d821-4178-bdcc-1d32a018cf6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764879
+        "gn:id":1764879,
+        "ovtr:id":"b229d4d7-d821-4178-bdcc-1d32a018cf6f"
     },
     "wof:country":"MY",
     "wof:geomhash":"56e067850ff6f60ddc3561227c7a6005",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209496313,
-    "wof:lastmodified":1566643221,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sampun Gerunggang",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

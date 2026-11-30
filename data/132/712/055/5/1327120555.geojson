@@ -26,6 +26,12 @@
     "lbl:bbox":"103.0245,5.1143,103.0645,5.1543",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8517519434284: \"5d4e558c-7706-494b-b879-05ab353632b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763518
+        "gn:id":1763518,
+        "ovtr:id":"5d4e558c-7706-494b-b879-05ab353632b1"
     },
     "wof:country":"MY",
     "wof:geomhash":"0d0eaac4e730dfe59e50e1d5798d7748",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327120555,
-    "wof:lastmodified":1566642092,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Tanggul",
     "wof:parent_id":890488201,
     "wof:placetype":"locality",

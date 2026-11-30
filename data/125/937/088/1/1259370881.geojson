@@ -27,6 +27,12 @@
     "lbl:bbox":"111.46333,2.68,111.50333,2.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8054912394757: \"0a393d4b-de45-4eaa-9895-32311204a48e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765759
+        "gn:id":1765759,
+        "ovtr:id":"0a393d4b-de45-4eaa-9895-32311204a48e"
     },
     "wof:country":"MY",
     "wof:geomhash":"1136691a35276b329b37f51a98e331fb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259370881,
-    "wof:lastmodified":1566644301,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pengau",
     "wof:parent_id":1108696467,
     "wof:placetype":"locality",

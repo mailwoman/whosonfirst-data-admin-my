@@ -26,6 +26,12 @@
     "lbl:bbox":"100.41333,6.16333,100.45333,6.20333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8457287693461: \"ff4dea68-6363-4fe8-96cb-9e1831cd9268\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767845
+        "gn:id":1767845,
+        "ovtr:id":"ff4dea68-6363-4fe8-96cb-9e1831cd9268"
     },
     "wof:country":"MY",
     "wof:geomhash":"ca0c12d8a5f6bc703c829c91c092281c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260191805,
-    "wof:lastmodified":1566643507,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kubang Lintah",
     "wof:parent_id":890490361,
     "wof:placetype":"locality",

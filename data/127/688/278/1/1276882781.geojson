@@ -26,6 +26,12 @@
     "lbl:bbox":"103.44667,1.29667,103.48667,1.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8510969244492: \"3ac482d4-1fb8-4f48-9d95-ca10b4dab798\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770398
+        "gn:id":1770398,
+        "ovtr:id":"3ac482d4-1fb8-4f48-9d95-ca10b4dab798"
     },
     "wof:country":"MY",
     "wof:geomhash":"1bb7671823328fe838c7cb39fa7818cc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276882781,
-    "wof:lastmodified":1566642917,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bugis Peranakan",
     "wof:parent_id":890491001,
     "wof:placetype":"locality",

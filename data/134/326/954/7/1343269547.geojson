@@ -26,6 +26,12 @@
     "lbl:bbox":"102.28,5.98,102.32,6.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8718151286923: \"9f312516-9dc8-471c-9076-de6a0ff63ec7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767794
+        "gn:id":1767794,
+        "ovtr:id":"9f312516-9dc8-471c-9076-de6a0ff63ec7"
     },
     "wof:country":"MY",
     "wof:geomhash":"078ad39827b5aaec82a2a0f3d9bb3aaa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343269547,
-    "wof:lastmodified":1566642553,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kubidar",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

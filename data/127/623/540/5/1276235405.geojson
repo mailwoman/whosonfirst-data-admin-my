@@ -26,6 +26,12 @@
     "lbl:bbox":"102.18,5.89667,102.22,5.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8578228583076: \"7bdf9e27-6386-4291-a95f-8ac1556120cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768396
+        "gn:id":1768396,
+        "ovtr:id":"7bdf9e27-6386-4291-a95f-8ac1556120cb"
     },
     "wof:country":"MY",
     "wof:geomhash":"056ff2c90c4bf60388ce1029c5f05ac7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276235405,
-    "wof:lastmodified":1566643041,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kemubu",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

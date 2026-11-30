@@ -26,6 +26,12 @@
     "lbl:bbox":"110.46333,1.46333,110.50333,1.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891142937666: \"8d0aa711-dc36-4ba2-82e1-633d94190f15\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765014
+        "gn:id":1765014,
+        "ovtr:id":"8d0aa711-dc36-4ba2-82e1-633d94190f15"
     },
     "wof:country":"MY",
     "wof:geomhash":"23bc595e2ea4fd456937c4135eb2ef1b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1192999465,
-    "wof:lastmodified":1566643402,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Rembus",
     "wof:parent_id":1108696499,
     "wof:placetype":"locality",

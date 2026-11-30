@@ -27,6 +27,12 @@
     "lbl:bbox":"110.89667,1.18,110.93667,1.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935671049435: \"c5d305d5-8a98-48a5-bd72-8396c2d48b62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768992
+        "gn:id":1768992,
+        "ovtr:id":"c5d305d5-8a98-48a5-bd72-8396c2d48b62"
     },
     "wof:country":"MY",
     "wof:geomhash":"c4d02ff217a3107034ff1f107b3f8c3a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260159139,
-    "wof:lastmodified":1566643422,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Isu",
     "wof:parent_id":1108696517,
     "wof:placetype":"locality",

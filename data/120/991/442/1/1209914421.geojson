@@ -26,6 +26,12 @@
     "lbl:bbox":"102.16333,2.43,102.20333,2.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563436955379: \"264ff096-9c56-4e4e-8244-a89bcc0b7d7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766711
+        "gn:id":1766711,
+        "ovtr:id":"264ff096-9c56-4e4e-8244-a89bcc0b7d7b"
     },
     "wof:country":"MY",
     "wof:geomhash":"688ce8ebf030e344fc737bd70053a1f9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209914421,
-    "wof:lastmodified":1566643146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Naning",
     "wof:parent_id":890489107,
     "wof:placetype":"locality",

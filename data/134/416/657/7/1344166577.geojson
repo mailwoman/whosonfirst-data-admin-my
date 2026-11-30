@@ -26,6 +26,12 @@
     "lbl:bbox":"104.254,1.4026,104.294,1.4426",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015101927849: \"70bc655a-f77f-42f7-a582-2c5d5ca41c3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769461
+        "gn:id":1769461,
+        "ovtr:id":"70bc655a-f77f-42f7-a582-2c5d5ca41c3c"
     },
     "wof:country":"MY",
     "wof:geomhash":"a366fbf4f2a2e86f282f7908d7fa9e38",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344166577,
-    "wof:lastmodified":1566642513,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Gambut",
     "wof:parent_id":890491003,
     "wof:placetype":"locality",

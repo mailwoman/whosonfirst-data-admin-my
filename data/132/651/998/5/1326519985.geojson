@@ -27,6 +27,12 @@
     "lbl:bbox":"100.50425,5.52313,100.54425,5.56313",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929266544106: \"14deb584-1951-4145-9b6e-e7529a918d77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769531
+        "gn:id":1769531,
+        "ovtr:id":"14deb584-1951-4145-9b6e-e7529a918d77"
     },
     "wof:country":"MY",
     "wof:geomhash":"4e6e58d2605f0a11b74fa12a7756235b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326519985,
-    "wof:lastmodified":1566642037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Ekor Kuching",
     "wof:parent_id":890490327,
     "wof:placetype":"locality",

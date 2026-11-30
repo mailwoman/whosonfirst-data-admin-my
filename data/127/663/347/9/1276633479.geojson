@@ -26,6 +26,12 @@
     "lbl:bbox":"109.85828,1.63617,109.89828,1.67617",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274804555304: \"6189a862-429e-4f14-acc3-1cb5bcd47d36\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768478
+        "gn:id":1768478,
+        "ovtr:id":"6189a862-429e-4f14-acc3-1cb5bcd47d36"
     },
     "wof:country":"MY",
     "wof:geomhash":"22a9b9dab18f46e5bfd04f4a37f48f59",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276633479,
-    "wof:lastmodified":1566643088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Klaoh",
     "wof:parent_id":1108696453,
     "wof:placetype":"locality",

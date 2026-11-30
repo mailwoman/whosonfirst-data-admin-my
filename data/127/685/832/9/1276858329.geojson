@@ -26,6 +26,12 @@
     "lbl:bbox":"101.6091,2.9283,101.6491,2.9683",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8117833467140: \"e26a43bf-b16c-4337-98c4-28c2eebc472f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765250
+        "gn:id":1765250,
+        "ovtr:id":"e26a43bf-b16c-4337-98c4-28c2eebc472f"
     },
     "wof:country":"MY",
     "wof:geomhash":"c1171d9bc532d4d177d5626ff5e620ee",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276858329,
-    "wof:lastmodified":1566643029,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Pulau Meranti Dalam",
     "wof:parent_id":890489971,
     "wof:placetype":"locality",

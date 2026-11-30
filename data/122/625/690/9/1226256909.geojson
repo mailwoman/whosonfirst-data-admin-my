@@ -26,6 +26,12 @@
     "lbl:bbox":"103.40221,1.45615,103.44221,1.49615",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585703799576: \"38506776-8062-45ad-95b2-4d8e64cb849c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764080
+        "gn:id":1764080,
+        "ovtr:id":"38506776-8062-45ad-95b2-4d8e64cb849c"
     },
     "wof:country":"MY",
     "wof:geomhash":"f91141013568ddcfe0c1c5d4856fc6c0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226256909,
-    "wof:lastmodified":1566644565,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Sungai Bunyi Hilir",
     "wof:parent_id":890491001,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"100.96333,4.99667,101.00333,5.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8887629808052: \"e053c801-5f88-4115-8e3d-1d46702273ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770625
+        "gn:id":1770625,
+        "ovtr:id":"e053c801-5f88-4115-8e3d-1d46702273ac"
     },
     "wof:country":"MY",
     "wof:geomhash":"ed5960cf58340dc2ab923fcc80ad3245",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243475655,
-    "wof:lastmodified":1566644144,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Beng",
     "wof:parent_id":890489739,
     "wof:placetype":"locality",

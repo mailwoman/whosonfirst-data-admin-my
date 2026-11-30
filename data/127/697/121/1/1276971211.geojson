@@ -26,6 +26,12 @@
     "lbl:bbox":"101.10097,5.50426,101.14097,5.54426",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8569784404966: \"fb5af0fc-1e96-41d7-aebe-3e56e13e236f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768713
+        "gn:id":1768713,
+        "ovtr:id":"fb5af0fc-1e96-41d7-aebe-3e56e13e236f"
     },
     "wof:country":"MY",
     "wof:geomhash":"6297ef9432769a2e2db12c88a02b2693",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276971211,
-    "wof:lastmodified":1566643084,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Jong",
     "wof:parent_id":890489739,
     "wof:placetype":"locality",

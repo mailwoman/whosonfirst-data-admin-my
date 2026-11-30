@@ -26,6 +26,12 @@
     "lbl:bbox":"111.61333,1.56333,111.65333,1.60333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668923437416: \"d1afc7b6-42e0-4343-b9cc-69deafe7641a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,6 +45,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1781937,
+        "ovtr:id":"d1afc7b6-42e0-4343-b9cc-69deafe7641a",
         "wk:page":"Bagumbang"
     },
     "wof:country":"MY",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243153299,
-    "wof:lastmodified":1566644142,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagumbang",
     "wof:parent_id":1108696391,
     "wof:placetype":"locality",

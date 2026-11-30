@@ -27,6 +27,12 @@
     "lbl:bbox":"101.48,3.84667,101.52,3.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415182070709: \"f22c42df-1cca-4b5a-9370-e4e6c0c71850\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765411
+        "gn:id":1765411,
+        "ovtr:id":"f22c42df-1cca-4b5a-9370-e4e6c0c71850"
     },
     "wof:country":"MY",
     "wof:geomhash":"ebfa2eedecb6914fe89cdbe8a8d63a56",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327131001,
-    "wof:lastmodified":1566642079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Piong",
     "wof:parent_id":890489741,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"103.0819,5.1694,103.1219,5.2094",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8401479593489: \"427d7f0a-f0fa-4dd3-887e-9ea39022df70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769041
+        "gn:id":1769041,
+        "ovtr:id":"427d7f0a-f0fa-4dd3-887e-9ea39022df70"
     },
     "wof:country":"MY",
     "wof:geomhash":"21fe85a3ebb66806e393c44157b66d60",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293763121,
-    "wof:lastmodified":1566642721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Hutan Banar",
     "wof:parent_id":890490535,
     "wof:placetype":"locality",

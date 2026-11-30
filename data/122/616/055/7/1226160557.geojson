@@ -26,6 +26,12 @@
     "lbl:bbox":"103.7349,1.512,103.7749,1.552",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8211259314807: \"ef4a9d34-b479-4dfa-b557-8ace7e0fbc5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,6 +55,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1762110,
+        "ovtr:id":"ef4a9d34-b479-4dfa-b557-8ace7e0fbc5e",
         "wk:page":"Kangkar_Tebrau"
     },
     "wof:country":"MY",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226160557,
-    "wof:lastmodified":1566644486,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Kangkar Teberau",
     "wof:parent_id":1108696403,
     "wof:placetype":"locality",

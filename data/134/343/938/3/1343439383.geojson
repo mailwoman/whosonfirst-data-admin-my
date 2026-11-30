@@ -26,6 +26,12 @@
     "lbl:bbox":"110.08,1.38,110.12,1.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232516595508: \"6b8ebc52-ac2e-42e1-badd-b7e111c4a8ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764195
+        "gn:id":1764195,
+        "ovtr:id":"6b8ebc52-ac2e-42e1-badd-b7e111c4a8ca"
     },
     "wof:country":"MY",
     "wof:geomhash":"46fb9b0f7fa82c861f4996100101b895",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343439383,
-    "wof:lastmodified":1566642570,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Suba Buan",
     "wof:parent_id":1108696381,
     "wof:placetype":"locality",

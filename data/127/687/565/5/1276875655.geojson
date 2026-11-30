@@ -26,6 +26,12 @@
     "lbl:bbox":"100.32066,6.03098,100.36066,6.07098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691285053275: \"e15c0675-1316-4d49-a862-3f709e0cb78e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765629
+        "gn:id":1765629,
+        "ovtr:id":"e15c0675-1316-4d49-a862-3f709e0cb78e"
     },
     "wof:country":"MY",
     "wof:geomhash":"af325eab1fa61e690f07e645648a0989",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276875655,
-    "wof:lastmodified":1566642948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Pergam",
     "wof:parent_id":890490361,
     "wof:placetype":"locality",

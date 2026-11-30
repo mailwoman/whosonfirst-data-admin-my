@@ -26,6 +26,12 @@
     "lbl:bbox":"110.79667,1.33,110.83667,1.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8503279404879: \"722c1e03-3e23-4dbf-ba31-d1ad7e59cf6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1735714
+        "gn:id":1735714,
+        "ovtr:id":"722c1e03-3e23-4dbf-ba31-d1ad7e59cf6e"
     },
     "wof:country":"MY",
     "wof:geomhash":"549af842f031b0be68f5d93881a35dd7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226323939,
-    "wof:lastmodified":1566644532,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Pentik",
     "wof:parent_id":1108696517,
     "wof:placetype":"locality",

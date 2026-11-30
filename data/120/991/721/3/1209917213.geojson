@@ -26,6 +26,12 @@
     "lbl:bbox":"100.41333,6.18,100.45333,6.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109362734284: \"f78f34cb-69d8-43a8-a683-3bf7c44e2acc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770086
+        "gn:id":1770086,
+        "ovtr:id":"f78f34cb-69d8-43a8-a683-3bf7c44e2acc"
     },
     "wof:country":"MY",
     "wof:geomhash":"b908575a62704b6a46af75d805bdfe02",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209917213,
-    "wof:lastmodified":1566643147,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bukit Tinggi",
     "wof:parent_id":890490361,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.29667,6.08,102.33667,6.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8923864557863: \"0babbf8c-ee10-406d-b92c-155179a2a152\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763488
+        "gn:id":1763488,
+        "ovtr:id":"0babbf8c-ee10-406d-b92c-155179a2a152"
     },
     "wof:country":"MY",
     "wof:geomhash":"cd3da0c92c8139635e2c36cc00c49375",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210018501,
-    "wof:lastmodified":1566643346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tanjong",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

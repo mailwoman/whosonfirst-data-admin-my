@@ -27,6 +27,12 @@
     "lbl:bbox":"101.23,4.23,101.27,4.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221757270424: \"07aedf11-4392-43a9-b770-71a2c6552bb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767280
+        "gn:id":1767280,
+        "ovtr:id":"07aedf11-4392-43a9-b770-71a2c6552bb3"
     },
     "wof:country":"MY",
     "wof:geomhash":"ecff12de8afe3967ce2d26d92b7b175a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360306825,
-    "wof:lastmodified":1566643724,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Lubok Mas",
     "wof:parent_id":890489741,
     "wof:placetype":"locality",

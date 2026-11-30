@@ -26,6 +26,12 @@
     "lbl:bbox":"100.46333,5.79667,100.50333,5.83667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8198863152931: \"9675b89f-c1b9-4e0f-9a1c-5d651e2eec5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765291
+        "gn:id":1765291,
+        "ovtr:id":"9675b89f-c1b9-4e0f-9a1c-5d651e2eec5d"
     },
     "wof:country":"MY",
     "wof:geomhash":"278696d6d8d7caffd96a4bce1de37052",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293398885,
-    "wof:lastmodified":1566642679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pulau Chengai",
     "wof:parent_id":890490355,
     "wof:placetype":"locality",

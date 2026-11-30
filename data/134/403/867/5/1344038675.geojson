@@ -27,6 +27,12 @@
     "lbl:bbox":"110.38,1.31333,110.42,1.35333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708987166844: \"249cb21c-0bec-4ab8-af76-121fd4edb2da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1762686
+        "gn:id":1762686,
+        "ovtr:id":"249cb21c-0bec-4ab8-af76-121fd4edb2da"
     },
     "wof:country":"MY",
     "wof:geomhash":"4b12814cb614feba7167c585615d1cbe",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344038675,
-    "wof:lastmodified":1566642525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tijirak",
     "wof:parent_id":890488875,
     "wof:placetype":"locality",

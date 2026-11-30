@@ -27,6 +27,12 @@
     "lbl:bbox":"114.96333,4.66333,115.00333,4.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8956046282491: \"ddffcf8f-d70e-4fa6-9334-d1eb57940c95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1737766
+        "gn:id":1737766,
+        "ovtr:id":"ddffcf8f-d70e-4fa6-9334-d1eb57940c95"
     },
     "wof:country":"MY",
     "wof:geomhash":"e9707935636fcf9094addef04e9037ea",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276752031,
-    "wof:lastmodified":1566642907,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Berawan Besai",
     "wof:parent_id":1108696449,
     "wof:placetype":"locality",

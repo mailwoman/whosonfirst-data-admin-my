@@ -26,6 +26,12 @@
     "lbl:bbox":"102.11333,6.03,102.15333,6.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8285670135724: \"3a707d88-c07c-4874-98f0-2a938f063224\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765964
+        "gn:id":1765964,
+        "ovtr:id":"3a707d88-c07c-4874-98f0-2a938f063224"
     },
     "wof:country":"MY",
     "wof:geomhash":"c14c5ae32143562b662c8efccab72a4a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326537399,
-    "wof:lastmodified":1566642194,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pauh",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

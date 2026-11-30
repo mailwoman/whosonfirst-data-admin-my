@@ -26,6 +26,12 @@
     "lbl:bbox":"100.69667,4.86333,100.73667,4.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340464627437: \"8796dc49-c587-4d95-bf45-a6d945699495\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765442
+        "gn:id":1765442,
+        "ovtr:id":"8796dc49-c587-4d95-bf45-a6d945699495"
     },
     "wof:country":"MY",
     "wof:geomhash":"0cf1552c21ba563fdae59e092ccd4406",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260000791,
-    "wof:lastmodified":1566643435,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pinang",
     "wof:parent_id":890490803,
     "wof:placetype":"locality",

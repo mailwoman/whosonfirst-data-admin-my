@@ -26,6 +26,12 @@
     "lbl:bbox":"102.33,6.03,102.37,6.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8980568880695: \"b12ebe7b-0911-4537-9df0-581e42cae65c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763381
+        "gn:id":1763381,
+        "ovtr:id":"b12ebe7b-0911-4537-9df0-581e42cae65c"
     },
     "wof:country":"MY",
     "wof:geomhash":"b7f6532ef005f84e719043f273a14956",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327141837,
-    "wof:lastmodified":1566642085,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tanjong Memir",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

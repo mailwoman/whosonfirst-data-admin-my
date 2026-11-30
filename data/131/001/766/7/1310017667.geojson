@@ -26,6 +26,12 @@
     "lbl:bbox":"102.29667,5.96333,102.33667,6.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233768361686: \"2cb2d2f1-abd4-4e03-bdc4-cf06a348de77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763188
+        "gn:id":1763188,
+        "ovtr:id":"2cb2d2f1-abd4-4e03-bdc4-cf06a348de77"
     },
     "wof:country":"MY",
     "wof:geomhash":"43d0326919a1e9eb7f9a7f488a11760c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310017667,
-    "wof:lastmodified":1566643609,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tegayong",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

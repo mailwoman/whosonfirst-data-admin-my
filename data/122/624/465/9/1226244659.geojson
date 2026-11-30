@@ -26,6 +26,12 @@
     "lbl:bbox":"102.21333,5.91333,102.25333,5.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8112032918056: \"3a58cb24-95a3-4f15-85b3-89d48a3a87d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766331
+        "gn:id":1766331,
+        "ovtr:id":"3a58cb24-95a3-4f15-85b3-89d48a3a87d2"
     },
     "wof:country":"MY",
     "wof:geomhash":"f5439eea09c166e9425afaccd292e117",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226244659,
-    "wof:lastmodified":1566644584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pak Yong",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

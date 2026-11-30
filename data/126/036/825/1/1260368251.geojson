@@ -26,6 +26,12 @@
     "lbl:bbox":"110.24667,1.33,110.28667,1.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8425281595023: \"38c68303-ab0b-43ec-9cfe-80f2333b969b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769299
+        "gn:id":1769299,
+        "ovtr:id":"38c68303-ab0b-43ec-9cfe-80f2333b969b"
     },
     "wof:country":"MY",
     "wof:geomhash":"c3969d8bef8facab132f94a13b609059",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260368251,
-    "wof:lastmodified":1566643443,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Git",
     "wof:parent_id":890488875,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.13,6.11333,102.17,6.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8372697979515: \"b12de0b6-3135-4dc6-901f-44c14ae79368\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766467
+        "gn:id":1766467,
+        "ovtr:id":"b12de0b6-3135-4dc6-901f-44c14ae79368"
     },
     "wof:country":"MY",
     "wof:geomhash":"1913034451e456875501353a19f44ab1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259590847,
-    "wof:lastmodified":1566644375,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Padang Mandor",
     "wof:parent_id":890489803,
     "wof:placetype":"locality",

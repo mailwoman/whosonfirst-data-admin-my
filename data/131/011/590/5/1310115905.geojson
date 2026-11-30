@@ -26,6 +26,12 @@
     "lbl:bbox":"101.69667,3.19667,101.73667,3.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8760261284035: \"aa96146f-0e58-4ec3-bb65-006718575f1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763908
+        "gn:id":1763908,
+        "ovtr:id":"aa96146f-0e58-4ec3-bb65-006718575f1f"
     },
     "wof:country":"MY",
     "wof:geomhash":"3ff5ba04c3f96dfb3882cabcb7daaece",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1310115905,
-    "wof:lastmodified":1566643632,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sungai Mulia",
     "wof:parent_id":85675181,
     "wof:placetype":"locality",

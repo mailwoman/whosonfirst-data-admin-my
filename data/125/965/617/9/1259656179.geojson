@@ -26,6 +26,12 @@
     "lbl:bbox":"116.6469,6.4747,116.6869,6.5147",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8878045111361: \"7c6f0228-730c-4f02-8b5a-44e8d5d42369\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764170
+        "gn:id":1764170,
+        "ovtr:id":"7c6f0228-730c-4f02-8b5a-44e8d5d42369"
     },
     "wof:country":"MY",
     "wof:geomhash":"aebb154223b26a578e4f2b28aa872e00",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259656179,
-    "wof:lastmodified":1566644290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Sungoi",
     "wof:parent_id":1108696425,
     "wof:placetype":"locality",

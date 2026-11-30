@@ -26,6 +26,12 @@
     "lbl:bbox":"101.41333,3.36333,101.45333,3.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729242165942: \"7888dd03-c875-4c4b-a629-101150fee4c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764068
+        "gn:id":1764068,
+        "ovtr:id":"7888dd03-c875-4c4b-a629-101150fee4c3"
     },
     "wof:country":"MY",
     "wof:geomhash":"5b0ba670dfb275b61186aee83eec52ea",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260192877,
-    "wof:lastmodified":1566643506,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sungai Darah",
     "wof:parent_id":890488801,
     "wof:placetype":"locality",

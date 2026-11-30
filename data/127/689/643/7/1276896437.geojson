@@ -26,6 +26,12 @@
     "lbl:bbox":"102.31333,3.69667,102.35333,3.73667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8904949553617: \"60f16f11-2f34-4323-b81e-33e045a0aecf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765893
+        "gn:id":1765893,
+        "ovtr:id":"60f16f11-2f34-4323-b81e-33e045a0aecf"
     },
     "wof:country":"MY",
     "wof:geomhash":"72213386464c5aa8614a24a43131559e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276896437,
-    "wof:lastmodified":1566642937,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Paya Luas",
     "wof:parent_id":890489541,
     "wof:placetype":"locality",

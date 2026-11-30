@@ -27,6 +27,12 @@
     "lbl:bbox":"100.46212,5.48476,100.50212,5.52476",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872687941308: \"3f3b16c6-6deb-4802-8243-2f1412a06781\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771491
+        "gn:id":1771491,
+        "ovtr:id":"3f3b16c6-6deb-4802-8243-2f1412a06781"
     },
     "wof:country":"MY",
     "wof:geomhash":"ea913f361e7f73d81693e1df2be5da58",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310294573,
-    "wof:lastmodified":1566643638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Ayer Melintas Besar",
     "wof:parent_id":890490327,
     "wof:placetype":"locality",

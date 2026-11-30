@@ -26,6 +26,12 @@
     "lbl:bbox":"103.4354,4.5199,103.4754,4.5599",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8349960900771: \"8e4b80a1-745c-4ca9-adaf-f17e49560980\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1734314
+        "gn:id":1734314,
+        "ovtr:id":"8e4b80a1-745c-4ca9-adaf-f17e49560980"
     },
     "wof:country":"MY",
     "wof:geomhash":"44ba727bf6381eb3eea3faf7647a9fb9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276527355,
-    "wof:lastmodified":1566643077,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Labuhan",
     "wof:parent_id":890490801,
     "wof:placetype":"locality",

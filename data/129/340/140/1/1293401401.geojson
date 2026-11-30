@@ -26,6 +26,12 @@
     "lbl:bbox":"102.28,6.01333,102.32,6.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8486717434490: \"b8fa6917-6515-4255-8f2a-98d73d5f95ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764430
+        "gn:id":1764430,
+        "ovtr:id":"b8fa6917-6515-4255-8f2a-98d73d5f95ec"
     },
     "wof:country":"MY",
     "wof:geomhash":"adb483fb5c44141801467cad5a529d67",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293401401,
-    "wof:lastmodified":1566642731,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Seterpa",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

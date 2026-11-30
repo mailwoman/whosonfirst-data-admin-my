@@ -27,6 +27,12 @@
     "lbl:bbox":"100.28256,6.46524,100.32256,6.50524",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8257811996303: \"93fb5225-b820-4e1b-9b16-a19a7e8e19e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1736073
+        "gn:id":1736073,
+        "ovtr:id":"93fb5225-b820-4e1b-9b16-a19a7e8e19e3"
     },
     "wof:country":"MY",
     "wof:geomhash":"5ae3befb50fe491151e0dbf08a33bdee",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193003651,
-    "wof:lastmodified":1566643360,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Kok Kelang",
     "wof:parent_id":1108696407,
     "wof:placetype":"locality",

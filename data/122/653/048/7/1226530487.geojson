@@ -27,6 +27,12 @@
     "lbl:bbox":"110.41333,1.36333,110.45333,1.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8019609938983: \"5ba7f6df-13d2-4917-a531-e6b70cb6ee3e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769514
+        "gn:id":1769514,
+        "ovtr:id":"5ba7f6df-13d2-4917-a531-e6b70cb6ee3e"
     },
     "wof:country":"MY",
     "wof:geomhash":"009980a068af50ea71175dc01dda0615",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226530487,
-    "wof:lastmodified":1566644638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Endap",
     "wof:parent_id":1108696499,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"101.9715,2.7592,102.0115,2.7992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8909510325473: \"4f78f199-028f-4b21-ac82-cd110dcf2690\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767119
+        "gn:id":1767119,
+        "ovtr:id":"4f78f199-028f-4b21-ac82-cd110dcf2690"
     },
     "wof:country":"MY",
     "wof:geomhash":"405c587c923c090b15f02128432f2463",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243262885,
-    "wof:lastmodified":1566644262,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Manggi",
     "wof:parent_id":890489719,
     "wof:placetype":"locality",

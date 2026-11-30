@@ -26,6 +26,12 @@
     "lbl:bbox":"110.04667,1.43,110.08667,1.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8302191021374: \"5d74abc9-0316-4a67-b615-57b102274190\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766598
+        "gn:id":1766598,
+        "ovtr:id":"5d74abc9-0316-4a67-b615-57b102274190"
     },
     "wof:country":"MY",
     "wof:geomhash":"52c652a58ae358005cf18bc13180781e",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209295765,
-    "wof:lastmodified":1566643286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Opar",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"102.39667,3.54667,102.43667,3.58667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868075711831: \"cd2a02cc-615a-4f46-b654-9b299fe4184a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765176
+        "gn:id":1765176,
+        "ovtr:id":"cd2a02cc-615a-4f46-b654-9b299fe4184a"
     },
     "wof:country":"MY",
     "wof:geomhash":"6a3743689123035f3cde1e465edb2979",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209028803,
-    "wof:lastmodified":1566643274,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Purum",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

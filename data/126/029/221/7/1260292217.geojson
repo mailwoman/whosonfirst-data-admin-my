@@ -26,6 +26,12 @@
     "lbl:bbox":"102.33,5.99667,102.37,6.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8446623213971: \"eb267ec9-3af5-48e0-a316-399c8b805d99\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767766
+        "gn:id":1767766,
+        "ovtr:id":"eb267ec9-3af5-48e0-a316-399c8b805d99"
     },
     "wof:country":"MY",
     "wof:geomhash":"5cfb0f5bf6578639b58dd1e5dc14c39d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260292217,
-    "wof:lastmodified":1566643481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kuchelong",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

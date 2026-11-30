@@ -26,6 +26,12 @@
     "lbl:bbox":"100.598,6.24692,100.638,6.28692",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8977750828102: \"2ab756ef-79d4-4733-92c3-7cfa96f63207\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766420
+        "gn:id":1766420,
+        "ovtr:id":"2ab756ef-79d4-4733-92c3-7cfa96f63207"
     },
     "wof:country":"MY",
     "wof:geomhash":"1e8a66cf892e5348b50a22f8064f6554",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277083081,
-    "wof:lastmodified":1566642888,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Padang Taboran",
     "wof:parent_id":1108696471,
     "wof:placetype":"locality",

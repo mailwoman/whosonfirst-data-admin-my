@@ -26,6 +26,12 @@
     "lbl:bbox":"100.36333,6.01333,100.40333,6.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8881747225314: \"da2bc74c-0151-4a9f-9928-4a2a8e228cbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768354
+        "gn:id":1768354,
+        "ovtr:id":"da2bc74c-0151-4a9f-9928-4a2a8e228cbf"
     },
     "wof:country":"MY",
     "wof:geomhash":"b92e888048fa1105c5052846ef9b4421",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209114957,
-    "wof:lastmodified":1566643282,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kepala Parit",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

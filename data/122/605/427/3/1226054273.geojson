@@ -26,6 +26,12 @@
     "lbl:bbox":"102.09667,5.99667,102.13667,6.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8067760107072: \"c813fd3c-3dcf-4bbe-af68-ec715d596628\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771587
+        "gn:id":1771587,
+        "ovtr:id":"c813fd3c-3dcf-4bbe-af68-ec715d596628"
     },
     "wof:country":"MY",
     "wof:geomhash":"f904cc640ae2664fee9649965066fc8c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226054273,
-    "wof:lastmodified":1566644511,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Apam",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

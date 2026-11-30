@@ -26,6 +26,12 @@
     "lbl:bbox":"102.29667,6.08,102.33667,6.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8327978375634: \"eb99f4aa-16d5-4305-9a92-9e829f33093a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766462
+        "gn:id":1766462,
+        "ovtr:id":"eb99f4aa-16d5-4305-9a92-9e829f33093a"
     },
     "wof:country":"MY",
     "wof:geomhash":"cd3da0c92c8139635e2c36cc00c49375",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326531769,
-    "wof:lastmodified":1566642199,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Padang Mok Kan",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

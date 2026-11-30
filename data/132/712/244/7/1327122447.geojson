@@ -26,6 +26,12 @@
     "lbl:bbox":"110.35602,1.20096,110.39602,1.24096",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8921348481479: \"3539365b-b68b-4038-af46-7afe1ce03f9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765638
+        "gn:id":1765638,
+        "ovtr:id":"3539365b-b68b-4038-af46-7afe1ce03f9b"
     },
     "wof:country":"MY",
     "wof:geomhash":"a8ac1e857d82c652c6079eb182b3052a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327122447,
-    "wof:lastmodified":1566642091,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Peraya",
     "wof:parent_id":890488875,
     "wof:placetype":"locality",

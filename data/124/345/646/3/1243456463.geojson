@@ -27,6 +27,12 @@
     "lbl:bbox":"102.28,6.06333,102.32,6.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8396149468407: \"7547373c-b1e7-40de-85ca-5783c0ac8c5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1762260
+        "gn:id":1762260,
+        "ovtr:id":"7547373c-b1e7-40de-85ca-5783c0ac8c5a"
     },
     "wof:country":"MY",
     "wof:geomhash":"9f21634248a3b0f62935aae0b11881ce",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243456463,
-    "wof:lastmodified":1566644251,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Wakaf Setan",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

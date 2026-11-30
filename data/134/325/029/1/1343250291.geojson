@@ -27,6 +27,12 @@
     "lbl:bbox":"110.31333,1.33,110.35333,1.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8436270711209: \"4228fe97-17dc-4d27-ac80-2dd06626bb5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764356
+        "gn:id":1764356,
+        "ovtr:id":"4228fe97-17dc-4d27-ac80-2dd06626bb5f"
     },
     "wof:country":"MY",
     "wof:geomhash":"afa24b1cda5dd23e5d4c9359d1e14478",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343250291,
-    "wof:lastmodified":1566642455,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sikog",
     "wof:parent_id":890488875,
     "wof:placetype":"locality",

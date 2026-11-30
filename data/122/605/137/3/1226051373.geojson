@@ -26,6 +26,12 @@
     "lbl:bbox":"100.41333,6.09667,100.45333,6.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851786582948: \"6b79ede6-e6b6-44c2-9288-3fc13ffc71b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766450
+        "gn:id":1766450,
+        "ovtr:id":"6b79ede6-e6b6-44c2-9288-3fc13ffc71b7"
     },
     "wof:country":"MY",
     "wof:geomhash":"fe27d598e2dcf847b80d814c9ecb4b12",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226051373,
-    "wof:lastmodified":1566644510,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Padang Patani",
     "wof:parent_id":890490361,
     "wof:placetype":"locality",

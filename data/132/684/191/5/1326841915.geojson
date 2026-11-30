@@ -26,6 +26,12 @@
     "lbl:bbox":"102.31333,5.74667,102.35333,5.78667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685889794189: \"53e57080-c619-4290-ae12-c211c641958f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769244
+        "gn:id":1769244,
+        "ovtr:id":"53e57080-c619-4290-ae12-c211c641958f"
     },
     "wof:country":"MY",
     "wof:geomhash":"cf2d0b849a1e86eb7aa18934bca44e39",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326841915,
-    "wof:lastmodified":1566642157,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Gong Kelih",
     "wof:parent_id":890488991,
     "wof:placetype":"locality",

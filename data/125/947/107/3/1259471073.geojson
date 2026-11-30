@@ -27,6 +27,12 @@
     "lbl:bbox":"110.19667,1.36333,110.23667,1.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251355214282: \"6ba79da5-d419-4f78-becc-b8a62873c818\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764714
+        "gn:id":1764714,
+        "ovtr:id":"6ba79da5-d419-4f78-becc-b8a62873c818"
     },
     "wof:country":"MY",
     "wof:geomhash":"d8a2b8df53b8fdf1389d5a82a38ff317",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259471073,
-    "wof:lastmodified":1566644343,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sekio",
     "wof:parent_id":1108696381,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"101.29667,3.39667,101.33667,3.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8457141259183: \"0dff6db7-04ef-4cbf-a131-213cf92b359a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765140
+        "gn:id":1765140,
+        "ovtr:id":"0dff6db7-04ef-4cbf-a131-213cf92b359a"
     },
     "wof:country":"MY",
     "wof:geomhash":"6a9b3174f28e27b286889ee10d58a36e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326948495,
-    "wof:lastmodified":1566642045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Raja Musa",
     "wof:parent_id":890488801,
     "wof:placetype":"locality",

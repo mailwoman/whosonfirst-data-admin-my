@@ -27,6 +27,12 @@
     "lbl:bbox":"100.67927,5.7712,100.71927,5.8112",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8072625588440: \"f432eca0-c3ac-4256-91da-592a29661467\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769900
+        "gn:id":1769900,
+        "ovtr:id":"f432eca0-c3ac-4256-91da-592a29661467"
     },
     "wof:country":"MY",
     "wof:geomhash":"bc9c146cf1fbbaa614a7b7e77f4c1c96",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242586217,
-    "wof:lastmodified":1566644115,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Charok Pelandok",
     "wof:parent_id":1108696515,
     "wof:placetype":"locality",

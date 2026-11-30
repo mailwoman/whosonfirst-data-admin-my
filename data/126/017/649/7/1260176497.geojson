@@ -26,6 +26,12 @@
     "lbl:bbox":"101.03,5.11333,101.07,5.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8114489769792: \"2879e52a-1ad4-4930-933e-af87a71afce6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770122
+        "gn:id":1770122,
+        "ovtr:id":"2879e52a-1ad4-4930-933e-af87a71afce6"
     },
     "wof:country":"MY",
     "wof:geomhash":"d86764fda569941ffce52f5a4dcc4cba",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260176497,
-    "wof:lastmodified":1566643489,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bukit Sapi",
     "wof:parent_id":890489739,
     "wof:placetype":"locality",

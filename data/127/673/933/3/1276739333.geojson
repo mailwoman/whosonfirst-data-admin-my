@@ -26,6 +26,12 @@
     "lbl:bbox":"103.1128,4.9981,103.1528,5.0381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8375943868749: \"52257c84-cdc9-4686-b986-0dd3c788d568\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769584
+        "gn:id":1769584,
+        "ovtr:id":"52257c84-cdc9-4686-b986-0dd3c788d568"
     },
     "wof:country":"MY",
     "wof:geomhash":"2678c40a1617746d2c6d13a8b93edb82",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276739333,
-    "wof:lastmodified":1566642944,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Durian Kasim",
     "wof:parent_id":890488201,
     "wof:placetype":"locality",

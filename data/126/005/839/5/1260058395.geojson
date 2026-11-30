@@ -26,6 +26,12 @@
     "lbl:bbox":"110.50177,0.9519,110.54177,0.9919",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8096483825073: \"c44dcbf3-1f14-4b8f-a896-5f6f0562e8b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767395
+        "gn:id":1767395,
+        "ovtr:id":"c44dcbf3-1f14-4b8f-a896-5f6f0562e8b9"
     },
     "wof:country":"MY",
     "wof:geomhash":"fb61c4e40bf2161668db70e2e8135e34",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260058395,
-    "wof:lastmodified":1566643515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Lobang Batu",
     "wof:parent_id":1108696511,
     "wof:placetype":"locality",

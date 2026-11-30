@@ -26,6 +26,12 @@
     "lbl:bbox":"102.18,5.94667,102.22,5.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8699314166473: \"aa3b9b3a-24c8-4c10-811c-23f56c64c478\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770527
+        "gn:id":1770527,
+        "ovtr:id":"aa3b9b3a-24c8-4c10-811c-23f56c64c478"
     },
     "wof:country":"MY",
     "wof:geomhash":"41e4bd048ca3e68e3acc9ab1850ed1d3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310413577,
-    "wof:lastmodified":1566643539,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Beting Pauh",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

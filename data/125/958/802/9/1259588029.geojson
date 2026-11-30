@@ -26,6 +26,12 @@
     "lbl:bbox":"102.0366,2.895,102.0766,2.935",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8105167191032: \"1a4c7d3a-a661-48bb-90a9-470577f0d0a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7796699
+        "gn:id":7796699,
+        "ovtr:id":"1a4c7d3a-a661-48bb-90a9-470577f0d0a6"
     },
     "wof:country":"MY",
     "wof:geomhash":"609144c3dd53266499781dc3108feec6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259588029,
-    "wof:lastmodified":1566644385,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Jembatan Serong",
     "wof:parent_id":890488317,
     "wof:placetype":"locality",

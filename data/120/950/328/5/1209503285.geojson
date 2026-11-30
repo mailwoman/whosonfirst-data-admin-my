@@ -26,6 +26,12 @@
     "lbl:bbox":"110.18,1.39667,110.22,1.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8762029945417: \"33345f17-9d01-4105-ae9d-310bc69f9553\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765393
+        "gn:id":1765393,
+        "ovtr:id":"33345f17-9d01-4105-ae9d-310bc69f9553"
     },
     "wof:country":"MY",
     "wof:geomhash":"982212b024e19eae4db98dedb3f4a21b",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209503285,
-    "wof:lastmodified":1566643236,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Podam",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.11333,6.13,102.15333,6.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534172264142: \"0813c26b-2331-473b-aa34-48ca264b2836\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769828
+        "gn:id":1769828,
+        "ovtr:id":"0813c26b-2331-473b-aa34-48ca264b2836"
     },
     "wof:country":"MY",
     "wof:geomhash":"8e989cbc54851bb078357cbacb5cfdcd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243075071,
-    "wof:lastmodified":1566644035,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Chenerong",
     "wof:parent_id":890489803,
     "wof:placetype":"locality",

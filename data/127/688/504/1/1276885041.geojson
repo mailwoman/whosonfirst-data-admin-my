@@ -26,6 +26,12 @@
     "lbl:bbox":"102.34667,5.83,102.38667,5.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8919624274571: \"b6d2bfc0-29a7-4d28-b66a-0307d6cde8a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766825
+        "gn:id":1766825,
+        "ovtr:id":"b6d2bfc0-29a7-4d28-b66a-0307d6cde8a6"
     },
     "wof:country":"MY",
     "wof:geomhash":"3f3413f769ae1e47a63a4be273707f25",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276885041,
-    "wof:lastmodified":1566642914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Merkang",
     "wof:parent_id":890488991,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.29667,5.94667,102.33667,5.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8655652939752: \"6207a59e-e1be-49ff-ab3d-4fe2d44b0297\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764312
+        "gn:id":1764312,
+        "ovtr:id":"6207a59e-e1be-49ff-ab3d-4fe2d44b0297"
     },
     "wof:country":"MY",
     "wof:geomhash":"0732f779a658571180eec1eef6a0caac",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310306799,
-    "wof:lastmodified":1566643597,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Simpang Tiga Tegayong",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

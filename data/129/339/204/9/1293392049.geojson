@@ -26,6 +26,12 @@
     "lbl:bbox":"102.23,5.79667,102.27,5.83667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824815656425: \"68057f7c-8a95-4501-95b2-cf4e4fe2117c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768412
+        "gn:id":1768412,
+        "ovtr:id":"68057f7c-8a95-4501-95b2-cf4e4fe2117c"
     },
     "wof:country":"MY",
     "wof:geomhash":"ec339bffb0915b9157c386b54fd149e1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293392049,
-    "wof:lastmodified":1566642679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kemahang",
     "wof:parent_id":1108696457,
     "wof:placetype":"locality",

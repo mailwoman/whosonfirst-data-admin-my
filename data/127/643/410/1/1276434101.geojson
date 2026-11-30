@@ -26,6 +26,12 @@
     "lbl:bbox":"101.8007,3.6903,101.8407,3.7303",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033155401578: \"768da986-b839-44eb-8ee3-fa65fb521552\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7795499
+        "gn:id":7795499,
+        "ovtr:id":"768da986-b839-44eb-8ee3-fa65fb521552"
     },
     "wof:country":"MY",
     "wof:geomhash":"cd57ab386f9ac0dec2a9153f44ff9293",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276434101,
-    "wof:lastmodified":1566642913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Baharu Sungai Cetang",
     "wof:parent_id":890490737,
     "wof:placetype":"locality",

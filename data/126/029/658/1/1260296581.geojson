@@ -26,6 +26,12 @@
     "lbl:bbox":"101.7367,4.7403,101.7767,4.7803",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8728072255106: \"b3174b95-d036-4148-925e-f44309c8cb57\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7473478
+        "gn:id":7473478,
+        "ovtr:id":"b3174b95-d036-4148-925e-f44309c8cb57"
     },
     "wof:country":"MY",
     "wof:geomhash":"13830153ee253c255795119e4e0a70e1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260296581,
-    "wof:lastmodified":1566643482,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pos Belau",
     "wof:parent_id":890488877,
     "wof:placetype":"locality",

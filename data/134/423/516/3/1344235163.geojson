@@ -26,6 +26,12 @@
     "lbl:bbox":"110.23224,1.16798,110.27224,1.20798",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274914568033: \"f566c924-9446-42e4-9732-d11c4e4c3073\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771745
+        "gn:id":1771745,
+        "ovtr:id":"f566c924-9446-42e4-9732-d11c4e4c3073"
     },
     "wof:country":"MY",
     "wof:geomhash":"255de7af01bb67453705249bd432e161",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344235163,
-    "wof:lastmodified":1566642401,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Abang",
     "wof:parent_id":890488875,
     "wof:placetype":"locality",

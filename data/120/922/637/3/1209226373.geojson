@@ -26,6 +26,12 @@
     "lbl:bbox":"102.33,6.06333,102.37,6.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651153471178: \"59abfa8c-7841-420e-ab4a-d62d85618988\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765956
+        "gn:id":1765956,
+        "ovtr:id":"59abfa8c-7841-420e-ab4a-d62d85618988"
     },
     "wof:country":"MY",
     "wof:geomhash":"29b1714a6f5de6d4b222221d62fecbd8",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209226373,
-    "wof:lastmodified":1566643230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pauh Sembilan",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

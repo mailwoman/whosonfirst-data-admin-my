@@ -26,6 +26,12 @@
     "lbl:bbox":"100.79667,4.93,100.83667,4.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8017398612984: \"5562b70f-dab9-4bac-af32-1152032524af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768987
+        "gn:id":1768987,
+        "ovtr:id":"5562b70f-dab9-4bac-af32-1152032524af"
     },
     "wof:country":"MY",
     "wof:geomhash":"54ad094c89dfdb9bf93af35b9d955acc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293710389,
-    "wof:lastmodified":1566642718,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Jabi",
     "wof:parent_id":890490803,
     "wof:placetype":"locality",

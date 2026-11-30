@@ -27,6 +27,12 @@
     "lbl:bbox":"110.49667,1.11333,110.53667,1.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8347313254618: \"4e8edd22-b51f-4eb2-8d5b-f336be49e732\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1732557
+        "gn:id":1732557,
+        "ovtr:id":"4e8edd22-b51f-4eb2-8d5b-f336be49e732"
     },
     "wof:country":"MY",
     "wof:geomhash":"be6d624fa3383c2cb9fc1573f093f63c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309994183,
-    "wof:lastmodified":1566643804,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Daso",
     "wof:parent_id":1108696511,
     "wof:placetype":"locality",

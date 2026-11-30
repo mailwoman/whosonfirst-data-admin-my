@@ -27,6 +27,12 @@
     "lbl:bbox":"100.56838,5.36534,100.60838,5.40534",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8062552113761: \"741e4f69-26ca-40ba-a1ce-c2d622c52445\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764269
+        "gn:id":1764269,
+        "ovtr:id":"741e4f69-26ca-40ba-a1ce-c2d622c52445"
     },
     "wof:country":"MY",
     "wof:geomhash":"129d9b53ba1f791998054450e02e349a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293301747,
-    "wof:lastmodified":1566642662,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Sira",
     "wof:parent_id":890490359,
     "wof:placetype":"locality",

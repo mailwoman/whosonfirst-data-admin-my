@@ -26,6 +26,12 @@
     "lbl:bbox":"100.71333,4.48,100.75333,4.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8348994520005: \"d142ed1e-7477-46fe-a44b-f1d7b6be4330\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769808
+        "gn:id":1769808,
+        "ovtr:id":"d142ed1e-7477-46fe-a44b-f1d7b6be4330"
     },
     "wof:country":"MY",
     "wof:geomhash":"275549503026f85005c4b81c19e8f06f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327254871,
-    "wof:lastmodified":1566642076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Che Puteh",
     "wof:parent_id":1108696459,
     "wof:placetype":"locality",

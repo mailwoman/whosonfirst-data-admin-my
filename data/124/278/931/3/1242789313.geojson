@@ -26,6 +26,12 @@
     "lbl:bbox":"102.33,6.11333,102.37,6.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8892099883015: \"ed36d8cd-7355-41da-941e-a9878cb7712c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768404
+        "gn:id":1768404,
+        "ovtr:id":"ed36d8cd-7355-41da-941e-a9878cb7712c"
     },
     "wof:country":"MY",
     "wof:geomhash":"e7d1b5cf28d79a428557bd360a1e5c73",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242789313,
-    "wof:lastmodified":1566644195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kemayan",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.13,6.13,102.17,6.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859860530857: \"6c274099-76bf-4032-8e9b-3661cb73df81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769794
+        "gn:id":1769794,
+        "ovtr:id":"6c274099-76bf-4032-8e9b-3661cb73df81"
     },
     "wof:country":"MY",
     "wof:geomhash":"a5890601d3ee0f034e10a0296585a7e6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243462087,
-    "wof:lastmodified":1566644130,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Cherang Melintang",
     "wof:parent_id":890489803,
     "wof:placetype":"locality",

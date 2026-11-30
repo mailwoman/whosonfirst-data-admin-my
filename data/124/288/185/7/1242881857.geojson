@@ -26,6 +26,12 @@
     "lbl:bbox":"102.14667,6.11333,102.18667,6.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8937022383877: \"a8f1c62c-87b8-4410-8c0e-3f375e816d93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764792
+        "gn:id":1764792,
+        "ovtr:id":"a8f1c62c-87b8-4410-8c0e-3f375e816d93"
     },
     "wof:country":"MY",
     "wof:geomhash":"c9096e77ddea1f68ef1b41058901b9e6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242881857,
-    "wof:lastmodified":1566644083,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Seberang Baroh",
     "wof:parent_id":890489803,
     "wof:placetype":"locality",

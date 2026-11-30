@@ -26,6 +26,12 @@
     "lbl:bbox":"100.73,5.59667,100.77,5.63667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688512264245: \"aa5cbb1c-9390-4d4e-ae9a-d1f53b5f5e47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770542
+        "gn:id":1770542,
+        "ovtr:id":"aa5cbb1c-9390-4d4e-ae9a-d1f53b5f5e47"
     },
     "wof:country":"MY",
     "wof:geomhash":"2a48259dd566e201a7a3a6bd7d241b5b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293490793,
-    "wof:lastmodified":1566642726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Besah",
     "wof:parent_id":1108696379,
     "wof:placetype":"locality",

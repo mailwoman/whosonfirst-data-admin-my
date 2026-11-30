@@ -26,6 +26,12 @@
     "lbl:bbox":"103.4726,1.2822,103.5126,1.3222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273377093712: \"a155923d-2cfd-4342-96e7-674bf2b852ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764467
+        "gn:id":1764467,
+        "ovtr:id":"a155923d-2cfd-4342-96e7-674bf2b852ba"
     },
     "wof:country":"MY",
     "wof:geomhash":"635cd6c47bea196c4b9ba0e20f1002c7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209123861,
-    "wof:lastmodified":1566643205,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Serkat Timor",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

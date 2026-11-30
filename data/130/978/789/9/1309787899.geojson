@@ -26,6 +26,12 @@
     "lbl:bbox":"116.411,6.3213,116.451,6.3613",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099718787512: \"f2490bcf-1794-459b-acb2-b9f1a2ad76de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1750700
+        "gn:id":1750700,
+        "ovtr:id":"f2490bcf-1794-459b-acb2-b9f1a2ad76de"
     },
     "wof:country":"MY",
     "wof:geomhash":"56bc4233dfc3c6b0e0fa919644c0b6d5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309787899,
-    "wof:lastmodified":1566643820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pirasan",
     "wof:parent_id":1108696421,
     "wof:placetype":"locality",

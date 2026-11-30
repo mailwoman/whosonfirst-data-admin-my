@@ -26,6 +26,12 @@
     "lbl:bbox":"110.48,1.41333,110.52,1.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8464234858977: \"18d850d2-fbd8-4f4a-ae68-9f3c76e3c810\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769520
+        "gn:id":1769520,
+        "ovtr:id":"18d850d2-fbd8-4f4a-ae68-9f3c76e3c810"
     },
     "wof:country":"MY",
     "wof:geomhash":"a5b08a0ba802d07d08bb1b8798aa7329",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343945987,
-    "wof:lastmodified":1566642493,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Empila",
     "wof:parent_id":1108696499,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"110.41333,1.56333,110.45333,1.60333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8870804413001: \"2179f308-9ca1-4cb0-987f-15a83701dba2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1743725
+        "gn:id":1743725,
+        "ovtr:id":"2179f308-9ca1-4cb0-987f-15a83701dba2"
     },
     "wof:country":"MY",
     "wof:geomhash":"fbd862cf2f3540d4a17f7222a0525581",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310482735,
-    "wof:lastmodified":1566643542,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sijingkat",
     "wof:parent_id":890488875,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"100.23,6.21333,100.27,6.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8114761799438: \"3f6d734f-1f40-44c9-89f1-4e6e0172fb57\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766400
+        "gn:id":1766400,
+        "ovtr:id":"3f6d734f-1f40-44c9-89f1-4e6e0172fb57"
     },
     "wof:country":"MY",
     "wof:geomhash":"6583ff48e9be44d9b46bdf1878d714dc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226051627,
-    "wof:lastmodified":1566644509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Padang Tui",
     "wof:parent_id":890488625,
     "wof:placetype":"locality",

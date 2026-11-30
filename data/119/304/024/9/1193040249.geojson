@@ -26,6 +26,12 @@
     "lbl:bbox":"101.8697,3.9143,101.9097,3.9543",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8430453722454: \"85df2d9f-765f-41ed-b1f2-ab4c3b0eddae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771729
+        "gn:id":1771729,
+        "ovtr:id":"85df2d9f-765f-41ed-b1f2-ab4c3b0eddae"
     },
     "wof:country":"MY",
     "wof:geomhash":"eeb46c69959fa67e18a825a0108e4cad",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1193040249,
-    "wof:lastmodified":1566643393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Ajal",
     "wof:parent_id":890490737,
     "wof:placetype":"locality",

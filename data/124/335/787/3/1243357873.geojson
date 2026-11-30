@@ -26,6 +26,12 @@
     "lbl:bbox":"101.44667,3.83,101.48667,3.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8717576048209: \"83a8a700-6fda-45a1-9dd9-bcd7a5f50bdf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765766
+        "gn:id":1765766,
+        "ovtr:id":"83a8a700-6fda-45a1-9dd9-bcd7a5f50bdf"
     },
     "wof:country":"MY",
     "wof:geomhash":"1ac006140069956626f39ea89c5de068",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243357873,
-    "wof:lastmodified":1566644165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Penderas",
     "wof:parent_id":890489741,
     "wof:placetype":"locality",

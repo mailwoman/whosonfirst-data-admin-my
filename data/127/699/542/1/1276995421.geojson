@@ -26,6 +26,12 @@
     "lbl:bbox":"103.62036,2.63827,103.66036,2.67827",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8096452615543: \"942817e3-fb96-4858-b909-f86384153fa8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764639
+        "gn:id":1764639,
+        "ovtr:id":"942817e3-fb96-4858-b909-f86384153fa8"
     },
     "wof:country":"MY",
     "wof:geomhash":"c887812218d0a0751be40ca36832020b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276995421,
-    "wof:lastmodified":1566643073,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Semanyir Laut",
     "wof:parent_id":890488715,
     "wof:placetype":"locality",

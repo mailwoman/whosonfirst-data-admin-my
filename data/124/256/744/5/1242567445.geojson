@@ -27,6 +27,12 @@
     "lbl:bbox":"100.44667,5.34667,100.48667,5.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8948394550298: \"736ba541-ccad-4167-bf09-489b35bb5f8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1741828
+        "gn:id":1741828,
+        "ovtr:id":"736ba541-ccad-4167-bf09-489b35bb5f8a"
     },
     "wof:country":"MY",
     "wof:geomhash":"4eee7770b5222669c00f154dca06f712",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242567445,
-    "wof:lastmodified":1566644122,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanah Liat",
     "wof:parent_id":890489737,
     "wof:placetype":"locality",

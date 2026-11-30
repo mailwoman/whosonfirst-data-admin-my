@@ -26,6 +26,12 @@
     "lbl:bbox":"103.38,4.8063,103.42,4.8463",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076970298720: \"a439a34b-4582-4380-b0b4-cd36f27534ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7554895
+        "gn:id":7554895,
+        "ovtr:id":"a439a34b-4582-4380-b0b4-cd36f27534ef"
     },
     "wof:country":"MY",
     "wof:geomhash":"6003ab5a91973a078393c3b22de0047e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276733955,
-    "wof:lastmodified":1566642943,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Baharu Kuala Abang",
     "wof:parent_id":890490253,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"103.361,4.0809,103.401,4.1209",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8287864064595: \"dfa1c903-004a-4bad-9a19-93c24004c965\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771296
+        "gn:id":1771296,
+        "ovtr:id":"dfa1c903-004a-4bad-9a19-93c24004c965"
     },
     "wof:country":"MY",
     "wof:geomhash":"a441bab27f6d6a8d75b974a8079615fb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276972187,
-    "wof:lastmodified":1566643083,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Baharu Cerating",
     "wof:parent_id":890490895,
     "wof:placetype":"locality",

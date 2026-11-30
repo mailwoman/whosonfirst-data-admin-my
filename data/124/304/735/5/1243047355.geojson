@@ -27,6 +27,12 @@
     "lbl:bbox":"103.33,4.66333,103.37,4.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8097875589753: \"78f6c38d-cc9e-41d6-986a-90d9d539c734\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769576
+        "gn:id":1769576,
+        "ovtr:id":"78f6c38d-cc9e-41d6-986a-90d9d539c734"
     },
     "wof:country":"MY",
     "wof:geomhash":"16a3a71b49efbb266218a4950bcb34a3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243047355,
-    "wof:lastmodified":1566644160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Durian Mentangau",
     "wof:parent_id":890490253,
     "wof:placetype":"locality",

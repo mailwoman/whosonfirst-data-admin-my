@@ -26,6 +26,12 @@
     "lbl:bbox":"110.59667,1.11333,110.63667,1.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607165631636: \"e1da93f5-2369-4f9e-9b59-606200a0aef0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765060
+        "gn:id":1765060,
+        "ovtr:id":"e1da93f5-2369-4f9e-9b59-606200a0aef0"
     },
     "wof:country":"MY",
     "wof:geomhash":"c0427abbd4a3cc594011ffaaf4ad7b1b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276636753,
-    "wof:lastmodified":1566643088,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Rasau",
     "wof:parent_id":1108696511,
     "wof:placetype":"locality",

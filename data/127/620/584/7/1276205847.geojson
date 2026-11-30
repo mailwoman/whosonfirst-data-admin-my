@@ -26,6 +26,12 @@
     "lbl:bbox":"102.9132,5.1963,102.9532,5.2363",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8399704879713: \"d2cceb21-2067-46ba-99cf-5c55c713396d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771674
+        "gn:id":1771674,
+        "ovtr:id":"d2cceb21-2067-46ba-99cf-5c55c713396d"
     },
     "wof:country":"MY",
     "wof:geomhash":"d5571627ed51a256f0c5a425620a8ff9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276205847,
-    "wof:lastmodified":1566642953,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Alur Lit",
     "wof:parent_id":1108696513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"99.83999,6.36669,99.87999,6.40669",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8979218970426: \"98815006-9944-412f-b794-9f11e4164496\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6804787
+        "gn:id":6804787,
+        "ovtr:id":"98815006-9944-412f-b794-9f11e4164496"
     },
     "wof:country":"MY",
     "wof:geomhash":"dfb431056656229f8f8da52c80c0626c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276131791,
-    "wof:lastmodified":1566643017,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Belanga Pechah",
     "wof:parent_id":1108696443,
     "wof:placetype":"locality",

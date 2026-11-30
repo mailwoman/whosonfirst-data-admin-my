@@ -27,6 +27,12 @@
     "lbl:bbox":"116.99667,5.24667,117.03667,5.28667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8794168264347: \"b212458d-0227-43e9-b31c-fada1d00be0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764303
+        "gn:id":1764303,
+        "ovtr:id":"b212458d-0227-43e9-b31c-fada1d00be0d"
     },
     "wof:country":"MY",
     "wof:geomhash":"3893d590ce1fe5c45e11d62107a06f5c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309888021,
-    "wof:lastmodified":1566643856,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sinarupa",
     "wof:parent_id":1108696539,
     "wof:placetype":"locality",

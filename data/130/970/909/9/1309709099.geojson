@@ -26,6 +26,12 @@
     "lbl:bbox":"100.74667,4.73,100.78667,4.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8334995796832: \"c751e74e-31da-4697-b8d7-c9ee93d39b4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769874
+        "gn:id":1769874,
+        "ovtr:id":"c751e74e-31da-4697-b8d7-c9ee93d39b4c"
     },
     "wof:country":"MY",
     "wof:geomhash":"835ab2fc35b107762580e17c85da08d8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309709099,
-    "wof:lastmodified":1566643808,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Cheh",
     "wof:parent_id":890490803,
     "wof:placetype":"locality",

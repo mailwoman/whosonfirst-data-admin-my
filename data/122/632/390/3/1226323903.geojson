@@ -27,6 +27,12 @@
     "lbl:bbox":"110.56333,1.01333,110.60333,1.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8098278034980: \"2959f7c9-5d91-4579-9425-ab081661564f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765622
+        "gn:id":1765622,
+        "ovtr:id":"2959f7c9-5d91-4579-9425-ab081661564f"
     },
     "wof:country":"MY",
     "wof:geomhash":"cdfacf13ae3271ee1a76c00bc575a9f0",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226323903,
-    "wof:lastmodified":1566644530,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Peridan",
     "wof:parent_id":1108696511,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.08,6.04667,102.12,6.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8317296462859: \"1ad1fde0-3c3d-437c-a030-df9418f3500d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767876
+        "gn:id":1767876,
+        "ovtr:id":"1ad1fde0-3c3d-437c-a030-df9418f3500d"
     },
     "wof:country":"MY",
     "wof:geomhash":"e6fa4a316b2a060eca5882473d154ef9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226044311,
-    "wof:lastmodified":1566644518,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kubang Dapat",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

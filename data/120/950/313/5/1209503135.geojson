@@ -26,6 +26,12 @@
     "lbl:bbox":"110.19481,1.17119,110.23481,1.21119",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8997319259339: \"b4a4d44e-faac-4f57-addb-6cc93ff62bd8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768650
+        "gn:id":1768650,
+        "ovtr:id":"b4a4d44e-faac-4f57-addb-6cc93ff62bd8"
     },
     "wof:country":"MY",
     "wof:geomhash":"adce4561281ed1c5d692c416b0502357",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209503135,
-    "wof:lastmodified":1566643234,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kakas",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

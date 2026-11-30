@@ -26,6 +26,12 @@
     "lbl:bbox":"102.29667,5.98,102.33667,6.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8163731713075: \"724499b5-1a6f-4350-b099-e4317d66a9fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767864
+        "gn:id":1767864,
+        "ovtr:id":"724499b5-1a6f-4350-b099-e4317d66a9fe"
     },
     "wof:country":"MY",
     "wof:geomhash":"908c38aafac685dce9b71c450e6f81c9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343273543,
-    "wof:lastmodified":1566642533,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kubang Idan",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

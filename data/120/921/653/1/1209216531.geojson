@@ -26,6 +26,12 @@
     "lbl:bbox":"102.23,6.03,102.27,6.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155851093294: \"8af04242-bb12-46d4-8a57-00d175f93130\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767555
+        "gn:id":1767555,
+        "ovtr:id":"8af04242-bb12-46d4-8a57-00d175f93130"
     },
     "wof:country":"MY",
     "wof:geomhash":"6a3b5ea68c633d3cab573a063cdfa9a3",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209216531,
-    "wof:lastmodified":1566643321,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Lating",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

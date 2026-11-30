@@ -26,6 +26,12 @@
     "lbl:bbox":"101.41333,3.79667,101.45333,3.83667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8557532769016: \"d9623b91-aa92-48fb-a705-3665fcbccd08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771208
+        "gn:id":1771208,
+        "ovtr:id":"d9623b91-aa92-48fb-a705-3665fcbccd08"
     },
     "wof:country":"MY",
     "wof:geomhash":"32721dee98444b29d42c8bb337d984ea",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310127205,
-    "wof:lastmodified":1566643536,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Balun",
     "wof:parent_id":890489741,
     "wof:placetype":"locality",

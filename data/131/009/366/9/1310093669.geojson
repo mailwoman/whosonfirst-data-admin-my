@@ -27,6 +27,12 @@
     "lbl:bbox":"110.19667,1.43,110.23667,1.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8162374667180: \"8b24e574-d6d7-471b-a33b-12566ce75d05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768611
+        "gn:id":1768611,
+        "ovtr:id":"8b24e574-d6d7-471b-a33b-12566ce75d05"
     },
     "wof:country":"MY",
     "wof:geomhash":"41c18e782bfcb1bcab5b173cbbe26c82",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310093669,
-    "wof:lastmodified":1566643583,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kandis Lama",
     "wof:parent_id":1108696381,
     "wof:placetype":"locality",

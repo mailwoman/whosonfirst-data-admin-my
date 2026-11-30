@@ -26,6 +26,12 @@
     "lbl:bbox":"101.48,3.76333,101.52,3.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8143942329365: \"b23ed853-ee18-4337-b6f1-c417030ac01b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764067
+        "gn:id":1764067,
+        "ovtr:id":"b23ed853-ee18-4337-b6f1-c417030ac01b"
     },
     "wof:country":"MY",
     "wof:geomhash":"6fc2c8b850c345aa376af988e2a44f58",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225965547,
-    "wof:lastmodified":1566644549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sungai Darau",
     "wof:parent_id":890489741,
     "wof:placetype":"locality",

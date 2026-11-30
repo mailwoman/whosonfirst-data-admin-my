@@ -26,6 +26,12 @@
     "lbl:bbox":"101.31333,3.24667,101.35333,3.28667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8857208326541: \"2abdc136-fcaa-4767-b0eb-00b184ddbce5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770211
+        "gn:id":1770211,
+        "ovtr:id":"2abdc136-fcaa-4767-b0eb-00b184ddbce5"
     },
     "wof:country":"MY",
     "wof:geomhash":"2bf2d5220d01c9cd3de6cc26ccc21d18",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259598021,
-    "wof:lastmodified":1566644376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bukit Kuching",
     "wof:parent_id":890488801,
     "wof:placetype":"locality",

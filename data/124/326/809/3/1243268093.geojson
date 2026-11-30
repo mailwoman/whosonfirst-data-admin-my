@@ -26,6 +26,12 @@
     "lbl:bbox":"102.5114,2.2396,102.5514,2.2796",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8358109559427: \"3a9aca30-173b-418e-bbf8-5641be4c20c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763462
+        "gn:id":1763462,
+        "ovtr:id":"3a9aca30-173b-418e-bbf8-5641be4c20c6"
     },
     "wof:country":"MY",
     "wof:geomhash":"9a89b9a615c16604c486e9b6c82f8cd0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243268093,
-    "wof:lastmodified":1566644266,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Tanjung Batu",
     "wof:parent_id":1108696447,
     "wof:placetype":"locality",

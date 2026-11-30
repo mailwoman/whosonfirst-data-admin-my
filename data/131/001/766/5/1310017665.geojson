@@ -26,6 +26,12 @@
     "lbl:bbox":"102.31333,5.91333,102.35333,5.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8326833378209: \"94cf748a-5f1e-415b-b26b-3168d08cd850\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768159
+        "gn:id":1768159,
+        "ovtr:id":"94cf748a-5f1e-415b-b26b-3168d08cd850"
     },
     "wof:country":"MY",
     "wof:geomhash":"48ef2b7a3adfc34ee037512a54ad44a0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310017665,
-    "wof:lastmodified":1566643609,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kolam Tembesu",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.21333,5.98,102.25333,6.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8715502395156: \"0d1246a2-6440-427a-ab0b-3c014703fb80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770596
+        "gn:id":1770596,
+        "ovtr:id":"0d1246a2-6440-427a-ab0b-3c014703fb80"
     },
     "wof:country":"MY",
     "wof:geomhash":"183c83690249f5d0c0e82fdf4c1ddc66",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310306731,
-    "wof:lastmodified":1566643594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Berangan",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

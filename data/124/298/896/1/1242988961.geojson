@@ -26,6 +26,12 @@
     "lbl:bbox":"101.74667,2.73,101.78667,2.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8946854682065: \"4eca3bd9-fff7-49ac-9db1-7a60ef6e4c17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769755
+        "gn:id":1769755,
+        "ovtr:id":"4eca3bd9-fff7-49ac-9db1-7a60ef6e4c17"
     },
     "wof:country":"MY",
     "wof:geomhash":"71b2d2517cdf0a92122ba338b1851375",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242988961,
-    "wof:lastmodified":1566644211,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Chinchang",
     "wof:parent_id":890489719,
     "wof:placetype":"locality",

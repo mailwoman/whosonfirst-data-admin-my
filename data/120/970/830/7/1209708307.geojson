@@ -26,6 +26,12 @@
     "lbl:bbox":"102.3352,3.4724,102.3752,3.5124",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8547598258200: \"201f6dc6-ed90-49d1-a61c-8e72e2ce8f24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7795896
+        "gn:id":7795896,
+        "ovtr:id":"201f6dc6-ed90-49d1-a61c-8e72e2ce8f24"
     },
     "wof:country":"MY",
     "wof:geomhash":"fb8d84721280f08c76713ee924f50911",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209708307,
-    "wof:lastmodified":1566643193,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Tanjung Kerayung",
     "wof:parent_id":890489541,
     "wof:placetype":"locality",

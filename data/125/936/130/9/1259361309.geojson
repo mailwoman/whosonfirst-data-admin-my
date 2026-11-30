@@ -27,6 +27,12 @@
     "lbl:bbox":"110.69667,1.51333,110.73667,1.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256553886645: \"348c9168-4652-4e06-ad59-d91dadf2731d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765809
+        "gn:id":1765809,
+        "ovtr:id":"348c9168-4652-4e06-ad59-d91dadf2731d"
     },
     "wof:country":"MY",
     "wof:geomhash":"d35b85684bdf7cc14debb2ed324be59a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259361309,
-    "wof:lastmodified":1566644280,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pelandok",
     "wof:parent_id":1108696375,
     "wof:placetype":"locality",

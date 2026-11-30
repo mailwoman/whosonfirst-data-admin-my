@@ -27,6 +27,12 @@
     "lbl:bbox":"116.46333,4.91333,116.50333,4.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8106590575837: \"9e3faf27-9106-4b99-ad56-7c470d0984a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1734175
+        "gn:id":1734175,
+        "ovtr:id":"9e3faf27-9106-4b99-ad56-7c470d0984a9"
     },
     "wof:country":"MY",
     "wof:geomhash":"78848bef1dfbedad9b7d94e2e89e397a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226524485,
-    "wof:lastmodified":1566644610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pandewan",
     "wof:parent_id":1108696483,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.28,5.98,102.32,6.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8098511023992: \"8924c9d2-db41-4830-a9b4-6c55e0475c53\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770664
+        "gn:id":1770664,
+        "ovtr:id":"8924c9d2-db41-4830-a9b4-6c55e0475c53"
     },
     "wof:country":"MY",
     "wof:geomhash":"078ad39827b5aaec82a2a0f3d9bb3aaa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242585007,
-    "wof:lastmodified":1566644117,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bemban",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

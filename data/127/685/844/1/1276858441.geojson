@@ -26,6 +26,12 @@
     "lbl:bbox":"101.7124,2.901,101.7524,2.941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617372885815: \"3ed10ab4-96ad-4bdc-889c-bfd2c847809c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763916
+        "gn:id":1763916,
+        "ovtr:id":"3ed10ab4-96ad-4bdc-889c-bfd2c847809c"
     },
     "wof:country":"MY",
     "wof:geomhash":"e181e442debe234cdf051115e4f2901e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276858441,
-    "wof:lastmodified":1566643029,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Sungai Merab Hulu",
     "wof:parent_id":890489971,
     "wof:placetype":"locality",

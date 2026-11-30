@@ -27,6 +27,12 @@
     "lbl:bbox":"101.76333,2.99667,101.80333,3.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8778460034422: \"06da5405-5349-4564-a4ac-bdac874bd2b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763816
+        "gn:id":1763816,
+        "ovtr:id":"06da5405-5349-4564-a4ac-bdac874bd2b2"
     },
     "wof:country":"MY",
     "wof:geomhash":"53884b70c3afab6f1a804449dd35c51c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260201521,
-    "wof:lastmodified":1566643465,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sungai Sekamat",
     "wof:parent_id":1108696543,
     "wof:placetype":"locality",

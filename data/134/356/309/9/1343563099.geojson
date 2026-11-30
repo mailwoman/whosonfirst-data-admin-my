@@ -26,6 +26,12 @@
     "lbl:bbox":"102.38,6.03,102.42,6.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817425150466: \"3f2ee963-5325-46e1-95e3-a35a5a91ef82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765007
+        "gn:id":1765007,
+        "ovtr:id":"3f2ee963-5325-46e1-95e3-a35a5a91ef82"
     },
     "wof:country":"MY",
     "wof:geomhash":"91c3fb9eea289a909d9edc359f930436",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343563099,
-    "wof:lastmodified":1566642474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Rengas",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.34667,5.94667,102.38667,5.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8999910828031: \"d5f87e37-bfcd-4437-acc1-89ee80312cb2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770238
+        "gn:id":1770238,
+        "ovtr:id":"d5f87e37-bfcd-4437-acc1-89ee80312cb2"
     },
     "wof:country":"MY",
     "wof:geomhash":"8f5cc7925bed7dbe75f7623b291e1fe6",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209016253,
-    "wof:lastmodified":1566643155,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bukit Kechik",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"103.785,2.5548,103.825,2.5948",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8252877835527: \"04f64d5c-bdca-4fe4-9d19-299f8109e76f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763334
+        "gn:id":1763334,
+        "ovtr:id":"04f64d5c-bdca-4fe4-9d19-299f8109e76f"
     },
     "wof:country":"MY",
     "wof:geomhash":"0bd1f153d8366279a4009571926f3335",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226456753,
-    "wof:lastmodified":1566644466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Tanjung Resang",
     "wof:parent_id":890488715,
     "wof:placetype":"locality",

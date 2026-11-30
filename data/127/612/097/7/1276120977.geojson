@@ -26,6 +26,12 @@
     "lbl:bbox":"100.19667,6.23,100.23667,6.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8014104104936: \"66d12427-e1cb-419b-bbaa-648f04f1b3ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768033
+        "gn:id":1768033,
+        "ovtr:id":"66d12427-e1cb-419b-bbaa-648f04f1b3ef"
     },
     "wof:country":"MY",
     "wof:geomhash":"b7114c7bbb9993a7b969f870b6ee95fe",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276120977,
-    "wof:lastmodified":1566643047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kuala Kerpan Kechil",
     "wof:parent_id":890488625,
     "wof:placetype":"locality",

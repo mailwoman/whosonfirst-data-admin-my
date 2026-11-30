@@ -26,6 +26,12 @@
     "lbl:bbox":"102.18,6.06333,102.22,6.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8005418262977: \"c9bc9cdb-4f82-4c90-be60-34231c8ba814\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767843
+        "gn:id":1767843,
+        "ovtr:id":"c9bc9cdb-4f82-4c90-be60-34231c8ba814"
     },
     "wof:country":"MY",
     "wof:geomhash":"f36983efc86bfacd7122de512d83d66d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259384629,
-    "wof:lastmodified":1566644284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kubang Mas",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"100.69667,4.63,100.73667,4.67",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8208993940566: \"e8ec4a62-d761-47ae-b3c5-87addc85449e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771305
+        "gn:id":1771305,
+        "ovtr:id":"e8ec4a62-d761-47ae-b3c5-87addc85449e"
     },
     "wof:country":"MY",
     "wof:geomhash":"973207a47e884b9b71de934d6b871616",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209807281,
-    "wof:lastmodified":1566643299,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Baharu Ayer Terjun",
     "wof:parent_id":890490803,
     "wof:placetype":"locality",

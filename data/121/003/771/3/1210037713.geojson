@@ -26,6 +26,12 @@
     "lbl:bbox":"100.88,4.84667,100.92,4.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8224132693034: \"4782ca08-786c-4492-b159-3c893676317d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1762660
+        "gn:id":1762660,
+        "ovtr:id":"4782ca08-786c-4492-b159-3c893676317d"
     },
     "wof:country":"MY",
     "wof:geomhash":"c211b63f399f716f3c14679821784e31",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210037713,
-    "wof:lastmodified":1566643353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tiong",
     "wof:parent_id":890489077,
     "wof:placetype":"locality",

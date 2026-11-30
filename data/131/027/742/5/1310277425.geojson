@@ -26,6 +26,12 @@
     "lbl:bbox":"116.455,6.241,116.495,6.281",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585855874714: \"629f9729-905a-4e30-a17b-f017c1e4ed93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7417224
+        "gn:id":7417224,
+        "ovtr:id":"629f9729-905a-4e30-a17b-f017c1e4ed93"
     },
     "wof:country":"MY",
     "wof:geomhash":"c08cbff3f44cbf34c40bbe501b409085",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310277425,
-    "wof:lastmodified":1566643624,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Mongkulat",
     "wof:parent_id":1108696421,
     "wof:placetype":"locality",

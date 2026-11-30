@@ -27,6 +27,12 @@
     "lbl:bbox":"101.36333,4.41333,101.40333,4.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648973469772: \"39809e2f-7c2f-4142-b935-7a713563773e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1756763
+        "gn:id":1756763,
+        "ovtr:id":"39809e2f-7c2f-4142-b935-7a713563773e"
     },
     "wof:country":"MY",
     "wof:geomhash":"b75f8dcdde8478fecbc9f473fb2e77a6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326522817,
-    "wof:lastmodified":1566642166,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lubok Temang",
     "wof:parent_id":1108696393,
     "wof:placetype":"locality",

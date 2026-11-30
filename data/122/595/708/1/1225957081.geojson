@@ -26,6 +26,12 @@
     "lbl:bbox":"100.61145,5.70281,100.65145,5.74281",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736260201300: \"506d77ab-9ab6-4922-a3a2-60974a433edd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6847277
+        "gn:id":6847277,
+        "ovtr:id":"506d77ab-9ab6-4922-a3a2-60974a433edd"
     },
     "wof:country":"MY",
     "wof:geomhash":"bc642914475c63e8afe1241aa029ed8c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225957081,
-    "wof:lastmodified":1566644438,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Sungkap",
     "wof:parent_id":890490355,
     "wof:placetype":"locality",

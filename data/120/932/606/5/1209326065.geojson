@@ -26,6 +26,12 @@
     "lbl:bbox":"102.24667,6.14667,102.28667,6.18667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136552674202: \"463cc2fa-9595-49dd-a7da-dd924cf0d92a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1762593
+        "gn:id":1762593,
+        "ovtr:id":"463cc2fa-9595-49dd-a7da-dd924cf0d92a"
     },
     "wof:country":"MY",
     "wof:geomhash":"04fbb5ccc65b94328ee70d74100cee08",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209326065,
-    "wof:lastmodified":1566643253,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tok Betek",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

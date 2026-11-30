@@ -26,6 +26,12 @@
     "lbl:bbox":"102.23,5.96333,102.27,6.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8103471731697: \"188f0c5c-f80d-4038-955f-456164aa2867\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765735
+        "gn:id":1765735,
+        "ovtr:id":"188f0c5c-f80d-4038-955f-456164aa2867"
     },
     "wof:country":"MY",
     "wof:geomhash":"26ed043e390688a12429a9ec6e9278f1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343470483,
-    "wof:lastmodified":1566642448,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pengkalan Binjai",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

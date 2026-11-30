@@ -26,6 +26,12 @@
     "lbl:bbox":"102.36333,5.91333,102.40333,5.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8188644638849: \"f0162b95-7cfa-4bab-b237-2c2d741a024f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771239
+        "gn:id":1771239,
+        "ovtr:id":"f0162b95-7cfa-4bab-b237-2c2d741a024f"
     },
     "wof:country":"MY",
     "wof:geomhash":"6530ead006002432e09b34fbe1fdc2d0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309714043,
-    "wof:lastmodified":1566643825,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bakong",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

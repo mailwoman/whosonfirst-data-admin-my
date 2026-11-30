@@ -27,6 +27,12 @@
     "lbl:bbox":"114.79667,4.63,114.83667,4.67",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179098159297: \"caba0beb-33bc-4685-8b5a-3647a8e8f95d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767502
+        "gn:id":1767502,
+        "ovtr:id":"caba0beb-33bc-4685-8b5a-3647a8e8f95d"
     },
     "wof:country":"MY",
     "wof:geomhash":"e436bd97f2a65f3e511b4fae43ba0c7b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276314311,
-    "wof:lastmodified":1566643117,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Lembuak",
     "wof:parent_id":1108696449,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"110.48,1.28,110.52,1.32",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8791484402461: \"67c78df8-b35f-40ce-a837-c661b0726d55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764731
+        "gn:id":1764731,
+        "ovtr:id":"67c78df8-b35f-40ce-a837-c661b0726d55"
     },
     "wof:country":"MY",
     "wof:geomhash":"5feae34ebab09c9d9bcc796a605878f8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327112645,
-    "wof:lastmodified":1566642229,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Seginam",
     "wof:parent_id":1108696511,
     "wof:placetype":"locality",

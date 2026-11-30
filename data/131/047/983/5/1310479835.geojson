@@ -27,6 +27,12 @@
     "lbl:bbox":"110.86333,1.23,110.90333,1.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8881955948771: \"f16db422-6a9c-4649-b863-ddf4db9dccc0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764297
+        "gn:id":1764297,
+        "ovtr:id":"f16db422-6a9c-4649-b863-ddf4db9dccc0"
     },
     "wof:country":"MY",
     "wof:geomhash":"9f8ffd72e0bd7574802e39bec817c745",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310479835,
-    "wof:lastmodified":1566643568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Singkalan",
     "wof:parent_id":1108696517,
     "wof:placetype":"locality",

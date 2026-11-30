@@ -26,6 +26,12 @@
     "lbl:bbox":"110.66333,1.33,110.70333,1.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8894055679668: \"6b6700b7-0c6b-4c8b-af35-8a0b431af850\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763187
+        "gn:id":1763187,
+        "ovtr:id":"6b6700b7-0c6b-4c8b-af35-8a0b431af850"
     },
     "wof:country":"MY",
     "wof:geomhash":"984c852641865c153142d3473631852e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309783963,
-    "wof:lastmodified":1566643816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tegelam",
     "wof:parent_id":1108696517,
     "wof:placetype":"locality",

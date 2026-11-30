@@ -26,6 +26,12 @@
     "lbl:bbox":"116.1679,5.9896,116.2079,6.0296",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712246716859: \"aaea67f3-beb8-45ac-a195-55fe5732decd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767628
+        "gn:id":1767628,
+        "ovtr:id":"aaea67f3-beb8-45ac-a195-55fe5732decd"
     },
     "wof:country":"MY",
     "wof:geomhash":"fc6f4b26fa1dba2b0d59cc83a198f00e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309975773,
-    "wof:lastmodified":1566643795,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Lampugo",
     "wof:parent_id":1108696541,
     "wof:placetype":"locality",

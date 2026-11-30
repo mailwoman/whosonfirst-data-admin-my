@@ -26,6 +26,12 @@
     "lbl:bbox":"103.3098,1.9972,103.3498,2.0372",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8830854081772: \"96ca7313-6d55-428c-ac0e-2f1ad47216dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1732880
+        "gn:id":1732880,
+        "ovtr:id":"96ca7313-6d55-428c-ac0e-2f1ad47216dc"
     },
     "wof:country":"MY",
     "wof:geomhash":"6721fbee4601d68ec0f2ace4f57335a0",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209729295,
-    "wof:lastmodified":1566643342,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Baharu Yap Tau Sah",
     "wof:parent_id":1108696417,
     "wof:placetype":"locality",

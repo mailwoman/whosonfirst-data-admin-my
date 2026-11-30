@@ -26,6 +26,12 @@
     "lbl:bbox":"102.11333,5.94667,102.15333,5.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8919637640579: \"4c35928b-6cc4-41a0-b288-a64732ae5963\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770393
+        "gn:id":1770393,
+        "ovtr:id":"4c35928b-6cc4-41a0-b288-a64732ae5963"
     },
     "wof:country":"MY",
     "wof:geomhash":"79f4751c3ef7caa532602a5db1bd84e2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326631683,
-    "wof:lastmodified":1566642177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bujok",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

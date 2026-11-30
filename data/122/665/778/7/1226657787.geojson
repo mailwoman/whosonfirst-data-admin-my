@@ -27,6 +27,12 @@
     "lbl:bbox":"102.23,5.91333,102.27,5.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8286524553053: \"54ba9691-f1bc-4980-b1f6-8bf23b5aeec8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769656
+        "gn:id":1769656,
+        "ovtr:id":"54ba9691-f1bc-4980-b1f6-8bf23b5aeec8"
     },
     "wof:country":"MY",
     "wof:geomhash":"4691b152c977ee11227afd4854e753cd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226657787,
-    "wof:lastmodified":1566644634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Dendang",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

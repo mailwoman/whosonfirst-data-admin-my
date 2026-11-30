@@ -26,6 +26,12 @@
     "lbl:bbox":"102.26333,5.99667,102.30333,6.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8629892633389: \"2018812f-ce1c-4263-b8d3-79eb9f9f7fe3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766461
+        "gn:id":1766461,
+        "ovtr:id":"2018812f-ce1c-4263-b8d3-79eb9f9f7fe3"
     },
     "wof:country":"MY",
     "wof:geomhash":"a176c4cbff4dd23ba708526f722c6dff",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242875829,
-    "wof:lastmodified":1566644075,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Padang Murah",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

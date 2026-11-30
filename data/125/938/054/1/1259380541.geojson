@@ -26,6 +26,12 @@
     "lbl:bbox":"102.4047,3.4023,102.4447,3.4423",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8055626178933: \"c8c951fc-423c-4091-8e83-b41d4caf3124\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766224
+        "gn:id":1766224,
+        "ovtr:id":"c8c951fc-423c-4091-8e83-b41d4caf3124"
     },
     "wof:country":"MY",
     "wof:geomhash":"66a7cf5e0dea5f1b781540aea9c9a750",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259380541,
-    "wof:lastmodified":1566644283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Pangsa Enam",
     "wof:parent_id":890489541,
     "wof:placetype":"locality",

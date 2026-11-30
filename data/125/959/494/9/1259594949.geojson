@@ -26,6 +26,12 @@
     "lbl:bbox":"102.31333,5.99667,102.35333,6.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279478948435: \"20920b43-7e21-468b-8747-5e46eccac163\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769789
+        "gn:id":1769789,
+        "ovtr:id":"20920b43-7e21-468b-8747-5e46eccac163"
     },
     "wof:country":"MY",
     "wof:geomhash":"3e1822d48fa05d7db2643af06dbd81f2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259594949,
-    "wof:lastmodified":1566644377,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Cherbu",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

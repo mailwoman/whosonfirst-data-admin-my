@@ -26,6 +26,12 @@
     "lbl:bbox":"101.9135,3.8039,101.9535,3.8439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8333008207835: \"17b50273-16d0-48ab-b1b6-9478291d11b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1762364
+        "gn:id":1762364,
+        "ovtr:id":"17b50273-16d0-48ab-b1b6-9478291d11b9"
     },
     "wof:country":"MY",
     "wof:geomhash":"e4ff93ee8cf6f6f70956b974326017b8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242799895,
-    "wof:lastmodified":1566644194,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Hulu Gali",
     "wof:parent_id":890490737,
     "wof:placetype":"locality",

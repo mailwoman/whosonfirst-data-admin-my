@@ -26,6 +26,12 @@
     "lbl:bbox":"100.29667,6.38,100.33667,6.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604100007679: \"9a11818c-e9f9-420e-aa2c-a09dcdd31ab7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769016
+        "gn:id":1769016,
+        "ovtr:id":"9a11818c-e9f9-420e-aa2c-a09dcdd31ab7"
     },
     "wof:country":"MY",
     "wof:geomhash":"f016280bcb2bc28565caa783f8f0b767",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259391507,
-    "wof:lastmodified":1566644296,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Ibus",
     "wof:parent_id":890488625,
     "wof:placetype":"locality",

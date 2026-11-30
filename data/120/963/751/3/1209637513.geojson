@@ -26,6 +26,12 @@
     "lbl:bbox":"102.34667,3.74667,102.38667,3.78667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8597966986352: \"0567340d-42cd-4565-8b0d-3aaeb3df11f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768017
+        "gn:id":1768017,
+        "ovtr:id":"0567340d-42cd-4565-8b0d-3aaeb3df11f7"
     },
     "wof:country":"MY",
     "wof:geomhash":"a329208de61bda670b476949e02d3a15",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209637513,
-    "wof:lastmodified":1566643171,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kuala Mai",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

@@ -17,6 +17,12 @@
     "lbl:bbox":"101.43,2.71333,101.47,2.75333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8289947803029: \"70a864fb-91c7-4e50-ade5-c5b6770ec269\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,6 +48,7 @@
     "wof:concordances":{
         "gn:id":1734784,
         "gp:id":1151647,
+        "ovtr:id":"70a864fb-91c7-4e50-ade5-c5b6770ec269",
         "qs_pg:id":507366
     },
     "wof:country":"MY",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":890490673,
-    "wof:lastmodified":1566643879,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kancung Laut",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"110.38,1.43,110.42,1.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855677056807: \"8ca7a935-81b9-486f-9cc6-19adedbb55d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766836
+        "gn:id":1766836,
+        "ovtr:id":"8ca7a935-81b9-486f-9cc6-19adedbb55d3"
     },
     "wof:country":"MY",
     "wof:geomhash":"dd1d1012bf5ab91039a6662e54ce7485",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293273397,
-    "wof:lastmodified":1566642821,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Merdang Lumut",
     "wof:parent_id":1108696499,
     "wof:placetype":"locality",

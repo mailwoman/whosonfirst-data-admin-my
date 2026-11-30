@@ -27,6 +27,12 @@
     "lbl:bbox":"100.5145,5.33204,100.5545,5.37204",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695406241671: \"164ef197-045a-4f0c-ae8b-ad1e83ed7794\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771488
+        "gn:id":1771488,
+        "ovtr:id":"164ef197-045a-4f0c-ae8b-ad1e83ed7794"
     },
     "wof:country":"MY",
     "wof:geomhash":"6b3c00d2245533536357a5d0ff156aaf",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343467511,
-    "wof:lastmodified":1566642417,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Air Merah",
     "wof:parent_id":890490359,
     "wof:placetype":"locality",

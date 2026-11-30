@@ -27,6 +27,12 @@
     "lbl:bbox":"110.69667,1.03,110.73667,1.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8447624774900: \"f881d2ee-a8fb-4697-ad59-7caecc0d79ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766774
+        "gn:id":1766774,
+        "ovtr:id":"f881d2ee-a8fb-4697-ad59-7caecc0d79ab"
     },
     "wof:country":"MY",
     "wof:geomhash":"78abe434f4bb89f47829b724a92d9ba2",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209195637,
-    "wof:lastmodified":1566643314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Muboi",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

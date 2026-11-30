@@ -26,6 +26,12 @@
     "lbl:bbox":"102.23,6.01333,102.27,6.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8202290003078: \"4b90520b-cc21-4bc0-9662-9226d0454b4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767504
+        "gn:id":1767504,
+        "ovtr:id":"4b90520b-cc21-4bc0-9662-9226d0454b4c"
     },
     "wof:country":"MY",
     "wof:geomhash":"15db9a89d2c0ae8e239e85f1ce96044c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226344039,
-    "wof:lastmodified":1566644501,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Lembu",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

@@ -17,6 +17,12 @@
     "lbl:bbox":"101.51333,3.13,101.55333,3.17",
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8914138701074: \"7e45d5ae-d799-40c6-a626-bcf20bcac8fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":5.0,
@@ -42,6 +48,7 @@
     "wof:concordances":{
         "gn:id":1771023,
         "gp:id":1142005,
+        "ovtr:id":"7e45d5ae-d799-40c6-a626-bcf20bcac8fc",
         "qs_pg:id":183664
     },
     "wof:country":"MY",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":890490551,
-    "wof:lastmodified":1566643867,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Baru Subang",
     "wof:parent_id":890490605,
     "wof:placetype":"locality",

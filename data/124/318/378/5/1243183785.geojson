@@ -26,6 +26,12 @@
     "lbl:bbox":"102.23,6.06333,102.27,6.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819385489821: \"485b49fb-d733-4393-ab0b-f0fab9b18af3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766533
+        "gn:id":1766533,
+        "ovtr:id":"485b49fb-d733-4393-ab0b-f0fab9b18af3"
     },
     "wof:country":"MY",
     "wof:geomhash":"1ed54bb152e0c1a36d5e9f7e0b16b126",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243183785,
-    "wof:lastmodified":1566644231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Padang Enggang",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.09667,6.06333,102.13667,6.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8192799171476: \"c9ee1764-014e-4965-a34d-397684901f1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767200
+        "gn:id":1767200,
+        "ovtr:id":"c9ee1764-014e-4965-a34d-397684901f1e"
     },
     "wof:country":"MY",
     "wof:geomhash":"9d4bce97798d9c6a6f2b96e3ed32f25e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225951809,
-    "wof:lastmodified":1566644438,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Machang Gochoh",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"116.1817,5.298,116.2217,5.338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764516306117: \"21c075fd-68f3-4a71-b239-c877464541df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7588827
+        "gn:id":7588827,
+        "ovtr:id":"21c075fd-68f3-4a71-b239-c877464541df"
     },
     "wof:country":"MY",
     "wof:geomhash":"de31ce2e3884feb367531bbb095f5a17",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327216013,
-    "wof:lastmodified":1566642214,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Menawo Ulu",
     "wof:parent_id":1108696411,
     "wof:placetype":"locality",

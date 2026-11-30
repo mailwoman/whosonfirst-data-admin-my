@@ -26,6 +26,12 @@
     "lbl:bbox":"102.18,5.98,102.22,6.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614993037924: \"b65ec77f-4e6f-4208-a98c-4cf7e8dfc73e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769312
+        "gn:id":1769312,
+        "ovtr:id":"b65ec77f-4e6f-4208-a98c-4cf7e8dfc73e"
     },
     "wof:country":"MY",
     "wof:geomhash":"6803575c9d621d93832b59a108754540",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310703851,
-    "wof:lastmodified":1566643547,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Gias",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

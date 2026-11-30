@@ -26,6 +26,12 @@
     "lbl:bbox":"103.0189,5.3985,103.0589,5.4385",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8635872197894: \"44f78a51-bc5d-46b6-b3e6-ca2f792eba9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1734700
+        "gn:id":1734700,
+        "ovtr:id":"44f78a51-bc5d-46b6-b3e6-ca2f792eba9a"
     },
     "wof:country":"MY",
     "wof:geomhash":"a46747129f8cdb5dee40f5946183fb1e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242850885,
-    "wof:lastmodified":1566644206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Padang Maras",
     "wof:parent_id":890490947,
     "wof:placetype":"locality",

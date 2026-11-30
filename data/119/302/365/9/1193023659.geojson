@@ -26,6 +26,12 @@
     "lbl:bbox":"102.26333,6.03,102.30333,6.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874640779741: \"d346f779-3ef1-4ea9-a9b3-2e2e7152da4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767804
+        "gn:id":1767804,
+        "ovtr:id":"d346f779-3ef1-4ea9-a9b3-2e2e7152da4e"
     },
     "wof:country":"MY",
     "wof:geomhash":"63be50129651447e82539e220cd7b2bf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193023659,
-    "wof:lastmodified":1566643395,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kubang Siput",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

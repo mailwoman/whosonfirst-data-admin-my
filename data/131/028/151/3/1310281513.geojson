@@ -26,6 +26,12 @@
     "lbl:bbox":"102.83,5.41333,102.87,5.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860436947556: \"7687d34c-923f-420e-94bf-e893e2120cfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763846
+        "gn:id":1763846,
+        "ovtr:id":"7687d34c-923f-420e-94bf-e893e2120cfe"
     },
     "wof:country":"MY",
     "wof:geomhash":"a994e6542c68e82b4351474fa25a8821",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310281513,
-    "wof:lastmodified":1566643641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sungai Rakit",
     "wof:parent_id":1108696513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.9901,5.0832,103.0301,5.1232",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8429911024440: \"1a7e4cf0-afe3-4b3f-b59f-4f39a72bbebe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767603
+        "gn:id":1767603,
+        "ovtr:id":"1a7e4cf0-afe3-4b3f-b59f-4f39a72bbebe"
     },
     "wof:country":"MY",
     "wof:geomhash":"1eb7834e77900b544d79bb3470d527f9",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1225923529,
-    "wof:lastmodified":1566644434,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Langgar Hilir",
     "wof:parent_id":890488201,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.23,6.03,102.27,6.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8838818645479: \"d2b19bc8-d9dd-430e-b7e4-7d72f5360381\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1762416
+        "gn:id":1762416,
+        "ovtr:id":"d2b19bc8-d9dd-430e-b7e4-7d72f5360381"
     },
     "wof:country":"MY",
     "wof:geomhash":"6a3b5ea68c633d3cab573a063cdfa9a3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343859971,
-    "wof:lastmodified":1566642441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tunjong",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.14667,5.98,102.18667,6.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8282329947241: \"fbdbc7bc-d5e9-4cc6-8ee0-f08194dc432f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768476
+        "gn:id":1768476,
+        "ovtr:id":"fbdbc7bc-d5e9-4cc6-8ee0-f08194dc432f"
     },
     "wof:country":"MY",
     "wof:geomhash":"fe8e57b9203f8c55892f4883df80ffbf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360297069,
-    "wof:lastmodified":1566643753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kelar",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

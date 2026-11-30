@@ -26,6 +26,12 @@
     "lbl:bbox":"110.51333,1.19667,110.55333,1.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8199671775341: \"75fbc40d-3796-4e25-98ed-5ea927d1dfaa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769015
+        "gn:id":1769015,
+        "ovtr:id":"75fbc40d-3796-4e25-98ed-5ea927d1dfaa"
     },
     "wof:country":"MY",
     "wof:geomhash":"b15c41346bf16ff79cf509a209b23fc3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259961089,
-    "wof:lastmodified":1566644295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Igom",
     "wof:parent_id":1108696511,
     "wof:placetype":"locality",

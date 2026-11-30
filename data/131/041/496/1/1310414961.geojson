@@ -26,6 +26,12 @@
     "lbl:bbox":"100.41333,5.59667,100.45333,5.63667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8339737233186: \"caf48502-3f24-4e2e-91e8-00b1093c3d38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1762953
+        "gn:id":1762953,
+        "ovtr:id":"caf48502-3f24-4e2e-91e8-00b1093c3d38"
     },
     "wof:country":"MY",
     "wof:geomhash":"7d76a580a7da74be19d0d7f8d4f4ee65",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310414961,
-    "wof:lastmodified":1566643538,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Telok Wang Kechil",
     "wof:parent_id":890490355,
     "wof:placetype":"locality",

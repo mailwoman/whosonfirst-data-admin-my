@@ -26,6 +26,12 @@
     "lbl:bbox":"101.38,3.29667,101.42,3.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8187807844647: \"22341dea-a7cf-4ddd-a02f-9d15587bc233\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769014
+        "gn:id":1769014,
+        "ovtr:id":"22341dea-a7cf-4ddd-a02f-9d15587bc233"
     },
     "wof:country":"MY",
     "wof:geomhash":"3266c4a35ab3b9c283d344348fce810d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310219939,
-    "wof:lastmodified":1566643657,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Ijok",
     "wof:parent_id":890488801,
     "wof:placetype":"locality",

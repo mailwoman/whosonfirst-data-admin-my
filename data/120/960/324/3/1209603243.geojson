@@ -26,6 +26,12 @@
     "lbl:bbox":"110.16333,1.48,110.20333,1.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770272004849: \"711b2bba-3889-4b74-9dd2-5952f7909347\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769670
+        "gn:id":1769670,
+        "ovtr:id":"711b2bba-3889-4b74-9dd2-5952f7909347"
     },
     "wof:country":"MY",
     "wof:geomhash":"1f95d9237d8f5feaf43e13d877f8d24f",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209603243,
-    "wof:lastmodified":1566643261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Daun",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

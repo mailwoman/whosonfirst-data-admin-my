@@ -26,6 +26,12 @@
     "lbl:bbox":"100.91333,4.56333,100.95333,4.60333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8444944599535: \"262e6ab0-ef8c-4d4b-bd2d-ceb42aa71233\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770745
+        "gn:id":1770745,
+        "ovtr:id":"262e6ab0-ef8c-4d4b-bd2d-ceb42aa71233"
     },
     "wof:country":"MY",
     "wof:geomhash":"ae61cfd11b6f5ee3ede241f37463b153",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276224275,
-    "wof:lastmodified":1566643023,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bekor",
     "wof:parent_id":890489077,
     "wof:placetype":"locality",

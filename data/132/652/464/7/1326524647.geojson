@@ -27,6 +27,12 @@
     "lbl:bbox":"100.76333,5.26333,100.80333,5.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8202013771153: \"68ca6649-e8a7-4827-8ffb-69658e849b4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763797
+        "gn:id":1763797,
+        "ovtr:id":"68ca6649-e8a7-4827-8ffb-69658e849b4f"
     },
     "wof:country":"MY",
     "wof:geomhash":"8c5358eaf2b7beb048751368debc4942",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326524647,
-    "wof:lastmodified":1566642167,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sungai Setar",
     "wof:parent_id":890489813,
     "wof:placetype":"locality",

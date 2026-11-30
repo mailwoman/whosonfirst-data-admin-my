@@ -26,6 +26,12 @@
     "lbl:bbox":"102.26333,6.11333,102.30333,6.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253570627272: \"386354cc-2e39-4faf-9b40-46c5e1b2bf15\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763298
+        "gn:id":1763298,
+        "ovtr:id":"386354cc-2e39-4faf-9b40-46c5e1b2bf15"
     },
     "wof:country":"MY",
     "wof:geomhash":"9c161a9b1c47f0ea4ec43a734d0f7176",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360086697,
-    "wof:lastmodified":1566643727,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tapang",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

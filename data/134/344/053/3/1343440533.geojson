@@ -26,6 +26,12 @@
     "lbl:bbox":"103.084,5.2554,103.124,5.2954",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8802876432525: \"4cc7b2db-a96b-4f06-8ece-cd778b2809ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765760
+        "gn:id":1765760,
+        "ovtr:id":"4cc7b2db-a96b-4f06-8ece-cd778b2809ed"
     },
     "wof:country":"MY",
     "wof:geomhash":"952a193ad7fd4c3d228853f41767a52f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343440533,
-    "wof:lastmodified":1566642566,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Pengadang Baharu",
     "wof:parent_id":890490947,
     "wof:placetype":"locality",

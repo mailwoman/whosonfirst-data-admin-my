@@ -26,6 +26,12 @@
     "lbl:bbox":"102.21333,5.93,102.25333,5.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8560479606393: \"9319be55-2362-4b88-8dce-403782bcf9ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767267
+        "gn:id":1767267,
+        "ovtr:id":"9319be55-2362-4b88-8dce-403782bcf9ba"
     },
     "wof:country":"MY",
     "wof:geomhash":"97b450515df325a3ad9113801879bc61",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209823117,
-    "wof:lastmodified":1566643226,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Lubok Papan",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

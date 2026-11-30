@@ -26,6 +26,12 @@
     "lbl:bbox":"102.14667,6.04667,102.18667,6.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8326822049970: \"af19fa34-a53b-4452-96c1-8e3597cb80d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769818
+        "gn:id":1769818,
+        "ovtr:id":"af19fa34-a53b-4452-96c1-8e3597cb80d8"
     },
     "wof:country":"MY",
     "wof:geomhash":"22a438b41eec94a8abca174d614901c4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343460397,
-    "wof:lastmodified":1566642415,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Chenok",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

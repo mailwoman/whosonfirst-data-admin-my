@@ -26,6 +26,12 @@
     "lbl:bbox":"117.91922,5.40469,117.95922,5.44469",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8698457609269: \"a1b0fb87-fd02-4017-843f-1255fcc81a0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1733915
+        "gn:id":1733915,
+        "ovtr:id":"a1b0fb87-fd02-4017-843f-1255fcc81a0d"
     },
     "wof:country":"MY",
     "wof:geomhash":"9380e73e3468e42dc0885b3a6e942c44",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310583457,
-    "wof:lastmodified":1566643702,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Batu Putih",
     "wof:parent_id":1108696413,
     "wof:placetype":"locality",

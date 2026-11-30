@@ -26,6 +26,12 @@
     "lbl:bbox":"102.14667,6.01333,102.18667,6.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650031619680: \"17a83c30-eeed-498d-ab7f-f85d6fb09b6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766543
+        "gn:id":1766543,
+        "ovtr:id":"17a83c30-eeed-498d-ab7f-f85d6fb09b6f"
     },
     "wof:country":"MY",
     "wof:geomhash":"475801fd5b97ca28a4eae72afff1e100",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343470295,
-    "wof:lastmodified":1566642450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Padang Chenok",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

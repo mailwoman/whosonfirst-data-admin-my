@@ -26,6 +26,12 @@
     "lbl:bbox":"110.04667,1.33,110.08667,1.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525927301584: \"78fcccd8-e3c5-48c8-865c-ead168a8536b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770450
+        "gn:id":1770450,
+        "ovtr:id":"78fcccd8-e3c5-48c8-865c-ead168a8536b"
     },
     "wof:country":"MY",
     "wof:geomhash":"02ef538ce0a264ba4685491990fafd20",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209292747,
-    "wof:lastmodified":1566643284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bogag",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

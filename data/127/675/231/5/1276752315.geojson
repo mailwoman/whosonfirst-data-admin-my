@@ -26,6 +26,12 @@
     "lbl:bbox":"113.78,4.04667,113.82,4.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361511053320: \"81594eec-e0ab-45b4-b0d8-c4748936e465\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770027
+        "gn:id":1770027,
+        "ovtr:id":"81594eec-e0ab-45b4-b0d8-c4748936e465"
     },
     "wof:country":"MY",
     "wof:geomhash":"a2251dd433047469c67ece6dc59a6ea0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276752315,
-    "wof:lastmodified":1566642909,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bungai",
     "wof:parent_id":890488483,
     "wof:placetype":"locality",

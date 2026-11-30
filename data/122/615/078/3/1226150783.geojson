@@ -26,6 +26,12 @@
     "lbl:bbox":"102.19667,6.16333,102.23667,6.20333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8508431327123: \"f8138989-654a-4853-909d-270c65dd6267\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768187
+        "gn:id":1768187,
+        "ovtr:id":"f8138989-654a-4853-909d-270c65dd6267"
     },
     "wof:country":"MY",
     "wof:geomhash":"08ea8269daf034e680568f91d2dd2ae1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226150783,
-    "wof:lastmodified":1566644594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kok Keli",
     "wof:parent_id":890489803,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"117.7685,4.3729,117.8085,4.4129",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8316430974460: \"4afd4c63-9dd4-4f19-9ddd-5eb4d439ce7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1734203
+        "gn:id":1734203,
+        "ovtr:id":"4afd4c63-9dd4-4f19-9ddd-5eb4d439ce7f"
     },
     "wof:country":"MY",
     "wof:geomhash":"ad6c5e299354db6706507c52e463f89b",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1293070679,
-    "wof:lastmodified":1566642638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kelapa",
     "wof:parent_id":1108696533,
     "wof:placetype":"locality",

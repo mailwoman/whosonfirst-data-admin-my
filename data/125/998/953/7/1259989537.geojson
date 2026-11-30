@@ -26,6 +26,12 @@
     "lbl:bbox":"101.21333,3.39667,101.25333,3.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8767753228913: \"944baeb7-3332-434e-b4f3-76aded2da9bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766108
+        "gn:id":1766108,
+        "ovtr:id":"944baeb7-3332-434e-b4f3-76aded2da9bc"
     },
     "wof:country":"MY",
     "wof:geomhash":"7a91bbfeb36e8a69bff15bb4661e4283",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259989537,
-    "wof:lastmodified":1566644286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Parit Serong",
     "wof:parent_id":890488801,
     "wof:placetype":"locality",

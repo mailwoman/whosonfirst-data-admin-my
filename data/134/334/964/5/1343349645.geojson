@@ -26,6 +26,12 @@
     "lbl:bbox":"110.89667,1.21333,110.93667,1.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8023457615545: \"a9ae5fee-c365-4d6a-9ac5-e1ea6ea9a711\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769420
+        "gn:id":1769420,
+        "ovtr:id":"a9ae5fee-c365-4d6a-9ac5-e1ea6ea9a711"
     },
     "wof:country":"MY",
     "wof:geomhash":"d2d042565957db78c75b74294726abb3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343349645,
-    "wof:lastmodified":1566642494,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Gayau",
     "wof:parent_id":1108696517,
     "wof:placetype":"locality",

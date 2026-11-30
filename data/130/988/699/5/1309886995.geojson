@@ -26,6 +26,12 @@
     "lbl:bbox":"110.23606,1.16649,110.27606,1.20649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724970960983: \"eabc90f0-93ef-491a-81e5-aec9653cff38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766260
+        "gn:id":1766260,
+        "ovtr:id":"eabc90f0-93ef-491a-81e5-aec9653cff38"
     },
     "wof:country":"MY",
     "wof:geomhash":"ca304d737fbefdcdd0d65edb8aa0ece7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309886995,
-    "wof:lastmodified":1566643858,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pangkalan Empat",
     "wof:parent_id":890488875,
     "wof:placetype":"locality",

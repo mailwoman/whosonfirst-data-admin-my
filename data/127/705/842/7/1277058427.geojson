@@ -27,6 +27,12 @@
     "lbl:bbox":"115.53,5.01333,115.57,5.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081139499539: \"f3bda2e1-2801-4e0b-b51b-4a846ad5a44c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767145
+        "gn:id":1767145,
+        "ovtr:id":"f3bda2e1-2801-4e0b-b51b-4a846ad5a44c"
     },
     "wof:country":"MY",
     "wof:geomhash":"e39fe05f12fd1aa8af51d86c87387d9f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1277058427,
-    "wof:lastmodified":1566643004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Malintatan",
     "wof:parent_id":1108696519,
     "wof:placetype":"locality",

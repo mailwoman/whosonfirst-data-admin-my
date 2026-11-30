@@ -26,6 +26,12 @@
     "lbl:bbox":"102.19667,5.71333,102.23667,5.75333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8977585463345: \"474bf30b-67b9-4bb6-b9c1-00972b20fc6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764311
+        "gn:id":1764311,
+        "ovtr:id":"474bf30b-67b9-4bb6-b9c1-00972b20fc6c"
     },
     "wof:country":"MY",
     "wof:geomhash":"b3370828a170caedef9d5455cdb2fbeb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310007833,
-    "wof:lastmodified":1566643577,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Simpol",
     "wof:parent_id":1108696457,
     "wof:placetype":"locality",

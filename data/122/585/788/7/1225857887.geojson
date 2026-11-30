@@ -26,6 +26,12 @@
     "lbl:bbox":"100.76333,5.63,100.80333,5.67",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8166873096379: \"8d5c5002-46e4-40e3-81d4-06f1096ffa8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771626
+        "gn:id":1771626,
+        "ovtr:id":"8d5c5002-46e4-40e3-81d4-06f1096ffa8f"
     },
     "wof:country":"MY",
     "wof:geomhash":"328b5b1f4a61cbffdbf32db421066989",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225857887,
-    "wof:lastmodified":1566644664,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Ambing",
     "wof:parent_id":1108696379,
     "wof:placetype":"locality",

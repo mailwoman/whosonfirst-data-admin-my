@@ -26,6 +26,12 @@
     "lbl:bbox":"101.03997,5.56464,101.07997,5.60464",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8624461269578: \"23f0e44b-7ddb-47f1-b92b-08e0543fe2ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766380
+        "gn:id":1766380,
+        "ovtr:id":"23f0e44b-7ddb-47f1-b92b-08e0543fe2ad"
     },
     "wof:country":"MY",
     "wof:geomhash":"021b6df4274c396b298963e438ee9e2c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193269859,
-    "wof:lastmodified":1566643418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pahit",
     "wof:parent_id":890489739,
     "wof:placetype":"locality",

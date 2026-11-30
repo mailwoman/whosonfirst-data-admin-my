@@ -27,6 +27,12 @@
     "lbl:bbox":"110.28,1.26333,110.32,1.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8521336566615: \"714037b7-2d3a-40fb-8e44-950f5dbccaad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765180
+        "gn:id":1765180,
+        "ovtr:id":"714037b7-2d3a-40fb-8e44-950f5dbccaad"
     },
     "wof:country":"MY",
     "wof:geomhash":"a018508c67a030937d480e359853ff78",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277054155,
-    "wof:lastmodified":1566643006,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Puruh Jambu",
     "wof:parent_id":890488875,
     "wof:placetype":"locality",

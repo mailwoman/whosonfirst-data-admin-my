@@ -27,6 +27,12 @@
     "lbl:bbox":"100.73,5.23,100.77,5.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8436637600821: \"31a4072e-7242-4679-952e-c78ad3489234\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771151
+        "gn:id":1771151,
+        "ovtr:id":"31a4072e-7242-4679-952e-c78ad3489234"
     },
     "wof:country":"MY",
     "wof:geomhash":"85cf17c77f0e206cd71129080fcb5d2f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209911061,
-    "wof:lastmodified":1566643146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Banggol Jas",
     "wof:parent_id":890489813,
     "wof:placetype":"locality",

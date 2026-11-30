@@ -26,6 +26,12 @@
     "lbl:bbox":"100.36423,6.18984,100.40423,6.22984",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661193460303: \"9ad7517e-5ff8-4f4c-9134-1fb00bc558c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6807145
+        "gn:id":6807145,
+        "ovtr:id":"9ad7517e-5ff8-4f4c-9134-1fb00bc558c4"
     },
     "wof:country":"MY",
     "wof:geomhash":"5b5a25f9a11fad9a1f93479c41f54e85",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243372359,
-    "wof:lastmodified":1566644054,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Padang Sejana",
     "wof:parent_id":890490361,
     "wof:placetype":"locality",

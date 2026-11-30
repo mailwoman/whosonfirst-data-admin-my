@@ -26,6 +26,12 @@
     "lbl:bbox":"101.1005,4.7201,101.1405,4.7601",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8422528169264: \"39b5d18e-0c83-42c6-b50a-d19ae2f84d1f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1762077
+        "gn:id":1762077,
+        "ovtr:id":"39b5d18e-0c83-42c6-b50a-d19ae2f84d1f"
     },
     "wof:country":"MY",
     "wof:geomhash":"1b6e6bf4763a89346f8906a2c2299326",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344078127,
-    "wof:lastmodified":1566642412,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kanthan Baharu",
     "wof:parent_id":890490953,
     "wof:placetype":"locality",

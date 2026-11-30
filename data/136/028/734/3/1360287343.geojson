@@ -26,6 +26,12 @@
     "lbl:bbox":"102.24667,6.18,102.28667,6.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843529662396: \"de2c5946-9e90-43c2-a4f6-7838cd238f75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766187
+        "gn:id":1766187,
+        "ovtr:id":"de2c5946-9e90-43c2-a4f6-7838cd238f75"
     },
     "wof:country":"MY",
     "wof:geomhash":"28249e5c0383fa694b335094d9713abe",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360287343,
-    "wof:lastmodified":1566643765,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pantai Kundor",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.11333,6.01333,102.15333,6.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463085816517: \"c28e03fe-ff6b-4f27-b5ff-4f6479bfa110\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769513
+        "gn:id":1769513,
+        "ovtr:id":"c28e03fe-ff6b-4f27-b5ff-4f6479bfa110"
     },
     "wof:country":"MY",
     "wof:geomhash":"b5aa529d1b0a28ac3f25f030654f3c3d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310513143,
-    "wof:lastmodified":1566643693,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Endong",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

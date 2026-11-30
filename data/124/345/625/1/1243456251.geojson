@@ -26,6 +26,12 @@
     "lbl:bbox":"102.09667,5.94667,102.13667,5.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8717317221187: \"fb6d0b8c-9464-4d65-b214-cbe990746b52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768165
+        "gn:id":1768165,
+        "ovtr:id":"fb6d0b8c-9464-4d65-b214-cbe990746b52"
     },
     "wof:country":"MY",
     "wof:geomhash":"ce60a94ae49f6c4a423e83331c1f517d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243456251,
-    "wof:lastmodified":1566644251,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kolam",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

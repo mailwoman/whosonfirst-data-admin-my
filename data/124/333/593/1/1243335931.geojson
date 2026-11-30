@@ -26,6 +26,12 @@
     "lbl:bbox":"117.36333,5.86333,117.40333,5.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8364897329652: \"e8e7dddc-ed22-4a28-85da-9be957c08509\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764203
+        "gn:id":1764203,
+        "ovtr:id":"e8e7dddc-ed22-4a28-85da-9be957c08509"
     },
     "wof:country":"MY",
     "wof:geomhash":"e0964e52986863f6e6047dbb0e586cc6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243335931,
-    "wof:lastmodified":1566644178,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sualog",
     "wof:parent_id":1108696439,
     "wof:placetype":"locality",

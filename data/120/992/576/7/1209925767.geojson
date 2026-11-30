@@ -26,6 +26,12 @@
     "lbl:bbox":"102.16333,5.69667,102.20333,5.73667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845833931366: \"bd5e34ca-be0e-4222-8a1a-c17b0aebf29b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768971
+        "gn:id":1768971,
+        "ovtr:id":"bd5e34ca-be0e-4222-8a1a-c17b0aebf29b"
     },
     "wof:country":"MY",
     "wof:geomhash":"e844975260ee8f922347c488a73a547d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209925767,
-    "wof:lastmodified":1566643245,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Jakar",
     "wof:parent_id":1108696457,
     "wof:placetype":"locality",

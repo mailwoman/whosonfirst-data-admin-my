@@ -26,6 +26,12 @@
     "lbl:bbox":"102.53,5.71333,102.57,5.75333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8833009723964: \"21bba46f-79d8-4d5e-926f-e058adb211e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763549
+        "gn:id":1763549,
+        "ovtr:id":"21bba46f-79d8-4d5e-926f-e058adb211e3"
     },
     "wof:country":"MY",
     "wof:geomhash":"611c98a320013d2b2774eac721e31b74",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343241525,
-    "wof:lastmodified":1566642436,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tanah Merah",
     "wof:parent_id":890488399,
     "wof:placetype":"locality",

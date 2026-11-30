@@ -26,6 +26,12 @@
     "lbl:bbox":"110.46547,1.08764,110.50547,1.12764",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8989754702426: \"ba1bc718-3c90-4df4-a043-fba5ea3d1709\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1734481
+        "gn:id":1734481,
+        "ovtr:id":"ba1bc718-3c90-4df4-a043-fba5ea3d1709"
     },
     "wof:country":"MY",
     "wof:geomhash":"1f907c8777b4e38f0e71f5ef0c80c676",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243535773,
-    "wof:lastmodified":1566644052,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Piching",
     "wof:parent_id":1108696511,
     "wof:placetype":"locality",

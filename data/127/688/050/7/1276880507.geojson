@@ -26,6 +26,12 @@
     "lbl:bbox":"102.36333,6.04667,102.40333,6.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8815709396485: \"e5b85eb6-336e-4b62-8a1a-6dfd458651d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1762797
+        "gn:id":1762797,
+        "ovtr:id":"e5b85eb6-336e-4b62-8a1a-6dfd458651d3"
     },
     "wof:country":"MY",
     "wof:geomhash":"951c649f1bed54bcfab662dfa60d76f2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276880507,
-    "wof:lastmodified":1566642918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tenkorak",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

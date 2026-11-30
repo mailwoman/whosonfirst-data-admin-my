@@ -26,6 +26,12 @@
     "lbl:bbox":"102.24667,5.91333,102.28667,5.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8439332699341: \"89a10100-dc76-4720-b668-7db1d5b2fc31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767290
+        "gn:id":1767290,
+        "ovtr:id":"89a10100-dc76-4720-b668-7db1d5b2fc31"
     },
     "wof:country":"MY",
     "wof:geomhash":"a2f8b69a03d4207b123f58e9c4dabc1f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226054087,
-    "wof:lastmodified":1566644508,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Lubok Kuin",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

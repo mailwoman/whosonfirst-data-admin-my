@@ -26,6 +26,12 @@
     "lbl:bbox":"102.19667,6.03,102.23667,6.07",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8858487810208: \"4563aa80-7467-4a25-b101-76111dbda46b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765767
+        "gn:id":1765767,
+        "ovtr:id":"4563aa80-7467-4a25-b101-76111dbda46b"
     },
     "wof:country":"MY",
     "wof:geomhash":"fb8c5457281c3e07d6fa206f87d73e9b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293294459,
-    "wof:lastmodified":1566642831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pendek",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"110.43,1.23,110.47,1.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8372999829073: \"03df6235-e444-49a1-bc8d-1c1fac8dffbe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766288
+        "gn:id":1766288,
+        "ovtr:id":"03df6235-e444-49a1-bc8d-1c1fac8dffbe"
     },
     "wof:country":"MY",
     "wof:geomhash":"18ffc156b725099bab31ab28c410ce60",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327215055,
-    "wof:lastmodified":1566642211,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Panchor",
     "wof:parent_id":1108696511,
     "wof:placetype":"locality",

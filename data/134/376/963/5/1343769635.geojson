@@ -26,6 +26,12 @@
     "lbl:bbox":"102.36333,5.99667,102.40333,6.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8085909171012: \"c41ddad9-87b0-4d3b-8f49-c8fe3ba11685\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764947
+        "gn:id":1764947,
+        "ovtr:id":"c41ddad9-87b0-4d3b-8f49-c8fe3ba11685"
     },
     "wof:country":"MY",
     "wof:geomhash":"d389a5f7f60708c091e70c1417f470c0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343769635,
-    "wof:lastmodified":1566642444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Rusa",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

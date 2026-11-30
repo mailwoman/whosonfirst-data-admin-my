@@ -26,6 +26,12 @@
     "lbl:bbox":"102.38,5.98,102.42,6.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462876007918: \"0cd955a4-171e-417c-83ba-d1cb7d1ff422\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1769374
+        "gn:id":1769374,
+        "ovtr:id":"0cd955a4-171e-417c-83ba-d1cb7d1ff422"
     },
     "wof:country":"MY",
     "wof:geomhash":"b5470039a1470b1ee20f5211319aa4f9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243365355,
-    "wof:lastmodified":1566644041,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Gelong Gajah",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

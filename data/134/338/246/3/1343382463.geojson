@@ -26,6 +26,12 @@
     "lbl:bbox":"101.2075,4.3489,101.2475,4.3889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8829650774865: \"ccc5439f-100b-42bc-b09d-8c96a6baa306\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764924
+        "gn:id":1764924,
+        "ovtr:id":"ccc5439f-100b-42bc-b09d-8c96a6baa306"
     },
     "wof:country":"MY",
     "wof:geomhash":"62eae229dcf4ec70194e375918ab6e89",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343382463,
-    "wof:lastmodified":1566642328,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Sahum",
     "wof:parent_id":890490953,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.29667,5.93,102.33667,5.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868494606994: \"06ef2b98-29b6-465c-8f13-7989c408086f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1766368
+        "gn:id":1766368,
+        "ovtr:id":"06ef2b98-29b6-465c-8f13-7989c408086f"
     },
     "wof:country":"MY",
     "wof:geomhash":"5c7d36192a6962f31233a7c85a5aa980",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293596567,
-    "wof:lastmodified":1566642749,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pak Badol",
     "wof:parent_id":1108696377,
     "wof:placetype":"locality",

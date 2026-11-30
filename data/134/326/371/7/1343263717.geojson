@@ -26,6 +26,12 @@
     "lbl:bbox":"102.08,6.14667,102.12,6.18667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233090460965: \"d6bb495a-8cd5-4515-bc98-3a2e57c41c6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1768651
+        "gn:id":1768651,
+        "ovtr:id":"d6bb495a-8cd5-4515-bc98-3a2e57c41c6d"
     },
     "wof:country":"MY",
     "wof:geomhash":"81500624b72db57ce1a874ceaff4f5b7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343263717,
-    "wof:lastmodified":1566642554,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kajang Sebidang",
     "wof:parent_id":890489803,
     "wof:placetype":"locality",

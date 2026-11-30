@@ -26,6 +26,12 @@
     "lbl:bbox":"100.41333,6.38,100.45333,6.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271830260138: \"d079c21a-5a28-4564-b2ad-d49c366175aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770634
+        "gn:id":1770634,
+        "ovtr:id":"d079c21a-5a28-4564-b2ad-d49c366175aa"
     },
     "wof:country":"MY",
     "wof:geomhash":"e3e4c9e5f0c7508ff3a8387e2c28e6cf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225848323,
-    "wof:lastmodified":1566644665,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bendang Perang",
     "wof:parent_id":890488625,
     "wof:placetype":"locality",

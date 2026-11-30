@@ -26,6 +26,12 @@
     "lbl:bbox":"103.5417,1.3358,103.5817,1.3758",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8116679305161: \"367b5589-3e5c-4332-bb37-217fe6d00145\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763481
+        "gn:id":1763481,
+        "ovtr:id":"367b5589-3e5c-4332-bb37-217fe6d00145"
     },
     "wof:country":"MY",
     "wof:geomhash":"00cf006febba7f217c17bfb8fdb8268e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226252257,
-    "wof:lastmodified":1566644565,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Tanjung Adang",
     "wof:parent_id":1108696403,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"102.9141,5.0306,102.9541,5.0706",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8085449737890: \"6cbea63e-dd13-4233-92d6-7595aff13ddf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1734339
+        "gn:id":1734339,
+        "ovtr:id":"6cbea63e-dd13-4233-92d6-7595aff13ddf"
     },
     "wof:country":"MY",
     "wof:geomhash":"7cd8def20d66fb27dc9e1f49b76dacc9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343640883,
-    "wof:lastmodified":1566642371,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Jenagur",
     "wof:parent_id":890488201,
     "wof:placetype":"locality",

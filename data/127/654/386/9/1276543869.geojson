@@ -26,6 +26,12 @@
     "lbl:bbox":"101.16474,5.48249,101.20474,5.52249",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8282143432655: \"25ca13ec-24f0-4550-9172-3c4cddb6cfb7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1770428
+        "gn:id":1770428,
+        "ovtr:id":"25ca13ec-24f0-4550-9172-3c4cddb6cfb7"
     },
     "wof:country":"MY",
     "wof:geomhash":"042a3cecdf6c8c65dca47d882db2feee",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276543869,
-    "wof:lastmodified":1566643115,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Bongor",
     "wof:parent_id":890489739,
     "wof:placetype":"locality",

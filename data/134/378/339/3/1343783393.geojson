@@ -26,6 +26,12 @@
     "lbl:bbox":"101.05735,5.57996,101.09735,5.61996",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955635431179: \"6e306c9e-76f2-40f5-be64-ecc4e9da48ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767652
+        "gn:id":1767652,
+        "ovtr:id":"6e306c9e-76f2-40f5-be64-ecc4e9da48ad"
     },
     "wof:country":"MY",
     "wof:geomhash":"5132a6147e89f461295f215aceac2da2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343783393,
-    "wof:lastmodified":1566642451,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Lalang",
     "wof:parent_id":890489739,
     "wof:placetype":"locality",

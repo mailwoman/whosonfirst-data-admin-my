@@ -26,6 +26,12 @@
     "lbl:bbox":"100.71333,4.53,100.75333,4.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730439644765: \"904f6b03-ac59-4004-be66-1f770bb99ac4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763823
+        "gn:id":1763823,
+        "ovtr:id":"904f6b03-ac59-4004-be66-1f770bb99ac4"
     },
     "wof:country":"MY",
     "wof:geomhash":"efb61027038d81cb5f2eca63c0964e82",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343482329,
-    "wof:lastmodified":1566642428,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sungai Rotan",
     "wof:parent_id":890490803,
     "wof:placetype":"locality",

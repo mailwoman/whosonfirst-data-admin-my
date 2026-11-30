@@ -26,6 +26,12 @@
     "lbl:bbox":"102.09667,6.14667,102.13667,6.18667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8445784423107: \"48471d5e-814a-43d6-bfb2-f2a994062e01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1767813
+        "gn:id":1767813,
+        "ovtr:id":"48471d5e-814a-43d6-bfb2-f2a994062e01"
     },
     "wof:country":"MY",
     "wof:geomhash":"09dfe7471dff7430749e09c4793c0576",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326537313,
-    "wof:lastmodified":1566642194,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Kubang Rengit",
     "wof:parent_id":890489803,
     "wof:placetype":"locality",

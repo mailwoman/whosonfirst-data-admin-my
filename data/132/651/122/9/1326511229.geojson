@@ -27,6 +27,12 @@
     "lbl:bbox":"110.98,1.51333,111.02,1.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8931691542062: \"5dabb3da-2909-4fe4-b6c4-e26a8652cefc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +51,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1762737,
+        "ovtr:id":"5dabb3da-2909-4fe4-b6c4-e26a8652cefc",
         "wk:page":"Kampung_Teriso"
     },
     "wof:country":"MY",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326511229,
-    "wof:lastmodified":1566642041,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Teriso",
     "wof:parent_id":1108696391,
     "wof:placetype":"locality",

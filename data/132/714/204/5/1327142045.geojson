@@ -26,6 +26,12 @@
     "lbl:bbox":"102.14667,5.91333,102.18667,5.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373505342286: \"a46c43a1-32ce-473d-8ee2-93491a41b89b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1771651
+        "gn:id":1771651,
+        "ovtr:id":"a46c43a1-32ce-473d-8ee2-93491a41b89b"
     },
     "wof:country":"MY",
     "wof:geomhash":"0a2d85bbae88c22a7fda217383e95377",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327142045,
-    "wof:lastmodified":1566642082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Alor Piah",
     "wof:parent_id":1108696479,
     "wof:placetype":"locality",

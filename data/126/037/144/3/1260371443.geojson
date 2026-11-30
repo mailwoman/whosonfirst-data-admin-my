@@ -26,6 +26,12 @@
     "lbl:bbox":"110.49667,1.18,110.53667,1.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8820517820801: \"dc82068e-c02f-41d9-8f5f-5911afb73b95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763289
+        "gn:id":1763289,
+        "ovtr:id":"dc82068e-c02f-41d9-8f5f-5911afb73b95"
     },
     "wof:country":"MY",
     "wof:geomhash":"e99f3f5b9cfb82e083be7f24696a6737",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260371443,
-    "wof:lastmodified":1566643456,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Tarat Melawi",
     "wof:parent_id":1108696511,
     "wof:placetype":"locality",

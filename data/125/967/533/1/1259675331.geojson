@@ -27,6 +27,12 @@
     "lbl:bbox":"100.71333,4.94667,100.75333,4.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8184334047809: \"a8df2f3b-1a5d-45d9-a365-e3cb8f257b38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1734578
+        "gn:id":1734578,
+        "ovtr:id":"a8df2f3b-1a5d-45d9-a365-e3cb8f257b38"
     },
     "wof:country":"MY",
     "wof:geomhash":"fc1e5704c39142579a8572ec20c2226f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259675331,
-    "wof:lastmodified":1566644381,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Hulu Sepetang",
     "wof:parent_id":890490803,
     "wof:placetype":"locality",

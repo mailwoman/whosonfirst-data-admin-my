@@ -26,6 +26,12 @@
     "lbl:bbox":"100.34667,5.61333,100.38667,5.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545792479538: \"c806604f-2cf8-4e8a-b8ed-0149879d8dba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1765516
+        "gn:id":1765516,
+        "ovtr:id":"c806604f-2cf8-4e8a-b8ed-0149879d8dba"
     },
     "wof:country":"MY",
     "wof:geomhash":"a61a6ec0ce48b85adc3585303b475507",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293009261,
-    "wof:lastmodified":1566642646,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Permatang Tengah",
     "wof:parent_id":890490355,
     "wof:placetype":"locality",

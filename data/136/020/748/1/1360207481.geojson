@@ -26,6 +26,12 @@
     "lbl:bbox":"101.9106,2.6805,101.9506,2.7205",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8082711056923: \"dcc8dde1-66f9-47e0-8c9e-fa117cf3c426\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7797201
+        "gn:id":7797201,
+        "ovtr:id":"dcc8dde1-66f9-47e0-8c9e-fa117cf3c426"
     },
     "wof:country":"MY",
     "wof:geomhash":"ad4f3eff1b81ae848edee23875c85ace",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360207481,
-    "wof:lastmodified":1566643736,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Baharu Rasah",
     "wof:parent_id":890489719,
     "wof:placetype":"locality",

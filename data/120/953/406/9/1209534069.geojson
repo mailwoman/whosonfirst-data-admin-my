@@ -26,6 +26,12 @@
     "lbl:bbox":"101.44667,2.83,101.48667,2.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790052569951: \"9cbc4783-2762-4432-994f-334c9dc3903d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1764099
+        "gn:id":1764099,
+        "ovtr:id":"9cbc4783-2762-4432-994f-334c9dc3903d"
     },
     "wof:country":"MY",
     "wof:geomhash":"be3f32fcd42c20653094c6d39fe6d126",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209534069,
-    "wof:lastmodified":1566643138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Sungai Buaya",
     "wof:parent_id":85632739,
     "wof:placetype":"locality",

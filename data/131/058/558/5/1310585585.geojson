@@ -27,6 +27,12 @@
     "lbl:bbox":"100.35371,5.54985,100.39371,5.58985",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281559384686: \"c4257b08-29e4-49e1-a706-ea5483f66b52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1763993
+        "gn:id":1763993,
+        "ovtr:id":"c4257b08-29e4-49e1-a706-ea5483f66b52"
     },
     "wof:country":"MY",
     "wof:geomhash":"8fa58d1d7b612f7b9784e267fcf57431",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310585585,
-    "wof:lastmodified":1566643699,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Sungai Kedak",
     "wof:parent_id":890490327,
     "wof:placetype":"locality",

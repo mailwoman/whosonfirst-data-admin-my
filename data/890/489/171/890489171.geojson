@@ -17,6 +17,12 @@
     "lbl:bbox":"102.19667,5.89667,102.23667,5.93667",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8904730212436: \"8c540e56-cfac-4831-aea4-be5d5270f38b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":9.0,
@@ -41,6 +47,7 @@
     "wof:concordances":{
         "gn:id":1766249,
         "gp:id":1146785,
+        "ovtr:id":"8c540e56-cfac-4831-aea4-be5d5270f38b",
         "qs_pg:id":944129,
         "wd:id":"Q21006013",
         "wk:page":"List of Malayan federal electoral districts 1955\u201359"
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":890489171,
-    "wof:lastmodified":1566644022,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampong Pangkal Kalong",
     "wof:parent_id":890489783,
     "wof:placetype":"locality",

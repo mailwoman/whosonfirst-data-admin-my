@@ -27,6 +27,12 @@
     "lbl:bbox":"100.26597,6.46017,100.30597,6.50017",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8087930350225: \"f0f0eaea-ba51-4a99-bd35-1eb5e79bd429\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1736099
+        "gn:id":1736099,
+        "ovtr:id":"f0f0eaea-ba51-4a99-bd35-1eb5e79bd429"
     },
     "wof:country":"MY",
     "wof:geomhash":"7f9609289bf9a82516b3676e526d76ed",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343483509,
-    "wof:lastmodified":1566642429,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampung Peret",
     "wof:parent_id":1108696407,
     "wof:placetype":"locality",
